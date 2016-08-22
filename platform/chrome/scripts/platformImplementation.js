@@ -673,7 +673,7 @@ xBrowserSync.App.PlatformImplementation = function($q, $timeout, platform, globa
 				});
 				
 				// Run content script to return page metadata
-				chrome.tabs.executeScript(null, { file: 'scripts/content.js' }, 
+				chrome.tabs.executeScript(null, { file: 'js/content.js' }, 
 					function() {
 						// If error, resolve deferred
 						deferred.resolve(metadata);
@@ -755,15 +755,15 @@ xBrowserSync.App.PlatformImplementation = function($q, $timeout, platform, globa
 		var tooltip = getConstant(global.Constants.Title);
 		
 		if (!!global.IsSyncing.Get()) {
-			iconPath = 'images/browser-action-working.png';
+			iconPath = 'img/browser-action-working.png';
 			tooltip += ' - ' + getConstant(global.Constants.TooltipWorking);
 		}
 		else if (!!global.SyncEnabled.Get()) {
-			iconPath = 'images/browser-action-on.png';
+			iconPath = 'img/browser-action-on.png';
 			tooltip += ' - ' + getConstant(global.Constants.TooltipSyncEnabled);
 		}
 		else {
-			iconPath = 'images/browser-action-off.png';
+			iconPath = 'img/browser-action-off.png';
 		}
         
         $timeout(function() {
