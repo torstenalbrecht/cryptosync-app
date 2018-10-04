@@ -7,62 +7,104 @@ xBrowserSync.App = xBrowserSync.App || {};
  *              listens for sync requests.
  * ------------------------------------------------------------------------------------ */
 
-xBrowserSync.App.Background = function($q, platform, globals, utility, bookmarks) {
-    'use strict';
-	
-	var asyncChannel, moduleName = 'xBrowserSync.App.Background', networkErrorDetected = false, checkForUpdatesAttempts = 0, disconnectedAlertDisplayed = false;
+xBrowserSync.App.Background = function ($q, platform, globals, utility, api, bookmarks) {
+	'use strict';
 
-/* ------------------------------------------------------------------------------------
- * Constructor
- * ------------------------------------------------------------------------------------ */
- 
-	var Background = function() {
-		chrome.runtime.onInstalled.addListener(install);
-		
-		chrome.runtime.onStartup.addListener(startup);
+	var vm, asyncChannel, moduleName = 'xBrowserSync.App.Background', networkErrorDetected = false, checkForUpdatesAttempts = 0, disconnectedAlertDisplayed = false;
+
+	/* ------------------------------------------------------------------------------------
+	 * Constructor
+	 * ------------------------------------------------------------------------------------ */
+
+	var Background = function () {
+		vm = this;
+
+		vm.install = function (details) {
+			if (!details) {
+				return;
+			}
+
+			switch (details.reason) {
+				case 'update':
+					if (details.previousVersion &&
+						details.previousVersion !== chrome.runtime.getManifest().version) {
+						// Remove obsolete cached page metadata
+						localStorage.removeItem('xBrowserSync-metadataColl');
+
+						// If extension has been updated, display updated message and disable sync
+						globals.DisplayUpdated.Set(true);
+						bookmarks.DisableSync();
+					}
+					break;
+			}
+		};
+
+		vm.startup = function () {
+			// Check if a sync was interrupted
+			if (!!globals.IsSyncing.Get()) {
+				globals.IsSyncing.Set(false);
+
+				// Disable sync
+				globals.SyncEnabled.Set(false);
+
+				// Display alert
+				displayAlert(
+					platform.GetConstant(globals.Constants.Error_SyncInterrupted_Title),
+					platform.GetConstant(globals.Constants.Error_SyncInterrupted_Message));
+
+				return;
+			}
+
+			// Exit if sync isn't enabled or event listeners disabled
+			if (!globals.SyncEnabled.Get() || globals.DisableEventListeners.Get()) {
+				return;
+			}
+
+			// Check for updates to synced bookmarks
+			bookmarks.CheckForUpdates()
+				.then(function (updatesAvailable) {
+					if (!updatesAvailable) {
+						return;
+					}
+
+					return syncBookmarks({ type: globals.SyncType.Pull });
+				})
+				.catch(function (err) {
+					// Display alert
+					var errMessage = utility.GetErrorMessageFromException(err);
+					displayAlert(errMessage.title, errMessage.message);
+				});
+		};
 
 		chrome.runtime.onConnect.addListener(listenForMessages);
-
 		chrome.runtime.onMessage.addListener(handleMessage);
-
 		chrome.alarms.onAlarm.addListener(handleAlarm);
-		
 		chrome.bookmarks.onCreated.addListener(createBookmark);
-		
 		chrome.bookmarks.onRemoved.addListener(removeBookmark);
-		
 		chrome.bookmarks.onChanged.addListener(changeBookmark);
-		
 		chrome.bookmarks.onMoved.addListener(moveBookmark);
-		
-		chrome.bookmarks.onImportBegan.addListener(handleImport);
 	};
 
 
-/* ------------------------------------------------------------------------------------
- * Private functions
- * ------------------------------------------------------------------------------------ */
-	
-	var changeBookmark = function(id, changeInfo) {
+	/* ------------------------------------------------------------------------------------
+	 * Private functions
+	 * ------------------------------------------------------------------------------------ */
+
+	var changeBookmark = function (id, changeInfo) {
 		// Exit if sync isn't enabled or event listeners disabled
 		if (!globals.SyncEnabled.Get() || globals.DisableEventListeners.Get()) {
-            return;
+			return;
 		}
-		
+
 		// Sync updates
 		syncBookmarks({
 			type: globals.SyncType.Push,
 			changeInfo: {
-				type: globals.UpdateType.Update, 
+				type: globals.UpdateType.Update,
 				data: [id, changeInfo]
 			}
 		})
-			.catch(function(err) {
-				// Log error
-				utility.LogMessage(
-					moduleName, 'changeBookmark', globals.LogType.Warning,
-					JSON.stringify(err));
-				
+			.catch(function (err) {
 				// Display alert
 				var errMessage = utility.GetErrorMessageFromException(err);
 				displayAlert(errMessage.title, errMessage.message);
@@ -73,36 +115,31 @@ xBrowserSync.App.Background = function($q, platform, globals, utility, bookmarks
 				}
 			});
 	};
-	
-	var createBookmark = function(id, bookmark) {
+
+	var createBookmark = function (id, bookmark) {
 		// Exit if sync isn't enabled or event listeners disabled
 		if (!globals.SyncEnabled.Get() || globals.DisableEventListeners.Get()) {
-            return;
+			return;
 		}
 
-		// Get current page metadata from local storage
-		var metadataColl = globals.MetadataCollection.Get();
-		var metadata = _.findWhere(metadataColl, { url: bookmark.url });
+		// Get page metadata from current tab
+		platform.GetPageMetadata()
+			.then(function (metadata) {
+				// Add metadata if provided
+				if (metadata) {
+					bookmark.description = utility.StripTags(metadata.description);
+					bookmark.tags = utility.GetTagArrayFromText(metadata.tags);
+				}
 
-		// Add metadata if provided
-		if (!!metadata) {
-			bookmark.description = utility.StripTags(metadata.description);
-			bookmark.tags =	utility.GetTagArrayFromText(metadata.tags);
-		}
-	
-		syncBookmarks({
-			type: globals.SyncType.Push,
-			changeInfo: { 
-				type: globals.UpdateType.Create, 
-				data: [id, bookmark]
-			}
-		})
-			.catch(function(err) {
-				// Log error
-				utility.LogMessage(
-					moduleName, 'createBookmark', globals.LogType.Warning,
-					JSON.stringify(err));
-				
+				return syncBookmarks({
+					type: globals.SyncType.Push,
+					changeInfo: {
+						type: globals.UpdateType.Create,
+						data: [id, bookmark]
+					}
+				});
+			})
+			.catch(function (err) {
 				// Display alert
 				var errMessage = utility.GetErrorMessageFromException(err);
 				displayAlert(errMessage.title, errMessage.message);
@@ -113,30 +150,30 @@ xBrowserSync.App.Background = function($q, platform, globals, utility, bookmarks
 				}
 			});
 	};
-	
-	var displayAlert = function(title, message, callback) {
+
+	var displayAlert = function (title, message, callback) {
 		var options = {
 			type: 'basic',
 			title: title,
 			message: message,
 			iconUrl: 'img/notification-icon.png'
 		};
-		
+
 		if (!callback) {
 			callback = null;
 		}
-		
+
 		chrome.notifications.create('xBrowserSync-notification', options, callback);
 	};
 
-	var getLatestUpdates = function() {
+	var getLatestUpdates = function () {
 		// Exit if sync isn't enabled or event listeners disabled
 		if (!globals.SyncEnabled.Get() || globals.DisableEventListeners.Get()) {
 			return;
 		}
 
 		return bookmarks.CheckForUpdates()
-			.then(function(updatesAvailable) {
+			.then(function (updatesAvailable) {
 				if (!updatesAvailable) {
 					return;
 				}
@@ -145,51 +182,32 @@ xBrowserSync.App.Background = function($q, platform, globals, utility, bookmarks
 				return syncBookmarks({ type: globals.SyncType.Pull });
 			});
 	};
-	
-	var handleAlarm = function(alarm) {
+
+	var handleAlarm = function (alarm) {
 		// When alarm fires check for sync updates
 		if (alarm && alarm.name === globals.Alarm.Name.Get()) {
-			// Exit if sync isn't enabled or event listeners disabled
-			if (!globals.SyncEnabled.Get() || globals.DisableEventListeners.Get()) {
-				return;
-			}
-
 			getLatestUpdates()
-				.catch(function(err) {
+				.catch(function (err) {
 					// If ID was removed disable sync
 					if (err.code === globals.ErrorCodes.NoDataFound) {
 						err.code = globals.ErrorCodes.IdRemoved;
-						globals.SyncEnabled.Set(false);
+						bookmarks.DisableSync();
 					}
-					
-					// Log error
-					utility.LogMessage(
-						moduleName, 'handleAlarm', globals.LogType.Warning,
-						JSON.stringify(err));
-					
+
 					// Don't display alert if sync failed due to network connection
-					if (err.code === globals.ErrorCodes.HttpRequestFailed || 
+					if (err.code === globals.ErrorCodes.HttpRequestFailed ||
 						err.code === globals.ErrorCodes.HttpRequestFailedWhileUpdating) {
 						return;
 					}
-						
+
 					// Display alert
 					var errMessage = utility.GetErrorMessageFromException(err);
 					displayAlert(errMessage.title, errMessage.message);
 				});
 		}
 	};
-	
-	var handleImport = function() {
-		if (!!globals.SyncEnabled.Get()) {
-			// Display alert so that user knows to create new sync
-			displayAlert(
-				platform.GetConstant(globals.Constants.Error_BrowserImportBookmarksNotSupported_Title), 
-				platform.GetConstant(globals.Constants.Error_BrowserImportBookmarksNotSupported_Message));
-		}
-	};
-	
-	var handleMessage = function(msg) {
+
+	var handleMessage = function (msg) {
 		switch (msg.command) {
 			// Trigger bookmarks sync
 			case globals.Commands.SyncBookmarks:
@@ -203,108 +221,37 @@ xBrowserSync.App.Background = function($q, platform, globals, utility, bookmarks
 			case globals.Commands.RestoreBookmarks:
 				restoreBookmarks(msg);
 				break;
-			// Store current page metadata
-			case globals.Commands.GetPageMetadata:
-				if (!!msg.metadata && !!msg.metadata.url) {
-					var metadataColl = globals.MetadataCollection.Get(); 
-					if (!_.findWhere(metadataColl, { url: msg.metadata.url })) {
-						metadataColl.push(msg.metadata);
-						globals.MetadataCollection.Set(metadataColl);
-					}
-				}
-				break;
 		}
 	};
-	
-	var install = function(details) {
-		switch(details.reason) {
-			case "install":
-				// On install, register alarm
-				chrome.alarms.clear(globals.Alarm.Name.Get(), function() {
-					chrome.alarms.create(
-						globals.Alarm.Name.Get(), {
-							periodInMinutes: globals.Alarm.Period.Get()
-						});
-				});
-				break;
-			case "update":
-				if (!!details.previousVersion && 
-					details.previousVersion !== chrome.runtime.getManifest().version) {
-					// If extension has been updated, display about panel 
-					globals.DisplayAboutOnStartup.Set(true);
-					
-					// TODO: Remove for >v1.3.1
-					globals.SyncEnabled.Set(false);
-					displayAlert('xBrowserSync updated to v1.3.1', 'Sync had to be disabled to apply this update. Re-enable sync to start syncing your data again.');
-				}
-				break;
-		}
-	};
-	
-	var listenForMessages = function(port) {
+
+	var listenForMessages = function (port) {
 		if (port.name !== globals.Title.Get()) {
 			return;
 		}
-		
+
 		asyncChannel = port;
-		
+
 		// Listen for messages to initiate syncing
-		asyncChannel.onMessage.addListener(function(msg) {
+		asyncChannel.onMessage.addListener(function (msg) {
 			handleMessage(msg);
 		});
 	};
-	
-	var moveBookmark = function(id, moveInfo) {
-		// Exit if sync isn't enabled or event listeners disabled
-		if (!globals.SyncEnabled.Get() || globals.DisableEventListeners.Get()) {
-            return;
-		}
-		
-		// Sync updates
-		syncBookmarks({
-			type: globals.SyncType.Push,
-			changeInfo: { 
-				type: globals.UpdateType.Move, 
-				data: [id, moveInfo]
-			}
-		})
-			.catch(function(err) {
-				// Log error
-				utility.LogMessage(
-					moduleName, 'moveBookmark', globals.LogType.Warning,
-					JSON.stringify(err));
-				
-				// Display alert
-				var errMessage = utility.GetErrorMessageFromException(err);
-				displayAlert(errMessage.title, errMessage.message);
 
-				// If data out of sync, refresh sync
-				if (!!err && !!err.code && err.code === globals.ErrorCodes.DataOutOfSync) {
-					syncBookmarks({ type: globals.SyncType.Pull });
-				}
-			});
-	};
-	
-	var removeBookmark = function(id, removeInfo) {
+	var moveBookmark = function (id, moveInfo) {
 		// Exit if sync isn't enabled or event listeners disabled
 		if (!globals.SyncEnabled.Get() || globals.DisableEventListeners.Get()) {
-            return;
+			return;
 		}
-		
+
 		// Sync updates
 		syncBookmarks({
 			type: globals.SyncType.Push,
 			changeInfo: {
-				type: globals.UpdateType.Delete, 
-				data: [id, removeInfo]
+				type: globals.UpdateType.Move,
+				data: [id, moveInfo]
 			}
 		})
-			.catch(function(err) {
-				// Log error
-				utility.LogMessage(
-					moduleName, 'removeBookmark', globals.LogType.Warning,
-					JSON.stringify(err));
-				
+			.catch(function (err) {
 				// Display alert
 				var errMessage = utility.GetErrorMessageFromException(err);
 				displayAlert(errMessage.title, errMessage.message);
@@ -315,128 +262,111 @@ xBrowserSync.App.Background = function($q, platform, globals, utility, bookmarks
 				}
 			});
 	};
-	
-	var restoreBookmarks = function(restoreData) {
-        $q(function(resolve, reject) {
+
+	var removeBookmark = function (id, removeInfo) {
+		// Exit if sync isn't enabled or event listeners disabled
+		if (!globals.SyncEnabled.Get() || globals.DisableEventListeners.Get()) {
+			return;
+		}
+
+		// Sync updates
+		syncBookmarks({
+			type: globals.SyncType.Push,
+			changeInfo: {
+				type: globals.UpdateType.Delete,
+				data: [id, removeInfo]
+			}
+		})
+			.catch(function (err) {
+				// Display alert
+				var errMessage = utility.GetErrorMessageFromException(err);
+				displayAlert(errMessage.title, errMessage.message);
+
+				// If data out of sync, refresh sync
+				if (!!err && !!err.code && err.code === globals.ErrorCodes.DataOutOfSync) {
+					syncBookmarks({ type: globals.SyncType.Pull });
+				}
+			});
+	};
+
+	var restoreBookmarks = function (restoreData) {
+		$q(function (resolve) {
+			// Upgrade containers to use current container names
+			var upgradedBookmarks = bookmarks.UpgradeContainers(restoreData.bookmarks || []);
+
 			// If bookmarks don't have unique ids, add new ids
-			if (!bookmarks.CheckBookmarksHaveUniqueIds(restoreData.bookmarks)) {
-				platform.Bookmarks.AddIds(restoreData.bookmarks)
-					.then(function(updatedBookmarks) {
+			if (!bookmarks.CheckBookmarksHaveUniqueIds(upgradedBookmarks)) {
+				platform.Bookmarks.AddIds(upgradedBookmarks)
+					.then(function (updatedBookmarks) {
 						resolve(updatedBookmarks);
 					});
 			}
 			else {
-				resolve(restoreData.bookmarks);
+				resolve(upgradedBookmarks);
 			}
 		})
-			.then(function(bookmarks) {
-				restoreData.bookmarks = bookmarks;
-				syncBookmarks(restoreData, globals.Commands.RestoreBookmarks);				
+			.then(function (bookmarksToRestore) {
+				restoreData.bookmarks = bookmarksToRestore;
+				syncBookmarks(restoreData, globals.Commands.RestoreBookmarks);
 			});
 	};
-	
-	var startup = function() {
-		// Clear metadata collection
-		globals.MetadataCollection.Set(null);
-		
-		// Check if a sync was interrupted
-		if (!!globals.IsSyncing.Get()) {
-			globals.IsSyncing.Set(false);
-			
-			// Disable sync
-			globals.SyncEnabled.Set(false);
-			
-			// Display alert
-			displayAlert(
-				platform.GetConstant(globals.Constants.Error_SyncInterrupted_Title), 
-				platform.GetConstant(globals.Constants.Error_SyncInterrupted_Message));
-			
-			return;
-		}
-		
-		// Exit if sync isn't enabled or event listeners disabled
-		if (!globals.SyncEnabled.Get() || globals.DisableEventListeners.Get()) {
-        	    return;
-		}
-		
-		// Check for updates to synced bookmarks
-		bookmarks.CheckForUpdates()
-			.catch(function(err) {
-				// Log error
-				utility.LogMessage(
-					moduleName, 'startup', globals.LogType.Warning,
-					JSON.stringify(err));
-				
-				// Display alert
-				var errMessage = utility.GetErrorMessageFromException(err);
-				displayAlert(errMessage.title, errMessage.message);
-			});
-	};
-	
-	var syncBookmarks = function(syncData, command) {
-		var networkPreviouslyDisconnected = globals.Network.Disconnected.Get();
-		
-		// Start sync
-		return bookmarks.Sync(syncData)
-			.then(function(initialSyncFailed) {
+
+	var syncBookmarks = function (syncData, command) {
+		// Check service status
+		return api.CheckServiceStatus()
+			.then(function () {
+				// Start sync
+				return bookmarks.Sync(syncData);
+			})
+			.then(function (bookmarks, initialSyncFailed) {
 				// Reset network disconnected flag
 				globals.Network.Disconnected.Set(false);
 
 				// If this sync initially failed, alert the user and refresh search results
 				if (!!initialSyncFailed) {
 					displayAlert(
-						platform.GetConstant(globals.Constants.ConnRestored_Title), 
+						platform.GetConstant(globals.Constants.ConnRestored_Title),
 						platform.GetConstant(globals.Constants.ConnRestored_Message));
 				}
-				
-				if (!!command) {
+
+				if (command) {
 					try {
-						asyncChannel.postMessage({ command: command, success: true });
+						asyncChannel.postMessage({
+							command: command,
+							bookmarks: bookmarks,
+							success: true
+						});
 					}
-					catch (err) {
-						// Log error
-						utility.LogMessage(
-							moduleName, 'syncBookmarks', globals.LogType.Warning,
-							'Error posting message to async channel; ' + JSON.stringify(err));
-					}
+					catch (err) { }
 				}
 			})
-			.catch(function(err) {
-				// Log error
-				utility.LogMessage(
-					moduleName, 'syncBookmarks', globals.LogType.Warning,
-					'Error syncing bookmarks; ' + JSON.stringify(err));
-				utility.LogMessage(
-					moduleName, 'syncBookmarks', globals.LogType.Info,
-					'syncData: ' + JSON.stringify(syncData));
+			.catch(function (err) {
+				if (err && err.code) {
+					utility.LogMessage(globals.LogType.Info, 'Sync error: ' + err.code);
+				}
 
-				if (!!command) {
+				if (command) {
 					try {
 						asyncChannel.postMessage({ command: command, success: false, error: err });
 					}
-					catch (err2) {
-						// Log error
-						utility.LogMessage(
-							moduleName, 'syncBookmarks', globals.LogType.Warning,
-							'Error posting message to async channel; ' + JSON.stringify(err2));
-					}
+					catch (innerErr) { }
 				}
-				else {
-					throw err;
-				}
+			})
+			.finally(function () {
+				utility.LogMessage(globals.LogType.Info, 'Sync data: ' + JSON.stringify(syncData));
 			});
 	};
-	
+
 	// Call constructor
-    return new Background();
+	return new Background();
 };
 
 // Initialise the angular app
 xBrowserSync.App.ChromeBackground = angular.module('xBrowserSync.App.ChromeBackground', []);
 
 // Disable debug info
-xBrowserSync.App.ChromeBackground.config(['$compileProvider', function($compileProvider) {
-$compileProvider.debugInfoEnabled(false);
+xBrowserSync.App.ChromeBackground.config(['$compileProvider', function ($compileProvider) {
+	$compileProvider.debugInfoEnabled(false);
 }]);
 
 // Add platform service
@@ -450,8 +380,8 @@ xBrowserSync.App.ChromeBackground.factory('globals', xBrowserSync.App.Global);
 // Add httpInterceptor service
 xBrowserSync.App.HttpInterceptor.$inject = ['$q', 'globals'];
 xBrowserSync.App.ChromeBackground.factory('httpInterceptor', xBrowserSync.App.HttpInterceptor);
-xBrowserSync.App.ChromeBackground.config(['$httpProvider', function($httpProvider) {
-$httpProvider.interceptors.push('httpInterceptor');
+xBrowserSync.App.ChromeBackground.config(['$httpProvider', function ($httpProvider) {
+	$httpProvider.interceptors.push('httpInterceptor');
 }]);
 
 // Add utility service
@@ -471,5 +401,13 @@ xBrowserSync.App.PlatformImplementation.$inject = ['$http', '$interval', '$q', '
 xBrowserSync.App.ChromeBackground.factory('platformImplementation', xBrowserSync.App.PlatformImplementation);
 
 // Add background module
-xBrowserSync.App.Background.$inject = ['$q', 'platform', 'globals', 'utility', 'bookmarks', 'platformImplementation'];
+xBrowserSync.App.Background.$inject = ['$q', 'platform', 'globals', 'utility', 'api', 'bookmarks', 'platformImplementation'];
 xBrowserSync.App.ChromeBackground.controller('Controller', xBrowserSync.App.Background);
+
+// Set synchronous event handlers
+chrome.runtime.onInstalled.addListener(function () {
+	document.querySelector('#install').click();
+});
+chrome.runtime.onStartup.addListener(function () {
+	document.querySelector('#startup').click();
+});

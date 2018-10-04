@@ -1,0 +1,81 @@
+@import 'variables.scss';
+@import 'mixins.scss';
+@import 'animations.scss';
+
+$window-width: 320px;
+$window-height: 520px;
+$search-window-width: 600px;
+$search-window-height: 4.2em;
+
+body {
+    width: $window-width;
+
+    &.search-view {
+        width: $search-window-width;
+        height: $search-window-height;
+
+        .container {
+            height: $search-window-height;
+        }
+    }
+
+    &.search-no-results-view {
+        @extend .search-view;
+        height: calc(#{$search-window-height} + 2.5em);
+
+        .container {
+            height: calc(#{$search-window-height} + 2.5em);
+        }
+    }
+
+    &.search-results-view {
+        @extend .search-view;
+        height: $window-height;
+
+        .container {
+            height: $window-height;
+        }
+    }
+
+    .container {
+        height: $window-height;
+    }
+
+    .well .btn.btn-default {
+        font-size: 1.1em;
+    }
+}
+
+#search-panel {
+    .view-content {
+        .header-panel {
+            display: flex;
+            flex-direction: row-reverse;
+            
+            .btn {
+                flex: none;
+
+                &.btn-settings {
+                    float: none;
+                }
+
+                &.btn-toggle-bookmark {
+                    margin-right: 10px;
+                }
+            }
+
+            .search-form {
+                flex: 0 1 100%;
+                margin-right: 10px;
+            }
+        }
+    }
+}
+
+#settings-panel {
+    .backup-restore-panel {
+        #backupFilePanel {
+            display: none;
+        }
+    }
+}

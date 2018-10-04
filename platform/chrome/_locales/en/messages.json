@@ -26,11 +26,17 @@
 	"button_Previous_Label": {
 		"message": "Previous"
 	},
+	"login_GetSyncId_Title": {
+		"message": "Need a sync ID?"
+	},
+	"login_GetSyncId_Message": {
+		"message": "Download the xBrowserSync desktop browser extension available for Chrome and Firefox, create a new sync and then scan your sync ID QR code on the previous screen."
+	},
 	"login_introPanel1_Message": {
-		"message": "<h4>Welcome</h4><p>Thanks for using xBrowserSync — browser syncing as it should be: secure, anonymous and free!</p><p>Take some time to read through the following pages to get aquainted with xBrowserSync’s features. Futher information is available in the <a href='https://www.xbrowsersync.org/#faqs' class='new-tab'>FAQs</a>.</p>"
+		"message": "<h4>Welcome</h4><p>Thank you for choosing xBrowserSync! Before you begin, take some time to read through the following pages to get aquainted with xBrowserSync’s features. Futher information is available in the <a href='https://www.xbrowsersync.org/#faqs' class='new-tab'>FAQs</a>.</p><p>As xBrowserSync modifies your local browser data, we recommend you back up your bookmarks and disable any existing browser sync services to avoid potential conflicts.</p>"
 	},
 	"login_introPanel2_Message": {
-		"message": "<h4>Syncing for the first time</h4><p>Before you can sync your browser data it needs to be encrypted so that only you can read it. Enter an encryption password — make it strong but also memorable, there are no resets or reminders so if you forget it you won’t be able to decrypt your synced data.</p><p>Once you click the Sync button you’re synced and ready to start adding bookmarks.</p>"
+		"message": "<h4>Syncing for the first time</h4><p>Before you can sync your browser data it must be encrypted so that only you can read it. Enter an encryption password — make it strong but also memorable, there are no resets or reminders so if you forget it you won’t be able to decrypt your synced data.</p><p>Once you click the Sync button your data will be encrypted and synced.</p>"
 	},
 	"login_introPanel3_Message": {
 		"message": "<h4>Already synced (got an ID)</h4><p>When you create a new sync you are given a unique xBrowserSync ID which you can use along with your password to sync your data on other devices. Your anonymity is ensured as no personal data is collected or stored with your synced data.</p><p>Once synced you can view your ID in the Settings panel. Click it to reveal a handy QR code to scan when syncing on mobile devices.</p>"
@@ -77,6 +83,9 @@
 	"button_ShareBookmark_Label": {
 		"message": "Share Bookmark"
 	},
+	"login_PasswordConfirmationField_Label": {
+		"message": "Confirm password"
+	},
 	"login_PasswordField_Label": {
 		"message": "Encryption password"
 	},
@@ -102,16 +111,28 @@
 		"message": "Sync"
 	},
 	"button_ExistingSync_Label": {
-		"message": "Got an ID?"
+		"message": "Already got a sync ID?"
 	},
 	"button_NewSync_Label": {
 		"message": "Create new sync"
 	},
 	"login_ConfirmSync_Title" : {
-		"message":  "Overwrite browser data?"
+		"message":  "Are you sure?"
 	},
 	"login_ConfirmSync_Message" : {
-		"message":  "xBrowserSync data will overwrite local browser data. OK to proceed?"
+		"message":  "xBrowserSync will delete all local bookmarks data before restoring synced bookmarks. OK to proceed?"
+	},
+	"login_UpgradeSync_Title" : {
+		"message":  "Ready to upgrade sync?"
+	},
+	"login_UpgradeSync_Message" : {
+		"message":  "<p>This sync ID must be upgraded in order to sync with this version of xBrowserSync. After upgrading, you will not be able to sync with previous versions of xBrowserSync.</p><p>Ensure you have updated all of your xBrowserSync apps before continuing. Ready to proceed?</p>"
+	},
+	"login_Updated_Message": {
+		"message":  "xBrowserSync has been updated with the latest features and fixes. For more details about the changes contained in this release, check out the release notes."
+	},
+	"login_Updated_Title": {
+		"message":  "Updated to v"
 	},
 	"button_Confirm_Label" : {
 		"message":  "Yes"
@@ -161,12 +182,6 @@
 	"settings_Service_ServiceMessage_Label": {
 		"message": "Service message"
 	},
-	"settings_Service_ApiVersion_Label": {
-		"message": "API version"
-	},
-	"settings_Service_ApiVersion_Description": {
-		"message": "xBrowserSync API version used by the service."
-	},
 	"settings_Service_ChangeService_Label": {
 		"message": "Change service"
 	},
@@ -198,70 +213,37 @@
 		"message": "Version"
 	},
 	"settings_About_AppVersion_Description": {
-		"message": "xBrowserSync extension version number."
+		"message": "xBrowserSync client version number."
 	},
-	"settings_About_Updates_Label": {
-		"message": "Latest updates"
+	"settings_About_ReleaseNotes_Label": {
+		"message": "View Release Notes"
 	},
-	"settings_About_Updates_Link_Label": {
-		"message": "Full release history"
+	"settings_About_FAQs_Label": {
+		"message": "FAQs"
 	},
-	"settings_About_Updates_Description": {
-		"message": "Notable updates for this version."
+	"settings_About_FAQs_Description": {
+		"message": "Got a question or having an issue? The answer might be in the FAQs."
 	},
-	"settings_About_Website_Label": {
-		"message": "Website"
-	},
-	"settings_About_Website_Description": {
-		"message": "xBrowserSync website URL."
-	},
-	"settings_About_GitHub_Label": {
-		"message": "GitHub"
-	},
-	"settings_About_GitHub_Description": {
-		"message": "xBrowserSync is open-source — dig through the code and contribute to the project by creating a pull request."
+	"settings_About_ViewFAQs_Label": {
+		"message": "View FAQs"
 	},
 	"settings_About_Issues_Label": {
-		"message": "Issues tracker / feature requests"
+		"message": "Issues tracker"
 	},
 	"settings_About_Issues_Description": {
-		"message": "Raise an issue with the extension or request a new feature."
+		"message": "Raise an issue to report a bug or request a new feature."
 	},
-	"settings_About_MobileApps_Label": {
-		"message": "Mobile apps"
-	},
-	"settings_About_MobileApps_Description": {
-		"message": "Get the xBrowserSync mobile app, available now for Android or iOS."
-	},
-	"settings_About_MobileApps_Android_Link_Title": {
-		"message": "Get it on Google Play"
-	},
-	"settings_About_MobileApps_iOS_Link_Title": {
-		"message": "Get it on the App Store"
-	},
-	"settings_About_WebExtensions_Label": {
-		"message": "Web extension"
-	},
-	"settings_About_WebExtensions_Description": {
-		"message": "Get the xBrowserSync desktop browser extension, available now for Chrome."
-	},
-	"settings_About_WebExtensions_Chrome_Link_Title": {
-		"message": "Get it on the Chrome Web Store"
-	},
-	"settings_About_Acknowledgements_Label": {
-		"message": "Acknowledgements"
-	},
-	"settings_About_Acknowledgements_Description": {
-		"message": "xBrowserSync would not be possible without these open-source libraries (and their depedencies) and the talented devs who give up their free time to make them possible. Respect."
+	"settings_About_RaiseIssue_Label": {
+		"message": "Raise Issue"
 	},
 	"settings_About_Contributions_Label": {
-		"message": "Contributions"
+		"message": "Support xBrowserSync"
 	},
 	"settings_About_Contributions_Description": {
-		"message": "If you enjoy using xBrowserSync and would like to contribute some BTC towards the development and running costs."
+		"message": "If you enjoy using xBrowserSync and would like to support the project, consider becoming a patron."
 	},
-	"settings_About_Contributions_Link_Title": {
-		"message": "Send BTC to 1QEpmSt2hqnskxGRav9SNaRrJo5E9pGpGy"
+	"settings_About_Contribute_Label": {
+		"message": "Become a Patron"
 	},
 	"settings_Debug_Title" : {
 		"message":  "Debug"
@@ -272,6 +254,9 @@
 	"settings_Debug_DeviceHeight_Label" : {
 		"message":  "Device height"
 	},
+	"debugDisabled_Message" : {
+		"message":  "Debug mode disabled"
+	},
 	"debugEnabled_Message" : {
 		"message":  "Debug mode enabled"
 	},
@@ -280,6 +265,12 @@
 	},
 	"settings_Service_Status_NoNewSyncs" : {
 		"message":  "Not accepting new syncs"
+	},
+	"settings_Service_Status_Error": {
+		"message":  "Error"
+	},
+	"Settings_Service_Status_Loading": {
+		"message":  "Checking..."
 	},
 	"settings_Service_Status_Online" : {
 		"message":  "Online"
@@ -304,6 +295,18 @@
 	},
 	"settings_Service_UpdateForm_Confirm_Message": {
 		"message":  "<p>After changing the service, the current sync will be disabled and you'll need to create a new sync.</p><p>If you have previously created a sync using this service and would like to retrieve your data, you can use the xBrowserSync ID provided at the time.</p><p>OK to proceed?</p>"
+	},
+	"settings_Service_UpdateForm_Required_Label": {
+		"message":  "xBrowserSync service URL is required"
+	},
+	"settings_Service_UpdateForm_InvalidService_Label": {
+		"message":  "Not a valid xBrowserSync service"
+	},
+	"settings_Service_UpdateForm_ServiceVersionNotSupported_Label": {
+		"message":  "This service is running an unsupported API version"
+	},
+	"settings_Service_UpdateForm_ServiceOffline_Label": {
+		"message":  "This service is currently offline"
 	},
 	"settings_BackupRestore_Title" : {
 		"message":  "Back up and restore"
@@ -363,7 +366,7 @@
 		"message":  "Sync settings will be available here once you are synced."
 	},
 	"settings_Sync_Id_Label" : {
-		"message":  "Sync ID"
+		"message":  "xBrowserSync ID"
 	},
 	"settings_Sync_DisplayQRCode_Message" : {
 		"message":  "Display QR code"
@@ -378,7 +381,7 @@
 		"message":  "How much of the sync data allowed by the service are you using."
 	},
 	"settings_BackupRestore_ConfirmRestore_Sync_Message" : {
-		"message":  "<p>As sync is currently enabled, the data being restored will overwrite your xBrowserSync synced data.</p><p>To restore data to the local browser only, disable sync before restoring.</p><p>OK to proceed?</p>"
+		"message":  "<p>As sync is currently enabled, the data being restored will overwrite your synced data.</p><p>To restore data to the local browser only, disable sync before restoring.</p><p>OK to proceed?</p>"
 	},
 	"settings_BackupRestore_ConfirmRestore_NoSync_Message" : {
 		"message":  "<p>As sync is currently disabled, the data being restored will overwrite the local browser data.</p><p>OK to proceed?</p>"
@@ -403,6 +406,12 @@
 	},
 	"bookmark_TagsField_Description": {
 		"message": "tag 1, tag 2, tag 3, etc..."
+	},
+	"bookmark_BookmarkForm_Required_Label": {
+		"message": "Bookmark URL is required"
+	},
+	"bookmark_BookmarkForm_Exists_Label": {
+		"message": "URL has already been bookmarked"
 	},
 	"button_AddTags_Label": {
 		"message": "Add"
@@ -477,10 +486,10 @@
 		"message":  "Re-enable sync and try again."
 	},
 	"error_NoDataFound_Title" : {
-		"message":  "No data found"
+		"message":  "Invalid Sync ID"
 	},
 	"error_NoDataFound_Message" : {
-		"message":  "Double check your xBrowserSync ID and password and try again."
+		"message":  "No sync exists for this ID. Double check your xBrowserSync ID and the service URL you are syncing to and try again."
 	},
 	"error_IdRemoved_Title" : {
 		"message":  "Data removed due to inactivity"
@@ -536,17 +545,23 @@
 	"error_OutOfSync_Message" : {
 		"message":  "Local data was out of sync but has now been refreshed. However, your last change was not synced so you will need to redo this change."
 	},
+	"error_ApiInvalid_Title" : {
+		"message":  "Invalid xBrowserSync service"
+	},
+	"error_ApiInvalid_Message" : {
+		"message":  "The selected service URL is not pointing to a valid xBrowserSync service."
+	},
+	"error_ApiVersionNotSupported_Title" : {
+		"message":  "Service not supported"
+	},
+	"error_ApiVersionNotSupported_Message" : {
+		"message":  "This service is running an unsupported API version"
+	},
 	"error_ContainerChanged_Title" : {
 		"message": "xBrowserSync folder changed"
 	},
 	"error_ContainerChanged_Message" : {
-		"message": "Changing, deleting or moving xBrowserSync application folders can cause issues, sync has been disabled. Re-enable sync to restore bookmarks."
-	},
-	"error_BrowserImportBookmarksNotSupported_Title" : {
-		"message":  "Importing not supported"
-	},
-	"error_BrowserImportBookmarksNotSupported_Message" : {
-		"message":  "Browser import bookmarks functionality is not supported in xBrowserSync. Create a new sync to sync your newly imported bookmarks."
+		"message": "Changing, deleting or moving xBrowserSync folders can cause issues, sync has been disabled. Re-enable sync to restore bookmarks."
 	},
 	"error_NotImplemented_Title" : {
 		"message":  "Function not implemented"
@@ -574,8 +589,5 @@
 	},
 	"error_FailedBackupData_Title" : {
 		"message":  "Backup failed"
-	},
-	"settings_About_Updates_ListHtml": {
-		"message": "<li><a href='https://itunes.apple.com/gb/app/xbrowsersync/id1186064613?mt=8' class='new-tab'>iOS</a> and <a href='https://play.google.com/store/apps/details?id=com.xBrowserSync.android' class='new-tab'>Android</a> apps released!</li><li>Redesigned, more intuitive sync/login panel and settings panel.</li><li>Cleaned up extension dependencies for smaller footprint and faster loading.</li><li>Added support for bookmarklets.</li><li>Search queries now allow commas between keywords.</li><li>Titleless bookmarks now display their URL host as a title.</li><li>Bookmark descriptions are now shortened to 300 characters to the nearest word.</li><li>“Connection Lost” warnings are no longer shown when checking for updates in the background.</li><li>Many, many more minor enhancements and bug fixes.</li>"
 	}
 }
