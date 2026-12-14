@@ -199,7 +199,10 @@ describe('SyncService', () => {
     const mockApiSvc = { getBookmarksLastUpdated: jest.fn().mockRejectedValue(new SyncNotFoundError()) };
     mockUtilitySvc.getApiService.mockResolvedValue(mockApiSvc);
     mockBookmarkHelperSvc.getCachedBookmarks.mockResolvedValue([]);
-    mockStoreSvc.get.mockResolvedValue({ lastUpdated: '2023-01-01', syncInfo: { id: 'test', password: 'pass', version: '1.5.0' } });
+    mockStoreSvc.get.mockResolvedValue({
+      lastUpdated: '2023-01-01',
+      syncInfo: { id: 'test', password: 'pass', version: '1.5.0' }
+    });
 
     const result = await syncSvc.checkSyncExists();
 
@@ -220,7 +223,7 @@ describe('SyncService', () => {
     await syncSvc.disableSync();
 
     // When sync is not enabled, storeSvc.remove should not be called (no cleanup needed)
-    expect(mockStoreSvc.remove).not.toBeCalled();
+    expect(mockStoreSvc.remove).not.toHaveBeenCalled();
   });
 
   // processSyncQueue tests
@@ -231,7 +234,7 @@ describe('SyncService', () => {
     await syncSvc.processSyncQueue();
 
     // Should not attempt to stop update checks when nothing to process
-    expect(mockPlatformSvc.stopSyncUpdateChecks).not.toBeCalled();
+    expect(mockPlatformSvc.stopSyncUpdateChecks).not.toHaveBeenCalled();
   });
 
   test('processSyncQueue: Resolves immediately when currentSync is set', async () => {
@@ -241,6 +244,6 @@ describe('SyncService', () => {
     await syncSvc.processSyncQueue();
 
     // Should not attempt to stop update checks when sync already in progress
-    expect(mockPlatformSvc.stopSyncUpdateChecks).not.toBeCalled();
+    expect(mockPlatformSvc.stopSyncUpdateChecks).not.toHaveBeenCalled();
   });
 });

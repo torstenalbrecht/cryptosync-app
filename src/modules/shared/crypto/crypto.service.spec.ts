@@ -1,4 +1,4 @@
-import { TextEncoder as NodeTextEncoder, TextDecoder as NodeTextDecoder } from 'util';
+import { TextDecoder as NodeTextDecoder, TextEncoder as NodeTextEncoder } from 'util';
 (global as any).TextEncoder = (global as any).TextEncoder || NodeTextEncoder;
 (global as any).TextDecoder = (global as any).TextDecoder || NodeTextDecoder;
 
@@ -141,9 +141,9 @@ describe('CryptoService', () => {
 
     const result = await cryptoSvc.getPasswordHash('mypassword', 'salt123');
 
-    expect(mockImportKey).toBeCalled();
-    expect(mockDeriveKey).toBeCalled();
-    expect(mockExportKey).toBeCalled();
+    expect(mockImportKey).toHaveBeenCalled();
+    expect(mockDeriveKey).toHaveBeenCalled();
+    expect(mockExportKey).toHaveBeenCalled();
     expect(typeof result).toBe('string');
   });
 
@@ -169,12 +169,8 @@ describe('CryptoService', () => {
 
     const result = await cryptoSvc.encryptData('test data');
 
-    expect(mockImportKey).toBeCalled();
-    expect(mockEncrypt).toBeCalledWith(
-      expect.objectContaining({ name: 'AES-GCM' }),
-      'key',
-      expect.anything()
-    );
+    expect(mockImportKey).toHaveBeenCalled();
+    expect(mockEncrypt).toHaveBeenCalledWith(expect.objectContaining({ name: 'AES-GCM' }), 'key', expect.anything());
     expect(typeof result).toBe('string');
 
     if (originalCryptoDescriptor) {
@@ -215,8 +211,8 @@ describe('CryptoService', () => {
 
     const result = await cryptoSvc.decryptData(encodedData);
 
-    expect(mockImportKey).toBeCalled();
-    expect(mockDecrypt).toBeCalledWith(
+    expect(mockImportKey).toHaveBeenCalled();
+    expect(mockDecrypt).toHaveBeenCalledWith(
       expect.objectContaining({ name: 'AES-GCM' }),
       'key',
       expect.any(ArrayBuffer)

@@ -1,6 +1,6 @@
-import { zxcvbn, zxcvbnOptions } from '@zxcvbn-ts/core';
-import zxcvbnLanguageCommon from '@zxcvbn-ts/language-common';
-import zxcvbnLanguageEn from '@zxcvbn-ts/language-en';
+import { ZxcvbnFactory } from '@zxcvbn-ts/core';
+import * as zxcvbnLanguageCommon from '@zxcvbn-ts/language-common';
+import * as zxcvbnLanguageEn from '@zxcvbn-ts/language-en';
 import { Directive, Input, OnInit } from 'angular-ts-decorators';
 import { PlatformService } from '../../../shared/global-shared.interface';
 
@@ -25,7 +25,7 @@ export class PasswordStrengthDirective implements OnInit {
   }
 
   ngOnInit(): void {
-    zxcvbnOptions.setOptions({
+    const zxcvbn = new ZxcvbnFactory({
       dictionary: {
         ...zxcvbnLanguageCommon.dictionary,
         ...zxcvbnLanguageEn.dictionary
@@ -35,7 +35,7 @@ export class PasswordStrengthDirective implements OnInit {
     });
 
     this.ngModel.$validators.passwordStrength = (value) => {
-      this.result = zxcvbn(value ?? '');
+      this.result = zxcvbn.check(value ?? '');
       return true;
     };
   }
