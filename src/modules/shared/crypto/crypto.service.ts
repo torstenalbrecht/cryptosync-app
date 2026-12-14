@@ -46,7 +46,7 @@ export class CryptoService {
       .checkSyncCredentialsExist()
       .then((syncInfo) => {
         // Convert hashed password to bytes
-        const keyData = base64js.toByteArray(syncInfo.password);
+        const keyData = new Uint8Array(base64js.toByteArray(syncInfo.password));
 
         // Convert base64 encoded encrypted data to bytes and extract initialization vector
         const encryptedBytes = base64js.toByteArray(encryptedData);
@@ -91,7 +91,7 @@ export class CryptoService {
       .checkSyncCredentialsExist()
       .then((syncInfo) => {
         // Convert hashed password to bytes
-        const keyData = base64js.toByteArray(syncInfo.password);
+        const keyData = new Uint8Array(base64js.toByteArray(syncInfo.password));
 
         // Generate a random 16 byte initialization vector
         const iv = crypto.getRandomValues(new Uint8Array(16));

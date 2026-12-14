@@ -86,7 +86,7 @@ describe('BackupRestoreService', () => {
 
     const result = await backupRestoreSvc.getSetAutoBackUpSchedule(schedule as any);
 
-    expect(mockStoreSvc.set).toBeCalled();
+    expect(mockStoreSvc.set).toHaveBeenCalled();
     expect(result).toStrictEqual(schedule);
   });
 
@@ -95,7 +95,7 @@ describe('BackupRestoreService', () => {
 
     await backupRestoreSvc.getSetAutoBackUpSchedule(null);
 
-    expect(mockLogSvc.logInfo).toBeCalledWith('Auto back up schedule cleared');
+    expect(mockLogSvc.logInfo).toHaveBeenCalledWith('Auto back up schedule cleared');
   });
 
   test('restoreBackupData: Throws FailedRestoreDataError for invalid backup format', () => {
@@ -122,7 +122,7 @@ describe('BackupRestoreService', () => {
 
     await backupRestoreSvc.restoreBackupData(backupData);
 
-    expect(mockPlatformSvc.queueSync).toBeCalled();
+    expect(mockPlatformSvc.queueSync).toHaveBeenCalled();
   });
 
   test('restoreBackupData: Handles pre-v1.5.0 backup format with xBrowserSync key', async () => {
@@ -139,7 +139,7 @@ describe('BackupRestoreService', () => {
 
     await backupRestoreSvc.restoreBackupData(backupData);
 
-    expect(mockPlatformSvc.queueSync).toBeCalled();
+    expect(mockPlatformSvc.queueSync).toHaveBeenCalled();
   });
 
   test('saveBackupFile: Creates and downloads backup file', async () => {
@@ -150,6 +150,6 @@ describe('BackupRestoreService', () => {
 
     await backupRestoreSvc.saveBackupFile(true);
 
-    expect(mockPlatformSvc.downloadFile).toBeCalled();
+    expect(mockPlatformSvc.downloadFile).toHaveBeenCalled();
   });
 });

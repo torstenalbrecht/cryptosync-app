@@ -4,13 +4,13 @@ import * as detectBrowser from 'detect-browser';
 import browser, { Tabs } from 'webextension-polyfill';
 import { AlertService } from '../../../shared/alert/alert.service';
 import { BookmarkHelperService } from '../../../shared/bookmark/bookmark-helper/bookmark-helper.service';
+import * as Errors from '../../../shared/errors/errors';
 import {
   BaseError,
   FailedGetPageMetadataError,
   FailedRegisterAutoUpdatesError,
   I18nError
 } from '../../../shared/errors/errors';
-import * as Errors from '../../../shared/errors/errors';
 import Globals from '../../../shared/global-shared.constants';
 import { BrowserName, MessageCommand, PlatformType } from '../../../shared/global-shared.enum';
 import { I18nObject, PlatformInfo, PlatformService, WebpageMetadata } from '../../../shared/global-shared.interface';

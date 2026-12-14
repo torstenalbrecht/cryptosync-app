@@ -38,7 +38,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.alternateSearchBarPosition();
 
-    expect(mockStoreSvc.get).toBeCalledWith(StoreKey.AlternateSearchBarPosition);
+    expect(mockStoreSvc.get).toHaveBeenCalledWith(StoreKey.AlternateSearchBarPosition);
     expect(result).toBe(true);
   });
 
@@ -47,7 +47,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.alternateSearchBarPosition(true);
 
-    expect(mockStoreSvc.set).toBeCalledWith(StoreKey.AlternateSearchBarPosition, true);
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.AlternateSearchBarPosition, true);
     expect(result).toBe(true);
   });
 
@@ -56,7 +56,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.autoFetchMetadata();
 
-    expect(mockStoreSvc.get).toBeCalledWith(StoreKey.AutoFetchMetadata);
+    expect(mockStoreSvc.get).toHaveBeenCalledWith(StoreKey.AutoFetchMetadata);
     expect(result).toBe(false);
   });
 
@@ -65,7 +65,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.autoFetchMetadata(true);
 
-    expect(mockStoreSvc.set).toBeCalledWith(StoreKey.AutoFetchMetadata, true);
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.AutoFetchMetadata, true);
     expect(result).toBe(true);
   });
 
@@ -74,7 +74,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.checkForAppUpdates();
 
-    expect(mockStoreSvc.get).toBeCalledWith(StoreKey.CheckForAppUpdates);
+    expect(mockStoreSvc.get).toHaveBeenCalledWith(StoreKey.CheckForAppUpdates);
     expect(result).toBe(true);
   });
 
@@ -83,7 +83,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.checkForAppUpdates(false);
 
-    expect(mockStoreSvc.set).toBeCalledWith(StoreKey.CheckForAppUpdates, false);
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.CheckForAppUpdates, false);
     expect(result).toBe(false);
   });
 
@@ -92,7 +92,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.darkModeEnabled();
 
-    expect(mockStoreSvc.get).toBeCalledWith(StoreKey.DarkModeEnabled);
+    expect(mockStoreSvc.get).toHaveBeenCalledWith(StoreKey.DarkModeEnabled);
     expect(result).toBe(true);
     expect(settingsSvc.darkMode).toBe(true);
   });
@@ -102,7 +102,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.darkModeEnabled(true);
 
-    expect(mockStoreSvc.set).toBeCalledWith(StoreKey.DarkModeEnabled, true);
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.DarkModeEnabled, true);
     expect(result).toBe(true);
     expect(settingsSvc.darkMode).toBe(true);
   });
@@ -112,7 +112,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.defaultToFolderView();
 
-    expect(mockStoreSvc.get).toBeCalledWith(StoreKey.DefaultToFolderView);
+    expect(mockStoreSvc.get).toHaveBeenCalledWith(StoreKey.DefaultToFolderView);
     expect(result).toBe(false);
   });
 
@@ -121,7 +121,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.defaultToFolderView(true);
 
-    expect(mockStoreSvc.set).toBeCalledWith(StoreKey.DefaultToFolderView, true);
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.DefaultToFolderView, true);
     expect(result).toBe(true);
   });
 
@@ -130,7 +130,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.syncBookmarksToolbar();
 
-    expect(mockStoreSvc.get).toBeCalledWith(StoreKey.SyncBookmarksToolbar);
+    expect(mockStoreSvc.get).toHaveBeenCalledWith(StoreKey.SyncBookmarksToolbar);
     expect(result).toBe(false);
   });
 
@@ -139,7 +139,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.syncBookmarksToolbar(true);
 
-    expect(mockStoreSvc.set).toBeCalledWith(StoreKey.SyncBookmarksToolbar, true);
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.SyncBookmarksToolbar, true);
     expect(result).toBe(true);
   });
 
@@ -148,7 +148,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.telemetryEnabled();
 
-    expect(mockStoreSvc.get).toBeCalledWith(StoreKey.TelemetryEnabled);
+    expect(mockStoreSvc.get).toHaveBeenCalledWith(StoreKey.TelemetryEnabled);
     expect(result).toBe(true);
   });
 
@@ -157,7 +157,7 @@ describe('SettingsService', () => {
 
     const result = await settingsSvc.telemetryEnabled(false);
 
-    expect(mockStoreSvc.set).toBeCalledWith(StoreKey.TelemetryEnabled, false);
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.TelemetryEnabled, false);
     expect(result).toBe(false);
   });
 
@@ -166,6 +166,6 @@ describe('SettingsService', () => {
 
     await settingsSvc.darkModeEnabled(true);
 
-    expect(mockLogSvc.logInfo).toBeCalled();
+    expect(mockLogSvc.logInfo).toHaveBeenCalled();
   });
 });

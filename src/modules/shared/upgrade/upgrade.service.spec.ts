@@ -45,7 +45,7 @@ describe('UpgradeService', () => {
     const result = await upgradeSvc.getLastUpgradeVersion();
 
     expect(result).toBe('1.5.0');
-    expect(mockStoreSvc.get).toBeCalledWith(StoreKey.LastUpgradeVersion);
+    expect(mockStoreSvc.get).toHaveBeenCalledWith(StoreKey.LastUpgradeVersion);
   });
 
   test('setLastUpgradeVersion: Sets version in store', async () => {
@@ -53,7 +53,7 @@ describe('UpgradeService', () => {
 
     await upgradeSvc.setLastUpgradeVersion('1.6.0');
 
-    expect(mockStoreSvc.set).toBeCalledWith(StoreKey.LastUpgradeVersion, '1.6.0');
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.LastUpgradeVersion, '1.6.0');
   });
 
   test('checkIfUpgradeRequired: Returns true when no previous upgrade version', async () => {

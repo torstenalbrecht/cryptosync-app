@@ -34,7 +34,7 @@ describe('BookmarkIdMapperService', () => {
 
     await idMapperSvc.clear();
 
-    expect(mockStoreSvc.remove).toBeCalledWith(StoreKey.BookmarkIdMappings);
+    expect(mockStoreSvc.remove).toHaveBeenCalledWith(StoreKey.BookmarkIdMappings);
   });
 
   test('get: Finds mapping by nativeId', async () => {
@@ -76,7 +76,7 @@ describe('BookmarkIdMapperService', () => {
 
     await idMapperSvc.add({ syncedId: 2, nativeId: 'b' });
 
-    expect(mockStoreSvc.set).toBeCalledWith(
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(
       StoreKey.BookmarkIdMappings,
       expect.arrayContaining([
         { syncedId: 1, nativeId: 'a' },
@@ -94,7 +94,7 @@ describe('BookmarkIdMapperService', () => {
       { syncedId: 2, nativeId: 'b' }
     ]);
 
-    expect(mockStoreSvc.set).toBeCalled();
+    expect(mockStoreSvc.set).toHaveBeenCalled();
   });
 
   test('set: Sorts mappings by syncedId and saves to store', async () => {
@@ -107,7 +107,7 @@ describe('BookmarkIdMapperService', () => {
 
     await idMapperSvc.set(unsortedMappings);
 
-    expect(mockStoreSvc.set).toBeCalledWith(StoreKey.BookmarkIdMappings, [
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.BookmarkIdMappings, [
       { syncedId: 1, nativeId: 'a' },
       { syncedId: 2, nativeId: 'b' },
       { syncedId: 3, nativeId: 'c' }
@@ -125,7 +125,7 @@ describe('BookmarkIdMapperService', () => {
 
     await idMapperSvc.remove(2);
 
-    expect(mockStoreSvc.set).toBeCalledWith(
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(
       StoreKey.BookmarkIdMappings,
       expect.arrayContaining([
         { syncedId: 1, nativeId: 'a' },
@@ -150,9 +150,6 @@ describe('BookmarkIdMapperService', () => {
 
     await idMapperSvc.remove(null as any, 'a');
 
-    expect(mockStoreSvc.set).toBeCalledWith(
-      StoreKey.BookmarkIdMappings,
-      [{ syncedId: 2, nativeId: 'b' }]
-    );
+    expect(mockStoreSvc.set).toHaveBeenCalledWith(StoreKey.BookmarkIdMappings, [{ syncedId: 2, nativeId: 'b' }]);
   });
 });

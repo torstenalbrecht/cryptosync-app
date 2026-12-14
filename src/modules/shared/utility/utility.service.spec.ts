@@ -13,16 +13,22 @@ jest.mock('detect-browser', () => ({
 
 import { $q } from '../../../test/mock-services';
 import { StoreKey } from '../store/store.enum';
-import { StoreService } from '../store/store.service';
-import { LogService } from '../log/log.service';
-import { NetworkService } from '../network/network.service';
 import { UtilityService } from './utility.service';
 
 describe('UtilityService', () => {
   let utilitySvc: UtilityService;
   const mock$exceptionHandler = jest.fn();
   const mock$http = { get: jest.fn() } as any;
-  const mock$injector = { get: jest.fn(), annotate: jest.fn(), has: jest.fn(), instantiate: jest.fn(), invoke: jest.fn(), loadNewModules: jest.fn(), modules: {}, strictDi: false } as any;
+  const mock$injector = {
+    get: jest.fn(),
+    annotate: jest.fn(),
+    has: jest.fn(),
+    instantiate: jest.fn(),
+    invoke: jest.fn(),
+    loadNewModules: jest.fn(),
+    modules: {},
+    strictDi: false
+  } as any;
   const mock$location = { path: jest.fn() } as any;
   const mock$rootScope = { $broadcast: jest.fn() } as any;
   const mockLogSvc = { logInfo: jest.fn(), logWarning: jest.fn() } as any;
@@ -318,7 +324,7 @@ describe('UtilityService', () => {
     const result = await utilitySvc.isSyncEnabled();
 
     expect(result).toBe(true);
-    expect(mockStoreSvc.get).toBeCalledWith(StoreKey.SyncEnabled);
+    expect(mockStoreSvc.get).toHaveBeenCalledWith(StoreKey.SyncEnabled);
   });
 
   test('getSyncVersion: Returns version from sync info', async () => {
@@ -340,7 +346,7 @@ describe('UtilityService', () => {
   test('broadcastEvent: Broadcasts event on rootScope', () => {
     utilitySvc.broadcastEvent('testEvent' as any, ['data']);
 
-    expect(mock$rootScope.$broadcast).toBeCalledWith('testEvent', ['data']);
+    expect(mock$rootScope.$broadcast).toHaveBeenCalledWith('testEvent', ['data']);
   });
 
   test('checkCurrentRoute: Returns true when current path starts with route', () => {
@@ -380,7 +386,7 @@ describe('UtilityService', () => {
     const result = await utilitySvc.getInstallationId();
 
     expect(result).toBeTruthy();
-    expect(mockStoreSvc.set).toBeCalled();
+    expect(mockStoreSvc.set).toHaveBeenCalled();
   });
 
   test('uuidv4: Generates a valid UUID v4 string', () => {

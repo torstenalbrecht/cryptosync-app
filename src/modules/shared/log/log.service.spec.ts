@@ -1,4 +1,3 @@
-// eslint-disable-next-line unused-imports/no-unused-imports-ts
 import stackTrace from 'stacktrace-js';
 import { $injector, $log, $q } from '../../../test/mock-services';
 import { BaseError } from '../errors/errors';
@@ -10,6 +9,7 @@ import { LogService } from './log.service';
 
 jest.mock('stacktrace-js', () => {
   return {
+    __esModule: true,
     default: {
       fromError: jest.fn()
     }
@@ -58,7 +58,7 @@ describe('LogService', () => {
 
     await logSvc.clear();
 
-    expect(storeSvcRemoveSpy).toBeCalledWith(StoreKey.TraceLog);
+    expect(storeSvcRemoveSpy).toHaveBeenCalledWith(StoreKey.TraceLog);
   });
 
   test('logError: Does not log an error that has already been logged', async () => {
@@ -70,7 +70,7 @@ describe('LogService', () => {
 
     await logSvc.logError(testError as BaseError);
 
-    expect($logWarnSpy).not.toBeCalled();
+    expect($logWarnSpy).not.toHaveBeenCalled();
   });
 
   test('logError: Logs error to console', async () => {
@@ -83,7 +83,7 @@ describe('LogService', () => {
 
     await logSvc.logError(testError as BaseError);
 
-    expect($logWarnSpy).toBeCalledWith(
+    expect($logWarnSpy).toHaveBeenCalledWith(
       expect.objectContaining({
         name: 'TEST_ERROR'
       })
@@ -101,7 +101,7 @@ describe('LogService', () => {
 
     await logSvc.logError(testError as BaseError, testMessage);
 
-    expect($logWarnSpy).toBeCalledWith(
+    expect($logWarnSpy).toHaveBeenCalledWith(
       'TEST_LOG_MESSAGE',
       expect.objectContaining({
         name: 'TEST_ERROR'
@@ -116,8 +116,8 @@ describe('LogService', () => {
 
     await logSvc.logError(testError as BaseError);
 
-    expect(storeSvcSetSpy).toBeCalledTimes(1);
-    expect(storeSvcSetSpy).toBeCalledWith(
+    expect(storeSvcSetSpy).toHaveBeenCalledTimes(1);
+    expect(storeSvcSetSpy).toHaveBeenCalledWith(
       StoreKey.TraceLog,
       expect.objectContaining({
         level: LogLevel.Error,
@@ -137,7 +137,7 @@ describe('LogService', () => {
 
     await logSvc.logError(testError as BaseError);
 
-    expect(storeSvcSetSpy).toBeCalledWith(
+    expect(storeSvcSetSpy).toHaveBeenCalledWith(
       expect.any(String),
       expect.not.objectContaining({
         message: ''
@@ -152,7 +152,7 @@ describe('LogService', () => {
 
     await logSvc.logInfo(testMessage);
 
-    expect($logInfoSpy).not.toBeCalled();
+    expect($logInfoSpy).not.toHaveBeenCalled();
   });
 
   test('logInfo: Logs supplied message to console', async () => {
@@ -163,7 +163,7 @@ describe('LogService', () => {
 
     await logSvc.logInfo(testMessage);
 
-    expect($logInfoSpy).toBeCalledWith('TEST_LOG_MESSAGE');
+    expect($logInfoSpy).toHaveBeenCalledWith('TEST_LOG_MESSAGE');
   });
 
   test('logInfo: Adds trace log entry to store service using TraceLog store key', async () => {
@@ -173,8 +173,8 @@ describe('LogService', () => {
 
     await logSvc.logInfo(testMessage);
 
-    expect(storeSvcSetSpy).toBeCalledTimes(1);
-    expect(storeSvcSetSpy).toBeCalledWith(
+    expect(storeSvcSetSpy).toHaveBeenCalledTimes(1);
+    expect(storeSvcSetSpy).toHaveBeenCalledWith(
       StoreKey.TraceLog,
       expect.objectContaining({
         level: LogLevel.Trace,
@@ -191,7 +191,7 @@ describe('LogService', () => {
 
     await logSvc.logWarning(testMessage);
 
-    expect($logWarnSpy).not.toBeCalled();
+    expect($logWarnSpy).not.toHaveBeenCalled();
   });
 
   test('logWarning: Logs supplied message to console', async () => {
@@ -202,7 +202,7 @@ describe('LogService', () => {
 
     await logSvc.logWarning(testMessage);
 
-    expect($logWarnSpy).toBeCalledWith('TEST_LOG_MESSAGE');
+    expect($logWarnSpy).toHaveBeenCalledWith('TEST_LOG_MESSAGE');
   });
 
   test('logWarning: Adds trace log entry to store service using TraceLog store key', async () => {
@@ -212,8 +212,8 @@ describe('LogService', () => {
 
     await logSvc.logWarning(testMessage);
 
-    expect(storeSvcSetSpy).toBeCalledTimes(1);
-    expect(storeSvcSetSpy).toBeCalledWith(
+    expect(storeSvcSetSpy).toHaveBeenCalledTimes(1);
+    expect(storeSvcSetSpy).toHaveBeenCalledWith(
       StoreKey.TraceLog,
       expect.objectContaining({
         level: LogLevel.Warn,

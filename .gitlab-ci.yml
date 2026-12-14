@@ -1,0 +1,39 @@
+stages: [test, build]
+
+default:
+  image: node:22
+  cache:
+    key:
+      files: [package-lock.json]
+    paths: [.npm/]
+  before_script:
+    - npm ci --cache .npm --prefer-offline --no-audit --no-fund
+
+lint:
+  stage: test
+  script:
+    - npm run typecheck
+    - npm run lint
+
+test:
+  stage: test
+  script:
+    - npm test
+  coverage: '/All files[^|]*\|[^|]*\s+([\d\.]+)/'
+
+.package:
+  stage: build
+  artifacts:
+    paths: [dist/]
+    expire_in: 30 days
+
+package:firefox:
+  extends: .package
+  script:
+    - npm run package:firefox
+
+package:chromium:
+  extends: .package
+  allow_failure: true # Manifest V2 – does not load in current Chrome until migrated to MV3
+  script:
+    - npm run package:chromium
