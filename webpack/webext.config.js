@@ -27,7 +27,7 @@ const convertI18nForWebExt = (i18n) => {
   }, {});
 };
 
-module.exports = (env, argv) => {
+module.exports = (env, argv, { manifestPath = './res/webext/manifest.json' } = {}) => {
   const baseConfig = BaseConfig(env, argv);
   return {
     ...baseConfig,
@@ -68,7 +68,7 @@ module.exports = (env, argv) => {
             from: './res/webext/images'
           },
           {
-            from: './res/webext/manifest.json',
+            from: manifestPath,
             to: '../manifest.json',
             transform: (buffer) => {
               // Set version in webext manifest

@@ -75,7 +75,8 @@ module.exports = (env, argv) => {
           splitChunks: {
             cacheGroups: {
               vendor: {
-                chunks: 'all',
+                // The MV3 service worker can't load shared chunks, so it is bundled standalone
+                chunks: (chunk) => chunk.name !== 'service-worker',
                 name: 'vendor',
                 test: /node_modules/
               }

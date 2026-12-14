@@ -198,13 +198,7 @@ export abstract class WebExtPlatformService implements PlatformService {
         return metadata;
       }
 
-      return browser.tabs
-        .executeScript(activeTab.id, { file: this.contentScriptUrl })
-        .then(() => {
-          return browser.tabs.executeScript(activeTab.id, {
-            code: 'WebpageMetadataCollecter.CollectMetadata();'
-          });
-        })
+      return this.executeMetadataCollecter(activeTab.id)
         .then((response) => {
           if (response?.length && response?.[0]) {
             [metadata] = response;
@@ -220,6 +214,33 @@ export abstract class WebExtPlatformService implements PlatformService {
           return metadata;
         });
     });
+  }
+
+  private executeMetadataCollecter(tabId: number): Promise<WebpageMetadata[]> {
+    // Manifest V3 (Chromium): tabs.executeScript was replaced by the scripting API
+    const scripting = (browser as any).scripting;
+    if (scripting?.executeScript) {
+      return scripting
+        .executeScript({ files: [this.contentScriptUrl], target: { tabId } })
+        .then(() =>
+          scripting.executeScript({
+            func: () => (window as any).WebpageMetadataCollecter.CollectMetadata(),
+            target: { tabId }
+          })
+        )
+        .then((results: { result: WebpageMetadata }[]) => results?.map((x) => x.result));
+    }
+
+    return browser.tabs.executeScript(tabId, { file: this.contentScriptUrl }).then(() => {
+      return browser.tabs.executeScript(tabId, {
+        code: 'WebpageMetadataCollecter.CollectMetadata();'
+      }) as Promise<WebpageMetadata[]>;
+    });
+  }
+
+  /** Toolbar button API: `action` in Manifest V3, `browserAction` in Manifest V2. */
+  private get toolbarAction(): typeof browser.browserAction {
+    return (browser as any).action ?? browser.browserAction;
   }
 
   getPlatformInfo(): PlatformInfo {
@@ -308,7 +329,7 @@ export abstract class WebExtPlatformService implements PlatformService {
       const iconUpdated = this.$q.defer<void>();
       const titleUpdated = this.$q.defer<void>();
 
-      browser.browserAction.getTitle({}).then((currentTitle) => {
+      this.toolbarAction.getTitle({}).then((currentTitle) => {
         // Don't do anything if browser action title hasn't changed
         if (newTitle === currentTitle) {
           return resolve();
@@ -317,14 +338,14 @@ export abstract class WebExtPlatformService implements PlatformService {
         // Set a delay if finished syncing to prevent flickering when executing many syncs
         if (currentTitle.indexOf(syncingTitle) > 0 && newTitle.indexOf(syncedTitle)) {
           this.refreshInterfaceTimeout = this.$timeout(() => {
-            browser.browserAction.setIcon({ path: iconPath });
-            browser.browserAction.setTitle({ title: newTitle });
+            this.toolbarAction.setIcon({ path: iconPath });
+            this.toolbarAction.setTitle({ title: newTitle });
           }, 350);
           iconUpdated.resolve();
           titleUpdated.resolve();
         } else {
-          browser.browserAction.setIcon({ path: iconPath }).then(iconUpdated.resolve);
-          browser.browserAction.setTitle({ title: newTitle }).then(titleUpdated.resolve);
+          this.toolbarAction.setIcon({ path: iconPath }).then(iconUpdated.resolve);
+          this.toolbarAction.setTitle({ title: newTitle }).then(titleUpdated.resolve);
         }
 
         this.$q.all([iconUpdated, titleUpdated]).then(resolve).catch(reject);
