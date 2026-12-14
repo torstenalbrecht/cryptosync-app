@@ -34,6 +34,5 @@ package:firefox:
 
 package:chromium:
   extends: .package
-  allow_failure: true # Manifest V2 – does not load in current Chrome until migrated to MV3
   script:
     - npm run package:chromium
