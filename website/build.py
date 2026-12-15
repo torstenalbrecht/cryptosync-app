@@ -55,6 +55,7 @@ def render(lang):
     if not site_url:
         # Without a known domain, drop the absolute hreflang links rather than emit broken ones
         out = re.sub(r'<link rel="alternate" hreflang="\w+" href="/[^"]*">\n', '', out)
+        out = re.sub(r'<link rel="canonical" href="/[^"]*">\n', '', out)
     missing = re.findall(r'\{\{\w+\}\}', out)
     assert not missing, missing
     target = OUT / page['dir'] / 'index.html'

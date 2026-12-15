@@ -8,6 +8,7 @@ CryptoSync syncs your bookmarks between your desktop browsers and lets you acces
 
 CryptoSync is a maintained fork of [xBrowserSync](https://github.com/xbrowsersync/app). See [Changes from xBrowserSync](#changes-from-xbrowsersync).
 
+- **Website:** [cryptosync.torstenalbrecht.com](https://cryptosync.torstenalbrecht.com)
 - **Server:** [cryptosync-api](https://gitlab.com/torstenalbrecht/apps/cryptosync-api) (Node.js + MongoDB, Docker Compose)
 - **Downloads:** [Releases](https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases)
 - **Issues:** [Issue tracker](https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues)
