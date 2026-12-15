@@ -1,4 +1,4 @@
-stages: [test, build]
+stages: [test, build, deploy]
 
 default:
   image: node:22
@@ -36,3 +36,19 @@ package:chromium:
   extends: .package
   script:
     - npm run package:chromium
+
+# Project website (website/) on GitLab Pages; set the custom domain under Deploy > Pages
+pages:
+  stage: deploy
+  image: python:3.12-alpine
+  needs: []
+  cache: []
+  before_script: []
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+      changes: [website/**/*, res/branding/**/*]
+  script:
+    - python3 website/build.py
+    - mv website/public public
+  artifacts:
+    paths: [public]
