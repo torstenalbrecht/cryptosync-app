@@ -118,6 +118,10 @@ Release APKs are signed with your own key: put your keystore at `res/android/cry
 SIGNING_ALIAS=… SIGNING_PASSWORD=… SIGNING_STORE_PASSWORD=… npm run package:android
 ```
 
+### Website
+
+The project website lives in `website/` (English and German, no cookies or trackers) and is deployed with GitLab Pages by the `pages` CI job. See [website/README.md](website/README.md) for building it and setting up a custom domain.
+
 ### Icons
 
 All icons (extension, toolbar status icons, Android launcher and splash, store icon) are generated from one definition:
