@@ -19,7 +19,7 @@ open website/public/index.html
 
 ## Deployment with GitLab Pages
 
-The `pages` job in `.gitlab-ci.yml` builds and publishes the site whenever `website/` changes on the default branch. It is served at https://cryptosync.torstenalbrecht.com (custom domain) and at `https://torstenalbrecht.gitlab.io/apps/cryptosync-app/`.
+The `pages` job in `.gitlab-ci.yml` builds and publishes the site whenever `website/` changes on the default branch. It is served at https://cryptosync.torstenalbrecht.com (custom domain) and at `https://powertothepeople.gitlab.io/cryptosync-app/`.
 
 ### Custom domain
 
@@ -29,7 +29,7 @@ The `pages` job in `.gitlab-ci.yml` builds and publishes the site whenever `webs
 
    | Domain type | Record | Value |
    | --- | --- | --- |
-   | Subdomain (`cryptosync.example.org`) | `CNAME` | `torstenalbrecht.gitlab.io` |
+   | Subdomain (`cryptosync.example.org`) | `CNAME` | `powertothepeople.gitlab.io` |
    | Root domain (`example.org`) | `A` / `AAAA` | `35.185.44.232` / `2600:1901:0:7b8a::` |
    | Both | `TXT` on `_gitlab-pages-verification-code.<domain>` | the verification code from GitLab |
 

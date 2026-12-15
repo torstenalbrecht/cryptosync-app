@@ -1,6 +1,6 @@
 CryptoSync is a free and open-source tool for syncing your bookmarks between your desktop browsers and your Android device. Your data is encrypted on your device before it leaves it, so only you can read it, not even whoever runs the sync service.
 
-CryptoSync does not come with a public sync service: you sync to a service you run yourself or trust. The server is open source as well and runs with Docker Compose (https://gitlab.com/torstenalbrecht/apps/cryptosync-api).
+CryptoSync does not come with a public sync service: you sync to a service you run yourself or trust. The server is open source as well and runs with Docker Compose (https://gitlab.com/powertothepeople/cryptosync-api).
 
 The Android app gives you access to the bookmarks you synced with the CryptoSync browser extension. Scan your sync ID QR code from the extension's settings and enter your password to connect. Add new bookmarks by sharing from your favourite apps (browsers, YouTube, Spotify and any other app that shares URLs); CryptoSync fills in the bookmark details for you.
 
@@ -15,4 +15,4 @@ Key features:
 ★ Back up and restore your data.
 ★ No telemetry.
 
-CryptoSync is a fork of xBrowserSync and is licensed under the GPL-3.0. Source code and issue tracker: https://gitlab.com/torstenalbrecht/apps/cryptosync-app
+CryptoSync is a fork of xBrowserSync and is licensed under the GPL-3.0. Source code and issue tracker: https://gitlab.com/powertothepeople/cryptosync-app

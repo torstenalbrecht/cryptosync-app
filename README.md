@@ -9,9 +9,9 @@ CryptoSync syncs your bookmarks between your desktop browsers and lets you acces
 CryptoSync is a maintained fork of [xBrowserSync](https://github.com/xbrowsersync/app). See [Changes from xBrowserSync](#changes-from-xbrowsersync).
 
 - **Website:** [cryptosync.torstenalbrecht.com](https://cryptosync.torstenalbrecht.com)
-- **Server:** [cryptosync-api](https://gitlab.com/torstenalbrecht/apps/cryptosync-api) (Node.js + MongoDB, Docker Compose)
-- **Downloads:** [Releases](https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases)
-- **Issues:** [Issue tracker](https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues)
+- **Server:** [cryptosync-api](https://gitlab.com/powertothepeople/cryptosync-api) (Node.js + MongoDB, Docker Compose)
+- **Downloads:** [Releases](https://gitlab.com/powertothepeople/cryptosync-app/-/releases)
+- **Issues:** [Issue tracker](https://gitlab.com/powertothepeople/cryptosync-app/-/issues)
 
 ## Features
 
@@ -33,7 +33,7 @@ CryptoSync is a maintained fork of [xBrowserSync](https://github.com/xbrowsersyn
 
 ## Getting started
 
-1. **Run a sync service.** Set up [cryptosync-api](https://gitlab.com/torstenalbrecht/apps/cryptosync-api) (Docker Compose, a few minutes) or use a service run by someone you trust. Services compatible with the xBrowserSync API work as well.
+1. **Run a sync service.** Set up [cryptosync-api](https://gitlab.com/powertothepeople/cryptosync-api) (Docker Compose, a few minutes) or use a service run by someone you trust. Services compatible with the xBrowserSync API work as well.
 2. **Install the extension.**
    - Chromium: download the `.zip` from the releases, unzip it, open `chrome://extensions`, enable *Developer mode* and choose *Load unpacked*.
    - Firefox: install the `.xpi` (it has to be signed by Mozilla for release versions of Firefox).
