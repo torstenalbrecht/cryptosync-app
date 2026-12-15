@@ -86,7 +86,9 @@
     "art_bm3": "Project notes",
     "art_bm4": "Train timetable",
     "art_bm4_short": "Train time…",
-    "art_bm5": "Bikepacking gear list"
+    "art_bm5": "Bikepacking gear list",
+    "dl": "Download",
+    "releases_label": "All releases"
   },
   "de": {
     "title": "CryptoSync – verschlüsselter Lesezeichen-Sync",
@@ -175,6 +177,8 @@
     "art_bm3": "Projektnotizen",
     "art_bm4": "Fahrplan Hannover",
     "art_bm4_short": "Fahrplan…",
-    "art_bm5": "Bikepacking-Packliste"
+    "art_bm5": "Bikepacking-Packliste",
+    "dl": "Download",
+    "releases_label": "Alle Releases"
   }
 }

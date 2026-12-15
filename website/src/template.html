@@ -206,19 +206,20 @@ header.hero{background:var(--field);color:var(--fieldink);padding-top:clamp(28px
 
 <style>
 #platforms .rows{display:grid;gap:10px;margin-top:22px}
-#platforms .row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.2fr);gap:12px;align-items:center;padding:16px 20px;border-radius:12px;background:var(--panel)}
+#platforms .row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.7fr) minmax(0,1.6fr) auto;gap:12px;align-items:center;padding:16px 20px;border-radius:12px;background:var(--panel)}
 #platforms .row b{font-size:18px}
 #platforms .tag{justify-self:start;background:var(--teal);color:#0d1b2a;font-weight:700;font-size:14px;padding:4px 10px;border-radius:99px}
-#platforms .row span:last-child{color:var(--soft);font-size:15px}
+#platforms .row span:nth-child(3){color:var(--soft);font-size:15px}
+#platforms .dl{font-weight:700;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;justify-self:start}
 @media(max-width:640px){#platforms .row{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="platforms" class="band">
   <div class="wrap">
     <h2>{{platforms_title}}</h2>
     <div class="rows">
-      <div class="row"><b>Chrome · Edge · Brave</b><span class="tag">Manifest V3</span><span>{{plat_chromium}}</span></div>
-      <div class="row"><b>Firefox</b><span class="tag">140+</span><span>{{plat_firefox}}</span></div>
-      <div class="row"><b>Android</b><span class="tag">APK</span><span>{{plat_android}}</span></div>
+      <div class="row"><b>Chrome · Edge · Brave</b><span class="tag">Manifest V3</span><span>{{plat_chromium}}</span><a class="dl" href="{{dl_chromium}}">{{dl}} .zip</a></div>
+      <div class="row"><b>Firefox</b><span class="tag">140+</span><span>{{plat_firefox}}</span><a class="dl" href="{{dl_firefox}}">{{dl}} .xpi</a></div>
+      <div class="row"><b>Android</b><span class="tag">APK</span><span>{{plat_android}}</span><a class="dl" href="{{releases}}">{{releases_label}}</a></div>
     </div>
   </div>
 </section>

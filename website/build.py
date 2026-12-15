@@ -49,6 +49,9 @@ def render(lang):
         app_repo=config['app_repo'],
         api_repo=config['api_repo'],
         releases=f"{config['app_repo']}/-/releases",
+        # Stable links to the newest release's packages (created by scripts/gitlab-release.py)
+        dl_chromium=f"{config['app_repo']}/-/releases/permalink/latest/downloads/cryptosync_chromium.zip",
+        dl_firefox=f"{config['app_repo']}/-/releases/permalink/latest/downloads/cryptosync_firefox.xpi",
         legal_links=legal_links(t),
     )
     out = re.sub(r'\{\{(\w+)\}\}', lambda m: values[m.group(1)], template)
