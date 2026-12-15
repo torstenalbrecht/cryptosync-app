@@ -6,10 +6,10 @@
   "license": "GPL-3.0-only",
   "repository": {
     "type": "git",
-    "url": "https://gitlab.com/torstenalbrecht/apps/cryptosync-app.git"
+    "url": "https://gitlab.com/powertothepeople/cryptosync-app.git"
   },
   "bugs": {
-    "url": "https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues"
+    "url": "https://gitlab.com/powertothepeople/cryptosync-app/-/issues"
   },
   "scripts": {
     "test": "jest --coverage --passWithNoTests",

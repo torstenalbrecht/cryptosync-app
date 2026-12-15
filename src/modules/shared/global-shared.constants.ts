@@ -26,9 +26,8 @@ export default {
   QrCode: {
     Delimiter: '|$$|'
   },
-  ReleaseNotesUrlStem: 'https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases/v',
-  ReleaseLatestUrl:
-    'https://gitlab.com/api/v4/projects/torstenalbrecht%2Fapps%2Fcryptosync-app/releases/permalink/latest',
+  ReleaseNotesUrlStem: 'https://gitlab.com/powertothepeople/cryptosync-app/-/releases/v',
+  ReleaseLatestUrl: 'https://gitlab.com/api/v4/projects/powertothepeople%2Fcryptosync-app/releases/permalink/latest',
   Title: 'CryptoSync',
   URL: {
     // Set at build time via CRYPTOSYNC_DEFAULT_SERVICE_URL; empty means the user enters their own service
