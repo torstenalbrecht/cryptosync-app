@@ -1,12 +1,12 @@
 {
-  "name": "com.xbrowsersync.android",
-  "displayName": "xBrowserSync",
+  "name": "com.torstenalbrecht.cryptosync",
+  "displayName": "CryptoSync",
   "version": "1.8.0",
-  "description": "xBrowserSync mobile app for Android.",
+  "description": "CryptoSync mobile app for Android.",
   "keywords": [
     "ecosystem:cordova"
   ],
-  "author": "xBrowserSync",
+  "author": "Torsten Albrecht",
   "license": "GPL-3.0-only",
   "dependencies": {
     "com-darryncampbell-cordova-plugin-intent": "^2.0.0",

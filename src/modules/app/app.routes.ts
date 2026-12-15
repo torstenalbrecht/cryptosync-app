@@ -60,20 +60,10 @@ export class AppRoutesModule {}
           controllerAs: 'vm',
           template: require('./app-settings/app-settings.controller.html')
         })
-        .when(`${RoutePath.Support}`, {
-          controller: 'AppController',
-          controllerAs: 'vm',
-          template: require('./app-support/app-support.controller.html')
-        })
         .when(`${RoutePath.SyncRemoved}`, {
           controller: 'AppController',
           controllerAs: 'vm',
           template: require('./app-sync-removed/app-sync-removed.controller.html')
-        })
-        .when(`${RoutePath.TelemetryCheck}`, {
-          controller: 'AppController',
-          controllerAs: 'vm',
-          template: require('./app-telemetry/app-telemetry.controller.html')
         })
         .when(`${RoutePath.Updated}`, {
           controller: 'AppController',

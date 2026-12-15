@@ -3,12 +3,12 @@
     "AppUpdateAvailable": {
       "Title": {
         "key": "Alert_AppUpdateAvailable_Title",
-        "default": "xBrowserSync の更新があります"
+        "default": "CryptoSync の更新があります"
       },
       "Message": {
         "key": "Alert_AppUpdateAvailable_Message",
         "default": "{version} はダウンロード可能です。詳細はクリックしてください。",
-        "android": "xBrowserSync {version} をダウンロードできます。"
+        "android": "CryptoSync {version} をダウンロードできます。"
       }
     },
     "AppUpdated": {
@@ -18,7 +18,7 @@
       },
       "Message": {
         "key": "Alert_AppUpdated_Message",
-        "default": "xBrowserSync が更新されました。同期は無効になりました。アップグレードプロセスを完了するには同期を再度有効にしてください。"
+        "default": "CryptoSync が更新されました。同期は無効になりました。アップグレードプロセスを完了するには同期を再度有効にしてください。"
       }
     },
     "BookmarkCreated": {
@@ -55,7 +55,7 @@
     },
     "Title": {
       "key": "App_Title",
-      "default": "xBrowserSync "
+      "default": "CryptoSync "
     }
   },
   "Bookmarks": {
@@ -168,7 +168,7 @@
       },
       "Title": {
         "key": "Error_ContainerChanged_Title",
-        "default": "xBrowserSync はフォルダを変更しました"
+        "default": "CryptoSync はフォルダを変更しました"
       }
     },
     "DailyNewSyncLimitReached": {
@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "問題が解決しない場合は、 <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>問題</a> を報告してください。"
+        "default": "問題が解決しない場合は、 <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>問題</a> を報告してください。"
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -244,7 +244,7 @@
     "HttpRequestFailed": {
       "Message": {
         "key": "Error_HttpRequestFailed_Message",
-        "default": "ネットワーク接続を確認して、再試行してください。 問題が解決しない場合は、xBrowserSyncサービスに問題がある可能性があります。"
+        "default": "ネットワーク接続を確認して、再試行してください。 問題が解決しない場合は、CryptoSyncサービスに問題がある可能性があります。"
       },
       "Title": {
         "key": "Error_HttpRequestFailed_Title",
@@ -274,11 +274,11 @@
     "InvalidService": {
       "Message": {
         "key": "Error_InvalidService_Message",
-        "default": "このサーバのURLは有効なxBrowserSyncサービスではありません。"
+        "default": "このサーバのURLは有効なCryptoSyncサービスではありません。"
       },
       "Title": {
         "key": "Error_InvalidService_Title",
-        "default": "無効なxBrowserSyncサービス"
+        "default": "無効なCryptoSyncサービス"
       }
     },
     "LocalContainerNotFound": {
@@ -364,7 +364,7 @@
     "ServiceOffline": {
       "Message": {
         "key": "Error_ServiceOffline_Message",
-        "default": "xBrowserSyncサービスは現在オフラインです。後でもう一度お試しください。"
+        "default": "CryptoSyncサービスは現在オフラインです。後でもう一度お試しください。"
       },
       "Title": {
         "key": "Error_ServiceOffline_Title",
@@ -391,12 +391,12 @@
       "Restore": {
         "Message": {
           "key": "Error_SyncVersionNotSupported_Restore_Message",
-          "default": "このバージョンの xBrowserSync では、バックアップデータを復元することはできません。"
+          "default": "このバージョンの CryptoSync では、バックアップデータを復元することはできません。"
         }
       },
       "Message": {
         "key": "Error_SyncVersionNotSupported_Message",
-        "default": "同期が以降のバージョンにアップグレードされたため、この ID はこの xBrowserSync のバージョンと同期できません。"
+        "default": "同期が以降のバージョンにアップグレードされたため、この ID はこの CryptoSync のバージョンと同期できません。"
       },
       "Title": {
         "key": "Error_SyncVersionNotSupported_Title",
@@ -436,8 +436,8 @@
     "UpgradeFailed": {
       "Message": {
         "key": "Error_UpgradeFailed_Message",
-        "android": "アプリの再起動時にアップグレードが再試行されます。問題が解決しない場合は、xBrowserSync を再インストールしてください。",
-        "default": "アップグレードを再試行するためにブラウザを再起動してください。問題が解決しない場合は、xBrowserSync を再インストールしてください。"
+        "android": "アプリの再起動時にアップグレードが再試行されます。問題が解決しない場合は、CryptoSync を再インストールしてください。",
+        "default": "アップグレードを再試行するためにブラウザを再起動してください。問題が解決しない場合は、CryptoSync を再インストールしてください。"
       },
       "Title": {
         "key": "Error_UpgradeFailed_Title",
@@ -559,43 +559,43 @@
     "Help": {
       "AddingBookmarks": {
         "key": "View_Help_AddingBookmarks",
-        "default": "<h4>ブックマークを追加する</h4><p> 検索パネルのブックマーク アイコンをクリックして、現在のページをブックマークに追加します。ブックマークのプロパティは自動的に入力されますが、より良い検索結果を得るために、説明といくつかのタグを追加してください。</p><p> 別の方法として、通常どおりブラウザの「このページをブックマーク」ボタンをクリックするだけで、xBrowserSync がブックマークのプロパティを自動的に入力します (これを動作させるには、追加の許可が必要です。設定パネルを確認してください)。</p>",
-        "android": "<h4>ブックマークの追加</h4><p>ブラウザ、YouTube、Spotifyなど、URLを共有するすべてのアプリからxBrowserSyncに共有することで、簡単にブックマークを追加できます。</p><p>ブックマークのプロパティはあなたのために取得されますが、より良い検索結果を得るために、説明といくつかのタグを追加してください。</p>"
+        "default": "<h4>ブックマークを追加する</h4><p> 検索パネルのブックマーク アイコンをクリックして、現在のページをブックマークに追加します。ブックマークのプロパティは自動的に入力されますが、より良い検索結果を得るために、説明といくつかのタグを追加してください。</p><p> 別の方法として、通常どおりブラウザの「このページをブックマーク」ボタンをクリックするだけで、CryptoSync がブックマークのプロパティを自動的に入力します (これを動作させるには、追加の許可が必要です。設定パネルを確認してください)。</p>",
+        "android": "<h4>ブックマークの追加</h4><p>ブラウザ、YouTube、Spotifyなど、URLを共有するすべてのアプリからCryptoSyncに共有することで、簡単にブックマークを追加できます。</p><p>ブックマークのプロパティはあなたのために取得されますが、より良い検索結果を得るために、説明といくつかのタグを追加してください。</p>"
       },
       "BackingUp": {
         "key": "View_Help_BackingUp",
-        "default": "<h4>バックアップすることを忘れないでください</h4> <p> xBrowserSyncを使用する場合、データはあなたの責任ですので、賢く、必ずバックアップを取ってください。</p> <p>設定パネルに移動して、バックアップしてください。 暗号化されていないデータをローカルファイルに保存します。必要に応じてデータを復元できます。</p> <p>ローカルブラウザのデータが破損し、バックアップがない場合は、いつでもデータをリセットできます。 xBrowserSyncは初期状態に戻ります。</p>",
-        "android": "<h4>バックアップすることを忘れないでください</h4> <p> xBrowserSyncを使用する場合、データ管理はあなたの義務ですので、必ずバックアップを取ってください。</p> <p>設定パネルに移動して、バックアップしてください。 暗号化されていないデータをローカルファイルに保存します。このファイルを使用して、必要に応じてデータを復元できます。</p>"
+        "default": "<h4>バックアップすることを忘れないでください</h4> <p> CryptoSyncを使用する場合、データはあなたの責任ですので、賢く、必ずバックアップを取ってください。</p> <p>設定パネルに移動して、バックアップしてください。 暗号化されていないデータをローカルファイルに保存します。必要に応じてデータを復元できます。</p> <p>ローカルブラウザのデータが破損し、バックアップがない場合は、いつでもデータをリセットできます。 CryptoSyncは初期状態に戻ります。</p>",
+        "android": "<h4>バックアップすることを忘れないでください</h4> <p> CryptoSyncを使用する場合、データ管理はあなたの義務ですので、必ずバックアップを取ってください。</p> <p>設定パネルに移動して、バックアップしてください。 暗号化されていないデータをローカルファイルに保存します。このファイルを使用して、必要に応じてデータを復元できます。</p>"
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>始める前に</h4> <p> xBrowserSyncはローカルブラウザデータを変更するため、万が一の場合や、他のブラウザ同期サービスやツールを使用している場合は、ブックマークや他のブラウザデータをバックアップすることをお勧めします（ <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'> Google Chromeの同期</a>など）競合を避けるために無効にしてください。</p>",
-        "brave": "<h4>始める前に</h4> <p> xBrowserSyncはローカルブラウザデータを変更するため、万が一の場合や、他のブラウザ同期サービスやツールを使用している場合は、ブックマークや他のブラウザデータをバックアップすることをお勧めします（ <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'> Braveの同期</a>など）競合を避けるために無効にしてください。</p>",
-        "edge": "<h4>始める前に</h4> <p> xBrowserSyncはローカルブラウザデータを変更するため、万が一の場合や、他のブラウザ同期サービスやツールを使用している場合は、ブックマークや他のブラウザデータをバックアップすることをお勧めします（ <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'> Edgeの同期</a>など）競合を避けるために無効にしてください。</p>",
-        "firefox": "<h4>始める前に</h4> <p> xBrowserSyncはローカルブラウザデータを変更するため、万が一の場合や、他のブラウザ同期サービスやツールを使用している場合は、ブックマークや他のブラウザデータをバックアップすることをお勧めします（ <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'> Firefoxの同期</a>など）競合を避けるために無効にしてください。</p>"
+        "default": "<h4>始める前に</h4> <p> CryptoSyncはローカルブラウザデータを変更するため、万が一の場合や、他のブラウザ同期サービスやツールを使用している場合は、ブックマークや他のブラウザデータをバックアップすることをお勧めします（ <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Google Chromeの同期</a>など）競合を避けるために無効にしてください。</p>",
+        "brave": "<h4>始める前に</h4> <p> CryptoSyncはローカルブラウザデータを変更するため、万が一の場合や、他のブラウザ同期サービスやツールを使用している場合は、ブックマークや他のブラウザデータをバックアップすることをお勧めします（ <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Braveの同期</a>など）競合を避けるために無効にしてください。</p>",
+        "edge": "<h4>始める前に</h4> <p> CryptoSyncはローカルブラウザデータを変更するため、万が一の場合や、他のブラウザ同期サービスやツールを使用している場合は、ブックマークや他のブラウザデータをバックアップすることをお勧めします（ <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Edgeの同期</a>など）競合を避けるために無効にしてください。</p>",
+        "firefox": "<h4>始める前に</h4> <p> CryptoSyncはローカルブラウザデータを変更するため、万が一の場合や、他のブラウザ同期サービスやツールを使用している場合は、ブックマークや他のブラウザデータをバックアップすることをお勧めします（ <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Firefoxの同期</a>など）競合を避けるために無効にしてください。</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
-        "default": "<h4>既存のIDで同期する</h4><p>「すでに同期IDをお持ちの方はこちら」をクリックして、既存の同期IDとパスワードを入力します。</p><p>xBrowserSyncは、ローカルに保存されたパスワードを使用して暗号化されたデータを取得して復号化し、復号化されたデータから再入力する前にローカルブックマークを消去します。</p><p>同期されると、xBrowserSyncは15分ごとにバックグラウンドで同期データの更新をチェックし、必要に応じてローカルブックマークを自動的に更新します。また、同期されたデータの利用可能な更新を設定パネルで手動で同期することもできます</p>。",
-        "android": "<h4>既存のIDで同期する</h4><p>まず、xBrowserSyncデスクトップ・ブラウザ拡張機能の設定パネルにある同期IDのQRコードをスキャンします（同期IDをクリックすると表示されます）。</p><p>また、別のxBrowserSyncサービスに同期している場合は、それが設定パネルで設定されたアクティブなサービスであることを確認してください。</p>"
+        "default": "<h4>既存のIDで同期する</h4><p>「すでに同期IDをお持ちの方はこちら」をクリックして、既存の同期IDとパスワードを入力します。</p><p>CryptoSyncは、ローカルに保存されたパスワードを使用して暗号化されたデータを取得して復号化し、復号化されたデータから再入力する前にローカルブックマークを消去します。</p><p>同期されると、CryptoSyncは15分ごとにバックグラウンドで同期データの更新をチェックし、必要に応じてローカルブックマークを自動的に更新します。また、同期されたデータの利用可能な更新を設定パネルで手動で同期することもできます</p>。",
+        "android": "<h4>既存のIDで同期する</h4><p>まず、CryptoSyncデスクトップ・ブラウザ拡張機能の設定パネルにある同期IDのQRコードをスキャンします（同期IDをクリックすると表示されます）。</p><p>また、別のCryptoSyncサービスに同期している場合は、それが設定パネルで設定されたアクティブなサービスであることを確認してください。</p>"
       },
       "FirstSync": {
         "key": "View_Help_FirstSync",
-        "default": "<h4>Syncing for first time</h4><p>xBrowserSync がブラウザ データを同期する前に、暗号化パスワードを提供する必要があります。リセットやリマインダーはありませんので、忘れてしまうと同期されたデータにアクセスできなくなります。</p><p>あなたのブラウザ データはパスワードで暗号化され、設定パネルで設定されたアクティブな xBrowserSync サービスに保存されます。</p><p>同期されると、ローカルのブックマークに加えた変更は、xBrowserSyncによって自動的に同期されます。</p>",
-        "android": "<h4>同期する前に</h4></p><p>xBrowserSync は、デスクトップ ブラウザ間でブラウザ データを積極的に同期します (モバイル ブラウザへの同期は現時点ではサポートされていません)。</p><p>まだ同期 ID を作成していない場合は、デスクトップ ブラウザで <a href='https://link.xbrowsersync.org/download' class='new-tab'>ダウンロード</a>してください。シンクを作成したら、このアプリで新しいシンクIDを使ってデータにアクセスできます</p>。"
+        "default": "<h4>Syncing for first time</h4><p>CryptoSync がブラウザ データを同期する前に、暗号化パスワードを提供する必要があります。リセットやリマインダーはありませんので、忘れてしまうと同期されたデータにアクセスできなくなります。</p><p>あなたのブラウザ データはパスワードで暗号化され、設定パネルで設定されたアクティブな CryptoSync サービスに保存されます。</p><p>同期されると、ローカルのブックマークに加えた変更は、CryptoSyncによって自動的に同期されます。</p>",
+        "android": "<h4>同期する前に</h4></p><p>CryptoSync は、デスクトップ ブラウザ間でブラウザ データを積極的に同期します (モバイル ブラウザへの同期は現時点ではサポートされていません)。</p><p>まだ同期 ID を作成していない場合は、デスクトップ ブラウザで <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>ダウンロード</a>してください。シンクを作成したら、このアプリで新しいシンクIDを使ってデータにアクセスできます</p>。"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>その他のサポート</h4><p> <a href='https://link.xbrowsersync.org/faqs' class='new-tab'>FAQ</a>では、最も一般的な質問に対する答えを見つけることができます。また、現在の<a href='https://link.xbrowsersync.org/known-issues' class='new-tab'>known issues</a>をチェックして、あなたの問題がそこに記載されているかどうかを確認してください。</p><p>あるいは、<a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>issue tracker</a>を使用して、問題を報告したり、新しい機能を要求したりしてください。</p>"
+        "default": "<h4>その他のサポート</h4><p> <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#faq' class='new-tab'>FAQ</a>では、最も一般的な質問に対する答えを見つけることができます。また、現在の<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>known issues</a>をチェックして、あなたの問題がそこに記載されているかどうかを確認してください。</p><p>あるいは、<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>issue tracker</a>を使用して、問題を報告したり、新しい機能を要求したりしてください。</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>モバイル化</h4> <p> xBrowserSync Androidアプリを使用して、移動中に同期されたブックマークにアクセスします。このアプリは、<a href = 'https：//link.xbrowsersync.org/download-android' class = 'newで入手できます。 -tab '> Google Play </a>ストア、<a href='https://link.xbrowsersync.org/fdroid' class='new-tab'> F-Droid </a>または<a href='https://link.xbrowsersync.org/app-releases-latest' class='new-tab'>直接ダウンロード</a></p>"
+        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
-        "default": "<h4>サポートされているネイティブ機能</h4> <p>ブックマークバーやブックマークマネージャーなど、ブラウザのネイティブブックマーク機能を引き続き使用してください。行った変更はすべてバックグラウンドで自動的に同期されます。</p> <p>既存のブックマークをフォルダに整理している場合でも心配はいりません。xBrowserSyncは既存のブックマーク階層を尊重して維持します。</p>",
-        "firefox": "<h4>サポートされているネイティブ機能</h4> <p>ブックマークツールバーやブックマークライブラリなど、ブラウザのネイティブブックマーク機能を引き続き使用してください。行った変更はすべてバックグラウンドで自動的に同期されます。</p> <p>既存のブックマークをフォルダに整理している場合でも心配はいりません。xBrowserSyncは既存のブックマーク階層を尊重して維持します。</p> <p>ただし、FirefoxのブックマークAPIはネイティブブックマークタグへのアクセスをまだサポートしていないため、 同期時に既存のタグは失われ、xBrowserSyncを介して追加されたタグはネイティブタグとして保存されません。</p>"
+        "default": "<h4>サポートされているネイティブ機能</h4> <p>ブックマークバーやブックマークマネージャーなど、ブラウザのネイティブブックマーク機能を引き続き使用してください。行った変更はすべてバックグラウンドで自動的に同期されます。</p> <p>既存のブックマークをフォルダに整理している場合でも心配はいりません。CryptoSyncは既存のブックマーク階層を尊重して維持します。</p>",
+        "firefox": "<h4>サポートされているネイティブ機能</h4> <p>ブックマークツールバーやブックマークライブラリなど、ブラウザのネイティブブックマーク機能を引き続き使用してください。行った変更はすべてバックグラウンドで自動的に同期されます。</p> <p>既存のブックマークをフォルダに整理している場合でも心配はいりません。CryptoSyncは既存のブックマーク階層を尊重して維持します。</p> <p>ただし、FirefoxのブックマークAPIはネイティブブックマークタグへのアクセスをまだサポートしていないため、 同期時に既存のタグは失われ、CryptoSyncを介して追加されたタグはネイティブタグとして保存されません。</p>"
       },
       "Previous": {
         "key": "View_Help_Previous",
@@ -604,27 +604,27 @@
       "Searching": {
         "key": "View_Help_Searching",
         "default": "<h4>ブックマークの検索</h4> <p>同期したら、Enterキーを押して最近のブックマークを表示するか、キーワードまたはURLを入力してブックマークを検索します。</p> <p>検索結果とブックマークフォルダを切り替えます。 階層全体を参照します。</p> <p>ブックマークを編集または削除するには、ブックマークにカーソルを合わせ、ブックマークのタイトルの横に表示されている編集アイコンをクリックします。</p>",
-        "android": "<h4>ブックマークの検索</h4> <p>同期すると、xBrowserSyncを開いたときにブックマークが時系列で表示されます。 検索ボックスにキーワードまたはURLを入力して、ブックマークを検索します。</p> <p>検索結果とブックマークフォルダを切り替えて、階層全体を参照します。</p> <p>ブックマークを長押しすると、ブックマークを長押しできます。 ブックマークを直接共有、変更、または削除します。</p>"
+        "android": "<h4>ブックマークの検索</h4> <p>同期すると、CryptoSyncを開いたときにブックマークが時系列で表示されます。 検索ボックスにキーワードまたはURLを入力して、ブックマークを検索します。</p> <p>検索結果とブックマークフォルダを切り替えて、階層全体を参照します。</p> <p>ブックマークを長押しすると、ブックマークを長押しできます。 ブックマークを直接共有、変更、または削除します。</p>"
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>別のサービスとの同期</h4> <p>デフォルトでは、データは<a href='https://link.xbrowsersync.org/api'class='new-tab'>公式xBrowserSyncサービスに同期されます </a>ただし、データを別のxBrowserSyncサービスに同期する場合は、同期する前にアクティブなサービスを切り替えることができます。</p> <p>利用可能な<a href='https://link.xbrowsersync.org/service-list' class='new-tab'> public xBrowserSync services </a>または<a href='https://link.xbrowsersync.org/api-repo' class='new-tab'>独自のサービスを実行</a>して、究極のセキュリティとプライバシーのためにプライベートで使用するか、より多くの人がxBrowserSyncを楽しめるようにパブリックで使用します。</p> <p> <strong>重要：</strong> xBrowserSync サービスはボランティアによって独立して運営されています。 サービス管理者はデータに対して責任を負わないため、定期的にバックアップすることを忘れないでください。</p>"
+        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
-        "default": "<h4>ショートカットを使用してください！</h4> <p>ブックマークをすばやく検索するには、デフォルトのキーボードショートカット（Ctrl + Space）を使用して拡張機能をアクティブにし、Enterキーを押して最近のブックマークを表示するか、入力を開始して検索します。</p> <p>ショートカットを変更するには、chrome://extensions/shortcutsにアクセスし、xBrowserSyncで使用可能なショートカットを更新します。</p>",
-        "brave": "<h4>ショートカットを使用してください！</h4> <p>ブックマークをすばやく検索するには、デフォルトのキーボードショートカット（Ctrl + Space）を使用して拡張機能をアクティブにし、Enterキーを押して最近のブックマークを表示するか、入力を開始して検索します。</p> <p>ショートカットを変更するには、brave://extensions/shortcutsにアクセスし、xBrowserSyncで使用可能なショートカットを更新します。</p>",
-        "edge": "<h4>ショートカットを使用してください！</h4> <p>ブックマークをすばやく検索するには、デフォルトのキーボードショートカット（Ctrl + Space）を使用して拡張機能をアクティブにし、Enterキーを押して最近のブックマークを表示するか、入力を開始して検索します。</p> <p>ショートカットを変更するには、edge://extensions/shortcutsにアクセスし、xBrowserSyncで使用可能なショートカットを更新します。</p>",
-        "firefox": "<h4>ショートカットを使用!</h4><p>ブックマークをすばやく検索するには、デフォルトのキーボードショートカット(Ctrl + Space)を使用して拡張機能を有効にし、Enterキーを押して最近のブックマークを表示するか、検索を開始します。</p><p>ショートカットを変更するには、about:addonsを参照し、[設定]メニューの[拡張ショートカットの管理]をクリックし、xBrowserSyncの下で利用可能なショートカットを更新します。</p>"
+        "default": "<h4>ショートカットを使用してください！</h4> <p>ブックマークをすばやく検索するには、デフォルトのキーボードショートカット（Ctrl + Space）を使用して拡張機能をアクティブにし、Enterキーを押して最近のブックマークを表示するか、入力を開始して検索します。</p> <p>ショートカットを変更するには、chrome://extensions/shortcutsにアクセスし、CryptoSyncで使用可能なショートカットを更新します。</p>",
+        "brave": "<h4>ショートカットを使用してください！</h4> <p>ブックマークをすばやく検索するには、デフォルトのキーボードショートカット（Ctrl + Space）を使用して拡張機能をアクティブにし、Enterキーを押して最近のブックマークを表示するか、入力を開始して検索します。</p> <p>ショートカットを変更するには、brave://extensions/shortcutsにアクセスし、CryptoSyncで使用可能なショートカットを更新します。</p>",
+        "edge": "<h4>ショートカットを使用してください！</h4> <p>ブックマークをすばやく検索するには、デフォルトのキーボードショートカット（Ctrl + Space）を使用して拡張機能をアクティブにし、Enterキーを押して最近のブックマークを表示するか、入力を開始して検索します。</p> <p>ショートカットを変更するには、edge://extensions/shortcutsにアクセスし、CryptoSyncで使用可能なショートカットを更新します。</p>",
+        "firefox": "<h4>ショートカットを使用!</h4><p>ブックマークをすばやく検索するには、デフォルトのキーボードショートカット(Ctrl + Space)を使用して拡張機能を有効にし、Enterキーを押して最近のブックマークを表示するか、検索を開始します。</p><p>ショートカットを変更するには、about:addonsを参照し、[設定]メニューの[拡張ショートカットの管理]をクリックし、CryptoSyncの下で利用可能なショートカットを更新します。</p>"
       },
       "SyncId": {
         "key": "View_Help_SyncId",
-        "default": "<h4>同期ID </h4> <p> xBrowserSyncは、個人データが収集されることはなく、同期される前にブラウザデータが暗号化されるため、プライバシーを保護します。 同期されたデータを識別するために、パスワードと一緒に使用して他のブラウザやデバイスでデータを同期できる匿名の同期IDが提供されます。</p> <p>同期IDはxBrowserSyncサービスでのみ機能することに注意してください。 それが作成された場所で、別のxBrowserSyncサービスに切り替える場合は、新しい同期を作成するか、以前にそのサービスに同期したときに作成した既存の同期IDを使用する必要があります。</p> <p>同期するたびに、同期を表示できます [設定] パネルのIDをクリックしてクリックすると、モバイルデバイスで同期するときにスキャンする便利なQRコードが表示されます。</p>"
+        "default": "<h4>同期ID </h4> <p> CryptoSyncは、個人データが収集されることはなく、同期される前にブラウザデータが暗号化されるため、プライバシーを保護します。 同期されたデータを識別するために、パスワードと一緒に使用して他のブラウザやデバイスでデータを同期できる匿名の同期IDが提供されます。</p> <p>同期IDはCryptoSyncサービスでのみ機能することに注意してください。 それが作成された場所で、別のCryptoSyncサービスに切り替える場合は、新しい同期を作成するか、以前にそのサービスに同期したときに作成した既存の同期IDを使用する必要があります。</p> <p>同期するたびに、同期を表示できます [設定] パネルのIDをクリックしてクリックすると、モバイルデバイスで同期するときにスキャンする便利なQRコードが表示されます。</p>"
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4> xBrowserSyncへようこそ！</h4> <p> xBrowserSyncは、Google、Mozilla、Operaなどが提供するブラウザ同期サービスに代わる無料のオープンソースの代替手段であり、プライバシーを尊重し、完全な匿名性を提供します（ 詳細については、<a href='https://link.xbrowsersync.org/www' class='new-tab'>ウェブサイト</a>をご覧ください。</p> <p>このヘルプをお読みください。 以下のページングリンクまたは矢印キーを使用してページ間を移動し、xBrowserSyncに慣れるためのガイド。</p> <p>注意：xBrowserSyncは現在、ブックマークのみを同期します。 追加のブラウザデータの同期は将来のバージョンで追加される予定です。開発中の <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>ロードマップ</a>をチェックして、計画内容を確認してください。</p>",
-        "android": "<h4> xBrowserSyncへようこそ！</h4> <p> xBrowserSyncは、Google、Mozilla、Operaなどが提供するブラウザ同期サービスに代わる無料のオープンソースの代替手段であり、プライバシーを尊重し、完全な匿名性を提供します（ 詳細については、<a href='https://link.xbrowsersync.org/www' class='new-tab'>ウェブサイト</a>をご覧ください。</p> <p>このヘルプをお読みください。 以下のページングリンクまたは矢印キーを使用してページ間を移動し、xBrowserSyncに慣れるためのガイド。</p> <p>注意：xBrowserSyncは現在、ブックマークのみを同期します。 追加のブラウザデータの同期は将来のバージョンで追加される予定です。開発中の <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>ロードマップ</a>をチェックして、計画内容を確認してください。</p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -635,7 +635,7 @@
         },
         "Content": {
           "key": "View_Login_GetSyncId_Content",
-          "default": "xBrowserSyncデスクトップブラウザ拡張機能をダウンロードし、ここでブックマークにアクセスするための新しい同期を作成します。"
+          "default": "CryptoSyncデスクトップブラウザ拡張機能をダウンロードし、ここでブックマークにアクセスするための新しい同期を作成します。"
         }
       },
       "Password": {
@@ -667,7 +667,7 @@
         },
         "Content": {
           "key": "View_Login_Scan_Content",
-          "default": "デスクトップブラウザでxBrowserSyncを開き、[設定] パネルに移動し、同期IDをクリックして、ここでスキャンできるQRコードを表示します。"
+          "default": "デスクトップブラウザでCryptoSyncを開き、[設定] パネルに移動し、同期IDをクリックして、ここでスキャンできるQRコードを表示します。"
         },
         "ScanCode": {
           "key": "View_Login_Scan_ScanCode",
@@ -706,11 +706,11 @@
         "Update": {
           "Label": {
             "key": "View_Login_Service_Update_Label",
-            "default": "xBrowserSyncの同期先のサーバのURL"
+            "default": "CryptoSyncの同期先のサーバのURL"
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "代替の xBrowserSync サーバの URL を入力します。xBrowserSync サービスの <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>リスト</a> を参照します。"
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -722,7 +722,7 @@
           },
           "InvalidService": {
             "key": "View_Login_Service_Update_InvalidService",
-            "default": "有効な xBrowserSync サービスではありません"
+            "default": "有効な CryptoSync サービスではありません"
           },
           "InvalidUrl": {
             "key": "View_Login_Service_Update_InvalidUrl",
@@ -739,7 +739,7 @@
         },
         "Warning": {
           "key": "View_Login_Service_Warning",
-          "default": "<strong>重要:</strong> xBrowserSync サービスはボランティアによって独立して実行されます。サービス管理者はあなたのデータに対して一切責任を負いませんので、定期的にバックアップすることを忘れないでください。"
+          "default": "<strong>Important:</strong> Whoever runs your sync service takes no responsibility for your data, so please remember to back up regularly."
         }
       },
       "Sync": {
@@ -750,7 +750,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_Confirm_Content",
-            "default": "xBrowserSync は同期ブックマークを復元する前にすべての現在のブラウザのブックマークを削除します。続行しますか？"
+            "default": "CryptoSync は同期ブックマークを復元する前にすべての現在のブラウザのブックマークを削除します。続行しますか？"
           }
         },
         "DisableOthers": {
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "他のブックマーク同期ツール ( <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>など) がアクティブな間、ブラウザーデータを xBrowserSync と同期すると、重複やデータが破損する可能性があります。 続行する前にChrome Syncを無効にしてください。",
-            "brave": "他のブックマーク同期ツール ( <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Brave Sync</a>など) がアクティブな間、ブラウザーデータを xBrowserSync と同期すると、重複やデータが破損する可能性があります。 続行する前にBrave Syncを無効にしてください。",
-            "edge": "他のブックマーク同期ツール ( <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>Edgeの同期機能</a>など) がアクティブな間、ブラウザーデータを xBrowserSync と同期すると、重複やデータが破損する可能性があります。 続行する前にEdgeの同期を無効にしてください。",
-            "firefox": "他のブックマーク同期ツール ( <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefoxの同期</a>など) がアクティブな間、ブラウザーデータを xBrowserSync と同期すると、重複やデータが破損する可能性があります。 続行する前にFirefoxの同期を無効にしてください。"
+            "default": "他のブックマーク同期ツール ( <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>など) がアクティブな間、ブラウザーデータを CryptoSync と同期すると、重複やデータが破損する可能性があります。 続行する前にChrome Syncを無効にしてください。",
+            "brave": "他のブックマーク同期ツール ( <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>など) がアクティブな間、ブラウザーデータを CryptoSync と同期すると、重複やデータが破損する可能性があります。 続行する前にBrave Syncを無効にしてください。",
+            "edge": "他のブックマーク同期ツール ( <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Edgeの同期機能</a>など) がアクティブな間、ブラウザーデータを CryptoSync と同期すると、重複やデータが破損する可能性があります。 続行する前にEdgeの同期を無効にしてください。",
+            "firefox": "他のブックマーク同期ツール ( <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefoxの同期</a>など) がアクティブな間、ブラウザーデータを CryptoSync と同期すると、重複やデータが破損する可能性があります。 続行する前にFirefoxの同期を無効にしてください。"
           }
         },
         "Enable": {
@@ -781,7 +781,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeReady_Content",
-            "default": "<p>このバージョンの xBrowserSync と同期する前に、同期をアップグレードする必要があります。 アップグレード後、xBrowserSync の以前のバージョンと同期することができなくなります。</p><p>続行する前にすべての同期デバイスで xBrowserSync を更新してください。続行する準備ができましたか？</p>"
+            "default": "<p>このバージョンの CryptoSync と同期する前に、同期をアップグレードする必要があります。 アップグレード後、CryptoSync の以前のバージョンと同期することができなくなります。</p><p>続行する前にすべての同期デバイスで CryptoSync を更新してください。続行する準備ができましたか？</p>"
           }
         },
         "UpgradeRequired": {
@@ -791,7 +791,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeRequired_Content",
-            "default": "<p>このバージョンの xBrowserSync と同期する前に、同期をアップグレードする必要があります。 </p><p>xBrowserSync デスクトップブラウザ拡張機能を使用して同期をアップグレードし、ここで同期を再試行してください。</p>"
+            "default": "<p>このバージョンの CryptoSync と同期する前に、同期をアップグレードする必要があります。 </p><p>CryptoSync デスクトップブラウザ拡張機能を使用して同期をアップグレードし、ここで同期を再試行してください。</p>"
           }
         }
       },
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p>xBrowserSyncは、ブラウザの「ブックマークの追加」ボタンで追加されたブックマークに、利用可能なメタデータを自動的に付与します。この機能を有効にするために、xBrowserSyncは<a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>訪問したウェブサイトのデータを読み取れるようにするための追加の権限</a>を必要とします。</p><p>これらの権限を許可するかどうか、プロンプトが表示されたら指示してください。</p>"
+        "default": "<p>CryptoSyncは、ブラウザの「ブックマークの追加」ボタンで追加されたブックマークに、利用可能なメタデータを自動的に付与します。この機能を有効にするために、CryptoSyncは<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>訪問したウェブサイトのデータを読み取れるようにするための追加の権限</a>を必要とします。</p><p>これらの権限を許可するかどうか、プロンプトが表示されたら指示してください。</p>"
       }
     },
     "Scan": {
@@ -1045,13 +1045,13 @@
           },
           "Invalid": {
             "key": "View_Settings_BackupRestore_Restore_Invalid",
-            "default": "xBrowserSync のバックアップデータが無効です"
+            "default": "CryptoSync のバックアップデータが無効です"
           }
         },
         "Reset": {
           "Confirm": {
             "key": "View_Settings_BackupRestore_Reset_Confirm",
-            "default": "<p>続行すると、同期が無効になり、ローカルブラウザのデータが{date}にxBrowserSyncがインストールされたときにリセットされます。</p> <p>続行しますか？</p>"
+            "default": "<p>続行すると、同期が無効になり、ローカルブラウザのデータが{date}にCryptoSyncがインストールされたときにリセットされます。</p> <p>続行しますか？</p>"
           },
           "Button": {
             "key": "View_Settings_BackupRestore_Reset_Button",
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "ブラウザーの「このページをブックマーク」ボタンを使用する場合、自動的にブックマークにメタデータを追加するために必要です (<a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>詳細情報</a>)。"
+            "default": "ブラウザーの「このページをブックマーク」ボタンを使用する場合、自動的にブックマークにメタデータを追加するために必要です (<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>詳細情報</a>)。"
           }
         },
         "Remove": {
@@ -1173,7 +1173,7 @@
           },
           "Description": {
             "key": "View_Settings_Prefs_CheckForAppUpdates_Description",
-            "default": "xBrowserSync の新しいバージョンが利用可能になったときに通知されます。"
+            "default": "CryptoSync の新しいバージョンが利用可能になったときに通知されます。"
           }
         },
         "DarkMode": {
@@ -1218,16 +1218,6 @@
           "Confirmation": {
             "key": "View_Settings_Prefs_SyncToolbar_Confirmation",
             "default": "<p>この設定を有効にすると、現在ブックマークツールバーにあるブックマークが同期ブックマークに置き換えられます。</p><p>続行しますか？</p>"
-          }
-        },
-        "Telemetry": {
-          "Label": {
-            "key": "View_Settings_Prefs_Telemetry_Label",
-            "default": "テレメトリーを有効にする"
-          },
-          "Description": {
-            "key": "View_Settings_Prefs_Telemetry_Description",
-            "default": "xBrowserSyncの改善に役立てるために、匿名の技術データを送信することがあります。"
           }
         },
         "Title": {
@@ -1285,7 +1275,7 @@
         "Qr": {
           "Description": {
             "key": "View_Settings_Sync_Qr_Description",
-            "default": "同期データに接続するには、xBrowserSync Androidアプリを使用してこのQRコードをスキャンしてください。"
+            "default": "同期データに接続するには、CryptoSync Androidアプリを使用してこのQRコードをスキャンしてください。"
           },
           "Show": {
             "key": "View_Settings_Sync_Qr_Show",
@@ -1308,32 +1298,6 @@
       "FileDownloaded": {
         "key": "View_Settings_FileDownloaded",
         "default": "ファイルが「ダウンロード」に保存されました"
-      },
-      "Support": {
-        "key": "View_Settings_Support",
-        "default": "xBrowserSync をサポート"
-      }
-    },
-    "Support": {
-      "Title": {
-        "key": "View_Support_Title",
-        "default": "xBrowserSync をサポート!"
-      },
-      "Content": {
-        "key": "View_Support_Content",
-        "default": "<p>私たちはxBrowserSyncを1番のブラウザ同期ツールにしたいと考えていますが、まだまだやるべきことはたくさんあります。</p><ul><li>ブラウザのタブと履歴の同期を追加する</li><li> <li>すべての主要なデスクトップブラウザをサポートする</li><li> <li>他の言語に翻訳する</li><li>そして <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>その他</a>！</li></ul><p>皆様のサポートがあってこそ、xBrowserSyncを継続的に改善し、オンラインプライバシーの保護と生産性の向上に効果的であり続けることができます。</p>"
-      },
-      "Cryptos": {
-        "key": "View_Support_Cryptos",
-        "default": "仮想通貨(Bitcoin)"
-      },
-      "Liberapay": {
-        "key": "View_Support_Liberapay",
-        "default": "Liberapay"
-      },
-      "Patreon": {
-        "key": "View_Support_Patreon",
-        "default": "Patreon"
       }
     },
     "SyncRemoved": {
@@ -1346,16 +1310,6 @@
         "default": "<p>あなたの同期が見つかりませんでした。最近使用されていないために削除された可能性があります。</p><p>新しい同期を作成する必要がありますが、まず下のボタンをクリックして同期データのバックアップをダウンロードし、新しい同期に復元してください。"
       }
     },
-    "TelemetryCheck": {
-      "Title": {
-        "key": "View_TelemetryCheck_Title",
-        "default": "匿名のテレメトリを送信しますか？"
-      },
-      "Content": {
-        "key": "View_TelemetryCheck_Content",
-        "default": "<p> xBrowserSyncは、完全に匿名のプライバシー第一のツールであるため、従来のアプリとは異なります。 限られたリソースを最適に展開する方法を決定するのに役立つユーザーデータにアクセスできないため、このようなツールを維持することは困難です。 したがって、xBrowserSyncの改善に役立てるために、匿名の技術データをときどき送信する許可をお願いします。</ p> <p>このテレメトリデータには、個人データや識別データは含まれていません。また、暗号化された同期データも含まれていません。 サードパーティと共有します（[設定]パネルでいつでもオプトインまたはオプトアウトできます）。</ p>"
-      }
-    },
     "Updated": {
       "Title": {
         "key": "View_Updated_Title",
@@ -1363,7 +1317,7 @@
       },
       "Content": {
         "key": "View_Updated_Content",
-        "default": "<p>xBrowserSync は最新の機能と修正で更新されました。</p><p>同期が有効になっていた場合、現在は無効になっており、このバージョンの xBrowserSync と同期する前に、まず同期をアップグレードする必要があります。</p><p>このリリースに含まれる変更点の詳細については、リリースノートをご覧ください。</p>"
+        "default": "<p>CryptoSync は最新の機能と修正で更新されました。</p><p>同期が有効になっていた場合、現在は無効になっており、このバージョンの CryptoSync と同期する前に、まず同期をアップグレードする必要があります。</p><p>このリリースに含まれる変更点の詳細については、リリースノートをご覧ください。</p>"
       }
     },
     "Working": {

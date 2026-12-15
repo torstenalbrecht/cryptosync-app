@@ -3,12 +3,12 @@
     "AppUpdateAvailable": {
       "Title": {
         "key": "Alert_AppUpdateAvailable_Title",
-        "default": "Pembaruan xBrowserSync tersedia"
+        "default": "Pembaruan CryptoSync tersedia"
       },
       "Message": {
         "key": "Alert_AppUpdateAvailable_Message",
         "default": "{version} tersedia untuk diunduh. Klik untuk informasi lebih lanjut.",
-        "android": "xBrowserSync {version} tersedia untuk diunduh."
+        "android": "CryptoSync {version} tersedia untuk diunduh."
       }
     },
     "AppUpdated": {
@@ -18,7 +18,7 @@
       },
       "Message": {
         "key": "Alert_AppUpdated_Message",
-        "default": "xBrowserSync telah diperbarui. Sinkronisasi telah dimatikan, aktifkan kembali sinkronisasi untuk menyelesaikan proses peningkatan."
+        "default": "CryptoSync telah diperbarui. Sinkronisasi telah dimatikan, aktifkan kembali sinkronisasi untuk menyelesaikan proses peningkatan."
       }
     },
     "BookmarkCreated": {
@@ -55,7 +55,7 @@
     },
     "Title": {
       "key": "App_Title",
-      "default": "xBrowserSync"
+      "default": "CryptoSync"
     }
   },
   "Bookmarks": {
@@ -168,7 +168,7 @@
       },
       "Title": {
         "key": "Error_ContainerChanged_Title",
-        "default": "Folder xBrowserSync diubah"
+        "default": "Folder CryptoSync diubah"
       }
     },
     "DailyNewSyncLimitReached": {
@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "Jika masalah terus terjadi, mohon untuk <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>melaporkan isu tersebut</a>."
+        "default": "Jika masalah terus terjadi, mohon untuk <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>melaporkan isu tersebut</a>."
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -244,7 +244,7 @@
     "HttpRequestFailed": {
       "Message": {
         "key": "Error_HttpRequestFailed_Message",
-        "default": "Periksa koneksi jaringan Anda dan coba lagi. Jika isu ini terus terjadi, mungkin ada masalah dengan layanan xBrowserSync."
+        "default": "Periksa koneksi jaringan Anda dan coba lagi. Jika isu ini terus terjadi, mungkin ada masalah dengan layanan CryptoSync."
       },
       "Title": {
         "key": "Error_HttpRequestFailed_Title",
@@ -274,11 +274,11 @@
     "InvalidService": {
       "Message": {
         "key": "Error_InvalidService_Message",
-        "default": "URL layanan ini bukan layanan xBrowserSync yang valid."
+        "default": "URL layanan ini bukan layanan CryptoSync yang valid."
       },
       "Title": {
         "key": "Error_InvalidService_Title",
-        "default": "Bukan layanan xBrowserSync yang valid"
+        "default": "Bukan layanan CryptoSync yang valid"
       }
     },
     "LocalContainerNotFound": {
@@ -314,7 +314,7 @@
     "NoDataToRestore": {
       "Message": {
         "key": "Error_NoDataToRestore_Message",
-        "default": "Pastikan Anda sudah memberikan cadangan xBrowserSync yang valid sebelum memulihkan."
+        "default": "Pastikan Anda sudah memberikan cadangan CryptoSync yang valid sebelum memulihkan."
       },
       "Title": {
         "key": "Error_NoDataToRestore_Title",
@@ -364,7 +364,7 @@
     "ServiceOffline": {
       "Message": {
         "key": "Error_ServiceOffline_Message",
-        "default": "Layanan xBrowserSync ini sedang luring, coba lagi nanti."
+        "default": "Layanan CryptoSync ini sedang luring, coba lagi nanti."
       },
       "Title": {
         "key": "Error_ServiceOffline_Title",
@@ -391,12 +391,12 @@
       "Restore": {
         "Message": {
           "key": "Error_SyncVersionNotSupported_Restore_Message",
-          "default": "Data cadangan tidak bisa dipulihkan dengan xBrowserSync versi ini karena cadangan tersebut dibuat oleh versi terdahulu."
+          "default": "Data cadangan tidak bisa dipulihkan dengan CryptoSync versi ini karena cadangan tersebut dibuat oleh versi terdahulu."
         }
       },
       "Message": {
         "key": "Error_SyncVersionNotSupported_Message",
-        "default": "ID ini tidak bisa disinkronisasikan dengan xBrowserSync versi ini karena sinkronisasi sudah ditingkatkan ke versi yang lebih baru."
+        "default": "ID ini tidak bisa disinkronisasikan dengan CryptoSync versi ini karena sinkronisasi sudah ditingkatkan ke versi yang lebih baru."
       },
       "Title": {
         "key": "Error_SyncVersionNotSupported_Title",
@@ -436,8 +436,8 @@
     "UpgradeFailed": {
       "Message": {
         "key": "Error_UpgradeFailed_Message",
-        "android": "Peningkatan akan diulangi ketika memulai ulang aplikasi. Jika masalah ini terus terjadi, mohon untuk memasang ulang xBrowserSync.",
-        "default": "Mulai ulang peramban Anda untuk mengulangi peningkatan, jika masalah ini terus terjadi, mohon untuk memasang ulang xBrowserSync."
+        "android": "Peningkatan akan diulangi ketika memulai ulang aplikasi. Jika masalah ini terus terjadi, mohon untuk memasang ulang CryptoSync.",
+        "default": "Mulai ulang peramban Anda untuk mengulangi peningkatan, jika masalah ini terus terjadi, mohon untuk memasang ulang CryptoSync."
       },
       "Title": {
         "key": "Error_UpgradeFailed_Title",
@@ -559,43 +559,43 @@
     "Help": {
       "AddingBookmarks": {
         "key": "View_Help_AddingBookmarks",
-        "default": "<h4>Menambahkan sebuah markah</h4><p>Markahi halaman saat ini dengan mengklik ikon markah di panel Pencarian. Properti markah akan diisi untuk Anda secara otomatis, atau tidak, tambahkan deskripsi dan beberapa tanda untuk menjamin hasil pencarian yang lebih baik.</p><p>Atau cukup klik tombol \"Markahi laman ini\" di peramban seperti biasanya dan xBrowserSync akan secara otomatis mengisi properti markah (izin opsional harus diberikan untuk ini bisa bekerja, perikas panel Pengaturan).</p>",
-        "android": "<h4>Menambahkan sebuah markah</h4><p>Tambahkan markah dengan mudah dengan membagikan ke xBrowserSync dari aplikasi yang membagikan URL seperti peramban, YouTube, Spotify, dan banyak lainnya.</p><p>Properti markah akan diambil untuk Anda, atau tidak tambahkan deskripsi dan beberapa tanda untuk menjamin hasil pencarian yang lebih baik.</p>"
+        "default": "<h4>Menambahkan sebuah markah</h4><p>Markahi halaman saat ini dengan mengklik ikon markah di panel Pencarian. Properti markah akan diisi untuk Anda secara otomatis, atau tidak, tambahkan deskripsi dan beberapa tanda untuk menjamin hasil pencarian yang lebih baik.</p><p>Atau cukup klik tombol \"Markahi laman ini\" di peramban seperti biasanya dan CryptoSync akan secara otomatis mengisi properti markah (izin opsional harus diberikan untuk ini bisa bekerja, perikas panel Pengaturan).</p>",
+        "android": "<h4>Menambahkan sebuah markah</h4><p>Tambahkan markah dengan mudah dengan membagikan ke CryptoSync dari aplikasi yang membagikan URL seperti peramban, YouTube, Spotify, dan banyak lainnya.</p><p>Properti markah akan diambil untuk Anda, atau tidak tambahkan deskripsi dan beberapa tanda untuk menjamin hasil pencarian yang lebih baik.</p>"
       },
       "BackingUp": {
         "key": "View_Help_BackingUp",
-        "default": "<h4>Ingat untuk mencadangkan</h4><p>Ketika Anda menggunakan xBrowserSync, data Anda merupakan tanggung jawab Anda, jadilah pintar dan pastikan untuk membuat cadangan.</p><p>Pergi ke panel Pengaturan dan cadangkan data tak terenkripsi Anda ke berkas lokal yang akan bisa digunakan untuk memulihkan data Anda jika anda perlu.</p><p>Jika data peramban lokal Anda jadi rusak dan Anda tidak punya cadangan apa pun, Anda bisa kapan pun mengatur ulang data Anda ke kondisi awal ketika xBrowserSync dipasang.</p>",
-        "android": "<h4>Ingat untuk mencadangkan</h4><p>Ketika Anda menggunakan xBrowserSync, data Anda merupakan tanggung jawab Anda, jadilah pintar dan pastikan untuk membuat cadangan.</p><p>Pergi ke panel Pengaturan dan cadangkan data tak terenkripsi Anda ke berkas lokal yang akan bisa digunakan untuk memulihkan data Anda jika anda perlu.</p>"
+        "default": "<h4>Ingat untuk mencadangkan</h4><p>Ketika Anda menggunakan CryptoSync, data Anda merupakan tanggung jawab Anda, jadilah pintar dan pastikan untuk membuat cadangan.</p><p>Pergi ke panel Pengaturan dan cadangkan data tak terenkripsi Anda ke berkas lokal yang akan bisa digunakan untuk memulihkan data Anda jika anda perlu.</p><p>Jika data peramban lokal Anda jadi rusak dan Anda tidak punya cadangan apa pun, Anda bisa kapan pun mengatur ulang data Anda ke kondisi awal ketika CryptoSync dipasang.</p>",
+        "android": "<h4>Ingat untuk mencadangkan</h4><p>Ketika Anda menggunakan CryptoSync, data Anda merupakan tanggung jawab Anda, jadilah pintar dan pastikan untuk membuat cadangan.</p><p>Pergi ke panel Pengaturan dan cadangkan data tak terenkripsi Anda ke berkas lokal yang akan bisa digunakan untuk memulihkan data Anda jika anda perlu.</p>"
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>Sebelum Anda memulai</h4><p>xBrowserSync memodifikasi data peramban lokal, jadi merupakan ide yang bagus untuk mencadangkan markah dan data peramban Anda lainnya, dan jika Anda menggunakan layanan atau alat sinkronisasi peramban lainnya (seperti <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>), mohon untuk matikan mereka untuk menghidari konflik.</p>",
-        "brave": "<h4>Sebelum Anda memulai</h4><p>xBrowserSync memodifikasi data peramban lokal, jadi merupakan ide yang bagus untuk mencadangkan markah dan data peramban Anda lainnya, dan jika Anda menggunakan layanan atau alat sinkronisasi peramban lainnya (seperti <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Brave Sync</a>), mohon untuk matikan mereka untuk menghidari konflik.</p>",
-        "edge": "<h4>Sebelum Anda memulai</h4><p>xBrowserSync memodifikasi data peramban lokal, jadi merupakan ide yang bagus untuk mencadangkan markah dan data peramban Anda lainnya, dan jika Anda menggunakan layanan atau alat sinkronisasi peramban lainnya (seperti <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>Microsoft Edge Sync</a>), mohon untuk matikan mereka untuk menghidari konflik.</p>",
-        "firefox": "<h4>Sebelum Anda memulai</h4><p>xBrowserSync memodifikasi data peramban lokal, jadi merupakan ide yang bagus untuk mencadangkan markah dan data peramban Anda lainnya, dan jika Anda menggunakan layanan atau alat sinkronisasi peramban lainnya (seperti <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefox Sync</a>), mohon untuk matikan mereka untuk menghidari konflik.</p>"
+        "default": "<h4>Sebelum Anda memulai</h4><p>CryptoSync memodifikasi data peramban lokal, jadi merupakan ide yang bagus untuk mencadangkan markah dan data peramban Anda lainnya, dan jika Anda menggunakan layanan atau alat sinkronisasi peramban lainnya (seperti <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>), mohon untuk matikan mereka untuk menghidari konflik.</p>",
+        "brave": "<h4>Sebelum Anda memulai</h4><p>CryptoSync memodifikasi data peramban lokal, jadi merupakan ide yang bagus untuk mencadangkan markah dan data peramban Anda lainnya, dan jika Anda menggunakan layanan atau alat sinkronisasi peramban lainnya (seperti <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>), mohon untuk matikan mereka untuk menghidari konflik.</p>",
+        "edge": "<h4>Sebelum Anda memulai</h4><p>CryptoSync memodifikasi data peramban lokal, jadi merupakan ide yang bagus untuk mencadangkan markah dan data peramban Anda lainnya, dan jika Anda menggunakan layanan atau alat sinkronisasi peramban lainnya (seperti <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>), mohon untuk matikan mereka untuk menghidari konflik.</p>",
+        "firefox": "<h4>Sebelum Anda memulai</h4><p>CryptoSync memodifikasi data peramban lokal, jadi merupakan ide yang bagus untuk mencadangkan markah dan data peramban Anda lainnya, dan jika Anda menggunakan layanan atau alat sinkronisasi peramban lainnya (seperti <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>), mohon untuk matikan mereka untuk menghidari konflik.</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
-        "default": "<h4>Sinkronisasi dengan ID yang telah ada</h4><p>Klik pada \"Sudah punya ID sinkronisasi?\" untuk memasukkan ID sinkronisasi yang ada dan kata sandi. Jika ID sinkronisasi Anda dibuat dengan layanan yang berbeda dengan apa yang ditampilkan, maka ganti ke layanan tersebut sebelum mencoba untuk menyinkronkan.</p><p>xBrowserSync akan mengambil dan mendekripsikan data terenkripsi Anda menggunakan kata sandi lokal tersimpan Anda, kemudian bersihkan markah lokal Anda sebelum mengisi kembali mereka dari data terdekripsi.</p><p>Ketika menyinkronkan, xBrowserSync memeriksa di latar belakang setiap lima belas menit untuk memperbarui data tersinkron Anda dan akan secara otomatis memperbarui markah lokal Anda jika diperlukan. Anda juga bisa secara manual menyinkron pembaruan yang tersedia ke data tersinkron Anda di panel Pengaturan.</p>",
-        "android": "<h4>Sinkronisasi dengan ID yang telah ada</h4><p>Mulai dengan memindai kode QR ID sinkronisasi di panel Pengaturan dari ekstensi xBrowserSync peramban komputer (klik pada ID sinkronisasi Anda untuk mengungkapnya). Pastikan Anda memasukkan kata sandi enkripsi yang sama dengan ketika membuat sinkronisasi, kalau tidak xBrowserSync tidak akan bisa mendekripsi data Anda.</p><p>Juga, ketika Anda sedang tersinkron ke layanan xBrowserSync yang berbeda, pastikan bahwa itu merupakan layanan aktif yang terkonfigurasi di panel Pengaturan.</p>"
+        "default": "<h4>Sinkronisasi dengan ID yang telah ada</h4><p>Klik pada \"Sudah punya ID sinkronisasi?\" untuk memasukkan ID sinkronisasi yang ada dan kata sandi. Jika ID sinkronisasi Anda dibuat dengan layanan yang berbeda dengan apa yang ditampilkan, maka ganti ke layanan tersebut sebelum mencoba untuk menyinkronkan.</p><p>CryptoSync akan mengambil dan mendekripsikan data terenkripsi Anda menggunakan kata sandi lokal tersimpan Anda, kemudian bersihkan markah lokal Anda sebelum mengisi kembali mereka dari data terdekripsi.</p><p>Ketika menyinkronkan, CryptoSync memeriksa di latar belakang setiap lima belas menit untuk memperbarui data tersinkron Anda dan akan secara otomatis memperbarui markah lokal Anda jika diperlukan. Anda juga bisa secara manual menyinkron pembaruan yang tersedia ke data tersinkron Anda di panel Pengaturan.</p>",
+        "android": "<h4>Sinkronisasi dengan ID yang telah ada</h4><p>Mulai dengan memindai kode QR ID sinkronisasi di panel Pengaturan dari ekstensi CryptoSync peramban komputer (klik pada ID sinkronisasi Anda untuk mengungkapnya). Pastikan Anda memasukkan kata sandi enkripsi yang sama dengan ketika membuat sinkronisasi, kalau tidak CryptoSync tidak akan bisa mendekripsi data Anda.</p><p>Juga, ketika Anda sedang tersinkron ke layanan CryptoSync yang berbeda, pastikan bahwa itu merupakan layanan aktif yang terkonfigurasi di panel Pengaturan.</p>"
       },
       "FirstSync": {
         "key": "View_Help_FirstSync",
-        "default": "<h4>Sinkronisasi untuk pertama kali</h4><p>Sebelum xBrowserSync bisa menyinkronkan data peramban Anda, Anda harus memberikannya kata sandi terenkripsi. Pastikan untuk membuatnya kuat tapi juga gampang diingat, tidak ada setel ulang atau pengingat, jadi ketika Anda lupa itu Anda tidak dapat mengakses data tersinkron Anda.</p><p>Data peramban Anda akan dienkripsi menggunakan kata sandi Anda dan disimpan ke layanan xBrowserSync aktif yang terkonfigurasi di panel Pengaturan.</p><p>Setelah disinkronkan, perubahan apa pun yang Anda buat ke markah lokal Anda akan disinkronisasi secara otomatis oleh xBrowserSync.</p>",
-        "android": "<h4>Sinkronisasi untuk pertama kali</h4><p>xBrowserSync secara aktif menyinkronkan data peramban Anda antara peramban komputer Anda (menyinkronkan ke peramban ponsel tidak didukung untuk saat ini), Anda bisa menggunakan aplikasi ini untuk mengakses data tersinkron Anda di perangkat ponsel Android Anda.</p><p>Jika Anda belum membuat ID sinkronisasi, pergilah ke peramban komputer Anda dan <a href='https://link.xbrowsersync.org/download' class='new-tab'>unduh</a> ekstensi xBrowserSync. Setelah Anda membuat sebuah sinkronisasi, Anda bisa menggunakan ID sinkronisasi baru Anda dalam aplikasi ini untuk mengakses data Anda.</p>"
+        "default": "<h4>Sinkronisasi untuk pertama kali</h4><p>Sebelum CryptoSync bisa menyinkronkan data peramban Anda, Anda harus memberikannya kata sandi terenkripsi. Pastikan untuk membuatnya kuat tapi juga gampang diingat, tidak ada setel ulang atau pengingat, jadi ketika Anda lupa itu Anda tidak dapat mengakses data tersinkron Anda.</p><p>Data peramban Anda akan dienkripsi menggunakan kata sandi Anda dan disimpan ke layanan CryptoSync aktif yang terkonfigurasi di panel Pengaturan.</p><p>Setelah disinkronkan, perubahan apa pun yang Anda buat ke markah lokal Anda akan disinkronisasi secara otomatis oleh CryptoSync.</p>",
+        "android": "<h4>Sinkronisasi untuk pertama kali</h4><p>CryptoSync secara aktif menyinkronkan data peramban Anda antara peramban komputer Anda (menyinkronkan ke peramban ponsel tidak didukung untuk saat ini), Anda bisa menggunakan aplikasi ini untuk mengakses data tersinkron Anda di perangkat ponsel Android Anda.</p><p>Jika Anda belum membuat ID sinkronisasi, pergilah ke peramban komputer Anda dan <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>unduh</a> ekstensi CryptoSync. Setelah Anda membuat sebuah sinkronisasi, Anda bisa menggunakan ID sinkronisasi baru Anda dalam aplikasi ini untuk mengakses data Anda.</p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>Dukungan lebih lanjut</h4><p>Anda bisa mencari jawaban untuk pertanyaan yang sering ditanyakan di<a href='https://link.xbrowsersync.org/faqs' class='new-tab'>SSD (FAQ)</a>, juga periksa <a href='https://link.xbrowsersync.org/known-issues' class='new-tab'>isu yang diketahui</a> saat ini untuk melihat apakah isu Anda sudah ada di sana.</p><p>Anda juga bisa menggunakan <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>pelacak isu</a> untuk melaporkan sebuah isu atau permintaan fitur baru.</p>"
+        "default": "<h4>Dukungan lebih lanjut</h4><p>Anda bisa mencari jawaban untuk pertanyaan yang sering ditanyakan di<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#faq' class='new-tab'>SSD (FAQ)</a>, juga periksa <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>isu yang diketahui</a> saat ini untuk melihat apakah isu Anda sudah ada di sana.</p><p>Anda juga bisa menggunakan <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>pelacak isu</a> untuk melaporkan sebuah isu atau permintaan fitur baru.</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>Mobilitas</h4><p>Akses markah tersinkron Anda dalam perjalanan dengan aplikasi xBrowserSync Android, tersedia di<a href='https://link.xbrowsersync.org/download-android' class='new-tab'>Google Play Store</a>, <a href='https://link.xbrowsersync.org/fdroid' class='new-tab'>F-Droid</a>, atau <a href='https://link.xbrowsersync.org/app-releases-latest' class='new-tab'>unduhan langsung</a>.</p>"
+        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
-        "default": "<h4>Fitur baku didukung</h4><p>Jangan ragu untuk terus menggunakan fitur pemarkahan baku peramban Anda seperti bilah markah dan pengelola markah, perubahan apa pun yang Anda buat akan disinkronkan otomatis di latar belakang.</p><p>Jika Anda telah mengorganisir markah telah ada Anda ke folder, jangan khawatir, xBrowserSync akan menghormati dan memelihara hierarki markah telah ada Anda.</p>",
-        "firefox": "<h4>Fitur baku didukung</h4><p>Jangan ragu untuk terus menggunakan fitur pemarkahan baku peramban Anda seperti bilah alat markah dan pustaka markah, perubahan apa pun yang Anda buat akan disinkronkan otomatis di latar belakang.</p><p>Jika Anda telah mengorganisir markah telah ada Anda ke folder, jangan khawatir, xBrowserSync akan menghormati dan memelihara hierarki markah telah ada Anda.</p><p>Namun tolong dicatat, karena API markah Firefox belum mendukung mengakses tanda markah baku, tanda yang telah ada akan hilang ketika menyinkronkan dan tanda yang ditambahkan lewat xBrowserSync tidak akan disimpan sebagai tanda baku.</p>"
+        "default": "<h4>Fitur baku didukung</h4><p>Jangan ragu untuk terus menggunakan fitur pemarkahan baku peramban Anda seperti bilah markah dan pengelola markah, perubahan apa pun yang Anda buat akan disinkronkan otomatis di latar belakang.</p><p>Jika Anda telah mengorganisir markah telah ada Anda ke folder, jangan khawatir, CryptoSync akan menghormati dan memelihara hierarki markah telah ada Anda.</p>",
+        "firefox": "<h4>Fitur baku didukung</h4><p>Jangan ragu untuk terus menggunakan fitur pemarkahan baku peramban Anda seperti bilah alat markah dan pustaka markah, perubahan apa pun yang Anda buat akan disinkronkan otomatis di latar belakang.</p><p>Jika Anda telah mengorganisir markah telah ada Anda ke folder, jangan khawatir, CryptoSync akan menghormati dan memelihara hierarki markah telah ada Anda.</p><p>Namun tolong dicatat, karena API markah Firefox belum mendukung mengakses tanda markah baku, tanda yang telah ada akan hilang ketika menyinkronkan dan tanda yang ditambahkan lewat CryptoSync tidak akan disimpan sebagai tanda baku.</p>"
       },
       "Previous": {
         "key": "View_Help_Previous",
@@ -604,27 +604,27 @@
       "Searching": {
         "key": "View_Help_Searching",
         "default": "<h4>Mencari markah Anda</h4><p>Setelah tersinkron, hanya tekan Enter untuk memperlihatkan markah baru-baru ini Anda atau ketik beberapa kata kunci atau sebuah URL untuk mencari markah Anda.</p><p>Alih antara hasil pencarian dan folder markah untuk menjelajahi seluruh hierarki.</p><p>Untuk menyunting atau menghapus sebuah markah, arahkan kursor ke markah dan klik pada ikon sunting yang baru terlihat di sebelah judul markah.</p>",
-        "android": "<h4>Mencari markah Anda</h4><p>Setelah tersinkron, markah Anda akan ditampilkan dalam urutan kronologis ketika Anda membuka xBrowserSync. Ketik beberapa kata kunci atau sebuah URL di kotak pencarian untuk mencari markah Anda.</p><p>Alih antara hasil pencarian dan folder markah untuk menjelajagi seluruh hierarki.</p><p>Pencet panjang pada sebuah markah yang akan mengizinkan Anda untuk membagikan, modifikasi, atau menghapus markahnya secara langsung.</p>"
+        "android": "<h4>Mencari markah Anda</h4><p>Setelah tersinkron, markah Anda akan ditampilkan dalam urutan kronologis ketika Anda membuka CryptoSync. Ketik beberapa kata kunci atau sebuah URL di kotak pencarian untuk mencari markah Anda.</p><p>Alih antara hasil pencarian dan folder markah untuk menjelajagi seluruh hierarki.</p><p>Pencet panjang pada sebuah markah yang akan mengizinkan Anda untuk membagikan, modifikasi, atau menghapus markahnya secara langsung.</p>"
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>Sinkronisasi ke layanan berbeda</h4><p>Secara baku, data Anda disinkronkan ke <a href='https://link.xbrowsersync.org/api' class='new-tab'>layanan resmi xBrowserSync</a>, namun jika Anda ingin menyinkronkan data Anda ke layanan xBrowserSync lainnya, Anda bisa mengganti layanan aktif sebelum menyinkronkan.</p><p>Periksa daftar <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>layanan xBrowserSync publik</a> yang tersedia atau <a href='https://link.xbrowsersync.org/api-repo' class='new-tab'>jalankan layanan Anda sendiri</a>, entah untuk penggunaan pribadi untuk keamanan dan privasi tertinggi atau untuk penggunaan publik agar makin banyak orang bisa menikmati xBrowserSync.</p><p><strong>Penting:</strong> layanan xBrowserSync dijalankan secara mandiri oleh sukarelawan. Administrator layanan tidak bertanggung jawab atas data Anda, jadi harap ingat untuk membuat cadangan secara teratur.</p>"
+        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
-        "default": "<h4>Gunakan pintasan!</h4><p>Untuk mencari markah Anda secara cepat, gunakan pintasan papan tik baku (Ctrl+Spasi) untuk mengaktifkan ekstensi, kemudian hanya pencet Enter untuk melihat markah baru-baru ini atau mulai mengetik untuk mencari.</p><p>Untuk mengganti pintasan, jelajahi chrome://extensions/shortcuts dan perbarui pintasan yang ada di bawah xBrowserSync.</p>",
-        "brave": "<h4>Gunakan pintasan!</h4><p>Untuk mencari markah Anda secara cepat, gunakan pintasan papan tik baku (Ctrl+Spasi) untuk mengaktifkan ekstensi, kemudian hanya pencet Enter untuk melihat markah baru-baru ini atau mulai mengetik untuk mencari.</p><p>Untuk mengganti pintasan, jelajahi brave://extensions/shortcuts dan perbarui pintasan yang ada di bawah xBrowserSync.</p>",
-        "edge": "<h4>Gunakan pintasan!</h4><p>Untuk mencari markah Anda secara cepat, gunakan pintasan papan tik baku (Ctrl+Spasi) untuk mengaktifkan ekstensi, kemudian hanya pencet Enter untuk melihat markah baru-baru ini atau mulai mengetik untuk mencari.</p><p>Untuk mengganti pintasan, jelajahi edge://extensions/shortcuts dan perbarui pintasan yang ada di bawah xBrowserSync.</p>",
-        "firefox": "<h4>Gunakan pintasan!</h4><p>Untuk mencari markah Anda secara cepat, gunakan pintasan papan tik baku (Ctrl+Spasi) untuk mengaktifkan ekstensi, kemudian hanya pencet Enter untuk melihat markah baru-baru ini atau mulai mengetik untuk mencari.</p><p>Untuk mengganti pintasan, jelajahi about:addons, klik pada \"Kelola Pintasan Ekstensi\" di menu Pengaturan dan perbarui pintasan yang ada di bawah xBrowserSync.</p>"
+        "default": "<h4>Gunakan pintasan!</h4><p>Untuk mencari markah Anda secara cepat, gunakan pintasan papan tik baku (Ctrl+Spasi) untuk mengaktifkan ekstensi, kemudian hanya pencet Enter untuk melihat markah baru-baru ini atau mulai mengetik untuk mencari.</p><p>Untuk mengganti pintasan, jelajahi chrome://extensions/shortcuts dan perbarui pintasan yang ada di bawah CryptoSync.</p>",
+        "brave": "<h4>Gunakan pintasan!</h4><p>Untuk mencari markah Anda secara cepat, gunakan pintasan papan tik baku (Ctrl+Spasi) untuk mengaktifkan ekstensi, kemudian hanya pencet Enter untuk melihat markah baru-baru ini atau mulai mengetik untuk mencari.</p><p>Untuk mengganti pintasan, jelajahi brave://extensions/shortcuts dan perbarui pintasan yang ada di bawah CryptoSync.</p>",
+        "edge": "<h4>Gunakan pintasan!</h4><p>Untuk mencari markah Anda secara cepat, gunakan pintasan papan tik baku (Ctrl+Spasi) untuk mengaktifkan ekstensi, kemudian hanya pencet Enter untuk melihat markah baru-baru ini atau mulai mengetik untuk mencari.</p><p>Untuk mengganti pintasan, jelajahi edge://extensions/shortcuts dan perbarui pintasan yang ada di bawah CryptoSync.</p>",
+        "firefox": "<h4>Gunakan pintasan!</h4><p>Untuk mencari markah Anda secara cepat, gunakan pintasan papan tik baku (Ctrl+Spasi) untuk mengaktifkan ekstensi, kemudian hanya pencet Enter untuk melihat markah baru-baru ini atau mulai mengetik untuk mencari.</p><p>Untuk mengganti pintasan, jelajahi about:addons, klik pada \"Kelola Pintasan Ekstensi\" di menu Pengaturan dan perbarui pintasan yang ada di bawah CryptoSync.</p>"
       },
       "SyncId": {
         "key": "View_Help_SyncId",
-        "default": "<h4>ID sinkronisasi Anda</h4><p>xBrowserSync menjamin privasi Anda karena tidak ada data pribadi yang dikumpulkan selamanya dan data peramban Anda dienkripsi sebelum disinkronisasi. Untuk mengidentifikasi data tersinkron yang Anda berikan dengan ID sinkronisasi awanama yang bisa digunakan dengan kata sandi Anda untuk menyinkronikan data Anda di peramban dan perangkat lainnya.</p><p>Perlu diingat bahwa ID sinkronisasi Anda hanya akan bekerja pada layanan xBrowserSync dimana ia dibuat, jika Anda ganti ke layanan xBrowserSync yang berbeda, Anda harus membuat sebuah sinkronisasi baru atau gunakan ID sinkronisasi yang telah dibuat ketika sebelumnya sinkronisasi dengan layanan tersebut.</p><p>Kapan pun Anda tersinkron, Anda bisa melihat ID sinkronisasi Anda di panel Pengaturan, klik panel tersebut untuk mengungkap sebuah kode QR untuk dipindai ketika tersinkron di perangkat ponsel.</p>"
+        "default": "<h4>ID sinkronisasi Anda</h4><p>CryptoSync menjamin privasi Anda karena tidak ada data pribadi yang dikumpulkan selamanya dan data peramban Anda dienkripsi sebelum disinkronisasi. Untuk mengidentifikasi data tersinkron yang Anda berikan dengan ID sinkronisasi awanama yang bisa digunakan dengan kata sandi Anda untuk menyinkronikan data Anda di peramban dan perangkat lainnya.</p><p>Perlu diingat bahwa ID sinkronisasi Anda hanya akan bekerja pada layanan CryptoSync dimana ia dibuat, jika Anda ganti ke layanan CryptoSync yang berbeda, Anda harus membuat sebuah sinkronisasi baru atau gunakan ID sinkronisasi yang telah dibuat ketika sebelumnya sinkronisasi dengan layanan tersebut.</p><p>Kapan pun Anda tersinkron, Anda bisa melihat ID sinkronisasi Anda di panel Pengaturan, klik panel tersebut untuk mengungkap sebuah kode QR untuk dipindai ketika tersinkron di perangkat ponsel.</p>"
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>Selamat datang ke xBrowserSync!</h4><p>xBrowserSync merupakan alternatif yang bebas dan gratis dan sumber terbuka untuk layanan sinkronisasi peramban yang ditawarkan oleh Google, Mozilla, Opera, dan lainnya, yang menghormati privasi Anda dan memberikan Anda awanama yang penuh (periksa <a href='https://link.xbrowsersync.org/www' class='new-tab'>situs web</a> untuk informasi lebih lanjut).</p><p>Luangkan waktu sejenak untuk membaca panduan bantuan ini untuk membiasakan diri Anda dengan xBrowserSync, gunakan tautan halaman di bawah atau tombol panah untuk berpindah antar halaman.</p><p>Mohon dicatat: xBrowserSync saat ini hanya menyinkronkan markah. Sinkronisasi data peramban tambahan akan ditambahkan pada versi yang akan datang, periksa <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>peta rencana</a> pengembangan untuk melihat apa yang direncanakan.</p>",
-        "android": "<h4>Selamat datang ke xBrowserSync!</h4><p>xBrowserSync merupakan alternatif yang bebas dan gratis dan sumber terbuka untuk layanan sinkronisasi peramban yang ditawarkan oleh Google, Mozilla, Opera, dan lainnya, yang menghormati privasi Anda dan memberikan Anda awanama yang penuh (periksa <a href='https://link.xbrowsersync.org/www' class='new-tab'>situs web</a> untuk informasi lebih lanjut).</p><p>Luangkan waktu sejenak untuk membaca panduan bantuan ini untuk membiasakan diri Anda dengan xBrowserSync, gunakan tautan halaman di bawah atau geser untuk berpindah antar halaman.</p><p>Mohon dicatat: xBrowserSync saat ini hanya menyinkronkan markah. Sinkronisasi data peramban tambahan akan ditambahkan pada versi yang akan datang, periksa <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>peta rencana</a> pengembangan untuk melihat apa yang direncanakan.</p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -635,7 +635,7 @@
         },
         "Content": {
           "key": "View_Login_GetSyncId_Content",
-          "default": "Unduh ekstensi xBrowserSync di peramban komputer dan buat sinkronisasi baru untuk mengakses markah Anda di sini."
+          "default": "Unduh ekstensi CryptoSync di peramban komputer dan buat sinkronisasi baru untuk mengakses markah Anda di sini."
         }
       },
       "Password": {
@@ -667,7 +667,7 @@
         },
         "Content": {
           "key": "View_Login_Scan_Content",
-          "default": "Buka xBrowserSync di peramban komputer Anda, pergi ke panel Pengaturan dan klik di ID Sinkronisasi Anda untuk menamplikan Kode QR yang mana Anda pindai."
+          "default": "Buka CryptoSync di peramban komputer Anda, pergi ke panel Pengaturan dan klik di ID Sinkronisasi Anda untuk menamplikan Kode QR yang mana Anda pindai."
         },
         "ScanCode": {
           "key": "View_Login_Scan_ScanCode",
@@ -706,11 +706,11 @@
         "Update": {
           "Label": {
             "key": "View_Login_Service_Update_Label",
-            "default": "URL layanan xBrowserSync"
+            "default": "URL layanan CryptoSync"
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "Masukkan URL dari layanan alternatif xBrowserSync. Browse the list of public xBrowserSync servicesJelajahi daftar layanan publik xBrowserSync <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>disini</a>."
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -722,7 +722,7 @@
           },
           "InvalidService": {
             "key": "View_Login_Service_Update_InvalidService",
-            "default": "Bukan layanan xBrowserSync yang valid"
+            "default": "Bukan layanan CryptoSync yang valid"
           },
           "InvalidUrl": {
             "key": "View_Login_Service_Update_InvalidUrl",
@@ -739,7 +739,7 @@
         },
         "Warning": {
           "key": "View_Login_Service_Warning",
-          "default": "<strong>Penting:</strong> layanan xBrowserSync dijalankan secara mandiri oleh sukarelawan. Administrator layanan tidak bertanggung jawab atas data Anda, jadi harap ingat untuk membuat cadangan secara teratur."
+          "default": "<strong>Important:</strong> Whoever runs your sync service takes no responsibility for your data, so please remember to back up regularly."
         }
       },
       "Sync": {
@@ -750,7 +750,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_Confirm_Content",
-            "default": "xBrowserSync akan menghapus seluruh data markah lokal sebelum memulihkan markah yang tersinkronisasi. OK untuk lanjut?"
+            "default": "CryptoSync akan menghapus seluruh data markah lokal sebelum memulihkan markah yang tersinkronisasi. OK untuk lanjut?"
           }
         },
         "DisableOthers": {
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "Menyinkronkan data peramban Anda dengan xBrowserSync ketika alat penyinkronan markah (seperti <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>) aktif bisa menimbulkan duplikasi dan kemungkinan data rusak. Mohon untuk mematikannya sebelum melanjutkan.",
-            "brave": "Menyinkronkan data peramban Anda dengan xBrowserSync ketika alat penyinkronan markah (seperti <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Brave Sync</a>) aktif bisa menimbulkan duplikasi dan kemungkinan data rusak. Mohon untuk mematikannya sebelum melanjutkan.",
-            "edge": "Menyinkronkan data peramban Anda dengan xBrowserSync ketika alat penyinkronan markah (seperti <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>Microsoft Edge Sync</a>) aktif bisa menimbulkan duplikasi dan kemungkinan data rusak. Mohon untuk mematikannya sebelum melanjutkan.",
-            "firefox": "Menyinkronkan data peramban Anda dengan xBrowserSync ketika alat penyinkronan markah (seperti <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefox Sync</a>) aktif bisa menimbulkan duplikasi dan kemungkinan data rusak. Mohon untuk mematikannya sebelum melanjutkan."
+            "default": "Menyinkronkan data peramban Anda dengan CryptoSync ketika alat penyinkronan markah (seperti <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) aktif bisa menimbulkan duplikasi dan kemungkinan data rusak. Mohon untuk mematikannya sebelum melanjutkan.",
+            "brave": "Menyinkronkan data peramban Anda dengan CryptoSync ketika alat penyinkronan markah (seperti <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) aktif bisa menimbulkan duplikasi dan kemungkinan data rusak. Mohon untuk mematikannya sebelum melanjutkan.",
+            "edge": "Menyinkronkan data peramban Anda dengan CryptoSync ketika alat penyinkronan markah (seperti <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) aktif bisa menimbulkan duplikasi dan kemungkinan data rusak. Mohon untuk mematikannya sebelum melanjutkan.",
+            "firefox": "Menyinkronkan data peramban Anda dengan CryptoSync ketika alat penyinkronan markah (seperti <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) aktif bisa menimbulkan duplikasi dan kemungkinan data rusak. Mohon untuk mematikannya sebelum melanjutkan."
           }
         },
         "Enable": {
@@ -781,7 +781,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeReady_Content",
-            "default": "<p>Sinkronisasi Anda harus ditingkatkan terlebih dahulu sebelum menyinkronkan dengan xBrowserSync versi ini. Setelah peningkatan, Anda tidak bisa lagi menyinkronkan dengan versi xBrowserSync sebelumnya .</p><p>Pastikan sudah memperbarui xBrowserSync di semua perangkat tersinkron sebelum melanjutkan. Siap untuk melanjutkan?</p>"
+            "default": "<p>Sinkronisasi Anda harus ditingkatkan terlebih dahulu sebelum menyinkronkan dengan CryptoSync versi ini. Setelah peningkatan, Anda tidak bisa lagi menyinkronkan dengan versi CryptoSync sebelumnya .</p><p>Pastikan sudah memperbarui CryptoSync di semua perangkat tersinkron sebelum melanjutkan. Siap untuk melanjutkan?</p>"
           }
         },
         "UpgradeRequired": {
@@ -791,7 +791,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeRequired_Content",
-            "default": "<p>Sinkronisasi Anda harus ditingkatkan sebelum sinkronisasi dengan xBrowserSync versi ini.</p><p>Gunakan ekstensi xBrowserSync peramban komputer untuk meningkatkan sinkronisasi Anda, kemudian coba kembali sinkronisasi di sini.</p>"
+            "default": "<p>Sinkronisasi Anda harus ditingkatkan sebelum sinkronisasi dengan CryptoSync versi ini.</p><p>Gunakan ekstensi CryptoSync peramban komputer untuk meningkatkan sinkronisasi Anda, kemudian coba kembali sinkronisasi di sini.</p>"
           }
         }
       },
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p>xBrowserSync secara otomatis memperkaya markah yang ditambahkan menggunakan tombol Tambah Markah peramban dengan metadata yang tersedia. Untuk mengaktifkan ini, xBrowserSync <a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>memerlukan izin tambahan</a> untuk bisa membaca data situs web yang dikunjungi.</p><p>Mohon tunjukkan jika diminta jika Anda senang untuk memberikan izin tersebut, atau Anda bisa menambah atau menghapus izin kapan saja di panel Pengaturan.</p>"
+        "default": "<p>CryptoSync secara otomatis memperkaya markah yang ditambahkan menggunakan tombol Tambah Markah peramban dengan metadata yang tersedia. Untuk mengaktifkan ini, CryptoSync <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>memerlukan izin tambahan</a> untuk bisa membaca data situs web yang dikunjungi.</p><p>Mohon tunjukkan jika diminta jika Anda senang untuk memberikan izin tersebut, atau Anda bisa menambah atau menghapus izin kapan saja di panel Pengaturan.</p>"
       }
     },
     "Scan": {
@@ -1045,13 +1045,13 @@
           },
           "Invalid": {
             "key": "View_Settings_BackupRestore_Restore_Invalid",
-            "default": "Data cadangan xBrowserSync tidak valid"
+            "default": "Data cadangan CryptoSync tidak valid"
           }
         },
         "Reset": {
           "Confirm": {
             "key": "View_Settings_BackupRestore_Reset_Confirm",
-            "default": "<p>Jika Anda melanjutkan, sinkronisasi akan dimatikan dan data peramban lokal Anda akan diatur ulang ke ketika xBrowserSync dipasang pada {date}.</p><p>OK untuk lanjut?</p>"
+            "default": "<p>Jika Anda melanjutkan, sinkronisasi akan dimatikan dan data peramban lokal Anda akan diatur ulang ke ketika CryptoSync dipasang pada {date}.</p><p>OK untuk lanjut?</p>"
           },
           "Button": {
             "key": "View_Settings_BackupRestore_Reset_Button",
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "Diperlukan untuk secara otomatis menambahkan metadata ke markah ketika menggunakan tombol \"Markahi laman ini\" di peramban (<a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>info lebih lanjut</a>)."
+            "default": "Diperlukan untuk secara otomatis menambahkan metadata ke markah ketika menggunakan tombol \"Markahi laman ini\" di peramban (<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>info lebih lanjut</a>)."
           }
         },
         "Remove": {
@@ -1173,7 +1173,7 @@
           },
           "Description": {
             "key": "View_Settings_Prefs_CheckForAppUpdates_Description",
-            "default": "Diingatkan ketika versi baru xBrowserSync tersedia."
+            "default": "Diingatkan ketika versi baru CryptoSync tersedia."
           }
         },
         "DarkMode": {
@@ -1218,16 +1218,6 @@
           "Confirmation": {
             "key": "View_Settings_Prefs_SyncToolbar_Confirmation",
             "default": "<p>Mengaktifkan pengaturan ini akan mengganti markah yang saat ini berada di bilah alat pemarkahan dengan markah tersinkron Anda.</p><p>OK untuk lanjut?</p>"
-          }
-        },
-        "Telemetry": {
-          "Label": {
-            "key": "View_Settings_Prefs_Telemetry_Label",
-            "default": "Aktifkan telemetri"
-          },
-          "Description": {
-            "key": "View_Settings_Prefs_Telemetry_Description",
-            "default": "Sesekali kirim data teknis anonim untuk membantu meningkatkan xBrowserSync."
           }
         },
         "Title": {
@@ -1285,7 +1275,7 @@
         "Qr": {
           "Description": {
             "key": "View_Settings_Sync_Qr_Description",
-            "default": "Pindai Kode QR ini menggunakan aplikasi Android xBrowserSync untuk menghubungkan dengan data tersinkron Anda."
+            "default": "Pindai Kode QR ini menggunakan aplikasi Android CryptoSync untuk menghubungkan dengan data tersinkron Anda."
           },
           "Show": {
             "key": "View_Settings_Sync_Qr_Show",
@@ -1308,32 +1298,6 @@
       "FileDownloaded": {
         "key": "View_Settings_FileDownloaded",
         "default": "Berkas disimpan ke Unduhan"
-      },
-      "Support": {
-        "key": "View_Settings_Support",
-        "default": "Dukung xBrowserSync"
-      }
-    },
-    "Support": {
-      "Title": {
-        "key": "View_Support_Title",
-        "default": "Dukung xBrowserSync!"
-      },
-      "Content": {
-        "key": "View_Support_Content",
-        "default": "<p>Kami ingin membuat xBrowserSync ala sinkronisasi peramban nomor satu, tapi masih banyak yang harus dilakukan:</p><ul><li>Menambahkan sinkronisasi tab dan riwayat peramban</li><li>Mendukung seluruh peramban komputer umum</li><li>Menerjemahkan ke bahasa lain</li><li>Dan <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>banyak lainnya</a>!</li></ul><p>Hanya dengan dukungan Anda kami bisa melanjutkan pengembangan xBrowserSync dan menjamin akan tetap efektif melindungi privasi daring dan meningkatkan produktivitas.</p>"
-      },
-      "Cryptos": {
-        "key": "View_Support_Cryptos",
-        "default": "Kripto"
-      },
-      "Liberapay": {
-        "key": "View_Support_Liberapay",
-        "default": "Liberapay"
-      },
-      "Patreon": {
-        "key": "View_Support_Patreon",
-        "default": "Patreon"
       }
     },
     "SyncRemoved": {
@@ -1346,16 +1310,6 @@
         "default": "<p>Sinkronisasi Anda tidak dapat ditemukan dan mungkin sudah dihapus karena ketidakaktifan.</p><p>Anda harus membuat sinkronisasi yang baru, tapi pertama-tama klik tombol di bawah ini untuk mengunduh cadangan data tersinkron Anda yang dimana selanjutnya Anda bisa memulihkannya ke sinkronisasi yang baru.</p>"
       }
     },
-    "TelemetryCheck": {
-      "Title": {
-        "key": "View_TelemetryCheck_Title",
-        "default": "Kirim telemetri anonim?"
-      },
-      "Content": {
-        "key": "View_TelemetryCheck_Content",
-        "default": "<p>xBrowserSync tidak seperti aplikasi tradisional karena ini adalah alat yang sepenuhnya anonim dan mengutamakan privasi. Mempertahankan alat semacam itu merupakan tantangan karena kami tidak memiliki akses ke data pengguna untuk membantu menentukan cara terbaik untuk menerapkan sumber daya kami yang terbatas. Oleh karena itu, kami meminta izin Anda untuk sesekali mengirim data teknis anonim untuk membantu kami meningkatkan xBrowserSync.</p><p>Data telemetri ini tidak menyertakan data pribadi atau identitas apa pun, juga tidak menyertakan data sinkronisasi terenkripsi Anda dan tidak pernah dibagikan dengan pihak ketiga mana pun (Anda dapat memilih ikut serta atau keluar kapan saja di panel Pengaturan).</p>"
-      }
-    },
     "Updated": {
       "Title": {
         "key": "View_Updated_Title",
@@ -1363,7 +1317,7 @@
       },
       "Content": {
         "key": "View_Updated_Content",
-        "default": "<p>xBrowserSync telah diperbarui dengan fitur dan perbaikan terbaru.</p><p>Jika sinkronisasi diaktifkan sebelumnya maka telah dimatikan dan sinkronisasi Anda harus ditingkatkan terlebih dahulu sebelum menyinkronkan dengan xBrowserSync versi ini. Aktifkan kembali sinkronisasi untuk menyelesaikan proses peningkatan.</p><p>Untuk detail lebih lanjut tentang perubahan yang ada di rilis ini, silakan periksa catatan rilis.</p>"
+        "default": "<p>CryptoSync telah diperbarui dengan fitur dan perbaikan terbaru.</p><p>Jika sinkronisasi diaktifkan sebelumnya maka telah dimatikan dan sinkronisasi Anda harus ditingkatkan terlebih dahulu sebelum menyinkronkan dengan CryptoSync versi ini. Aktifkan kembali sinkronisasi untuk menyelesaikan proses peningkatan.</p><p>Untuk detail lebih lanjut tentang perubahan yang ada di rilis ini, silakan periksa catatan rilis.</p>"
       }
     },
     "Working": {

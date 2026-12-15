@@ -60,6 +60,9 @@ The app is a **browser bookmark sync tool** built with **AngularJS 1.x + TypeScr
 - **Abstract components**: UI components in `app/` are abstract classes extended by platform-specific components. For example, `AppMainComponent` is extended by `WebExtAppComponent` and `AndroidAppComponent`.
 - **AngularJS DI**: Services use `angular-ts-decorators` (`@Injectable`) and `static $inject` arrays for dependency injection. Services are capitalized in DI tokens (e.g., `'SyncService'`).
 - **Sync queue**: In web extensions, the sync queue lives only in the background page context (never in the browser action popup context). See comment in `sync.service.ts`.
+- **Chromium Manifest V3**: the AngularJS background runs in an offscreen document (`background.html`); `src/modules/webext/chromium/chromium-mv3/` contains the service worker that executes extension API calls for it and forwards events, and the `webextension-polyfill` replacement (aliased in `webpack/chromium.config.js`). Firefox still uses Manifest V2 with a background page.
+- **Branding**: all icons are generated from one motif by `res/branding/generate-icons.py`.
+- **Default sync service**: set at build time via `CRYPTOSYNC_DEFAULT_SERVICE_URL` (empty by default, then users enter their own service URL).
 - **Store keys**: All persistent storage keys are defined in `StoreKey` enum (`src/modules/shared/store/store.enum.ts`).
 
 ### Webpack configs

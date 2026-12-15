@@ -1,0 +1,1 @@
+Ende-zu-Ende-verschlüsselter Lesezeichen-Sync mit eigenem Server.

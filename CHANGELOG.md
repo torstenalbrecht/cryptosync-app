@@ -1,3 +1,17 @@
+## CryptoSync v1.8.0
+
+First release of CryptoSync, a fork of xBrowserSync (modified by Torsten Albrecht, December 2026).
+
+- Renamed to CryptoSync with a new icon; new extension, add-on and Android app IDs
+- Chromium extension migrated to Manifest V3 (service worker + offscreen document)
+- Telemetry, donation links and the upstream update check removed; updates are checked against this project's GitLab releases
+- No default public sync service: users enter their own service URL (or it is set at build time via `CRYPTOSYNC_DEFAULT_SERVICE_URL`)
+- Firefox: requires Firefox 140 or later; declares its data transmission (encrypted bookmarks to the user's sync service)
+- All dependencies updated (TypeScript 6, Jest 30, ESLint 10, webpack-cli 7, marked 18, zxcvbn-ts 4 and more); Node.js 22
+- Fixed: password strength check after the zxcvbn-ts update, font preloading
+
+The entries below are from the original xBrowserSync project.
+
 ## v1.6.0
 
 ### General improvements

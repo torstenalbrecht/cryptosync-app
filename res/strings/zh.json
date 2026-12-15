@@ -3,12 +3,12 @@
     "AppUpdateAvailable": {
       "Title": {
         "key": "Alert_AppUpdateAvailable_Title",
-        "default": "xBrowserSync 更新可用"
+        "default": "CryptoSync 更新可用"
       },
       "Message": {
         "key": "Alert_AppUpdateAvailable_Message",
         "default": "{version} 可以下载。点击获取更多信息。",
-        "android": "xBrowserSync {version} 可供下载。"
+        "android": "CryptoSync {version} 可供下载。"
       }
     },
     "AppUpdated": {
@@ -18,7 +18,7 @@
       },
       "Message": {
         "key": "Alert_AppUpdated_Message",
-        "default": "xBrowserSync 已更新。同步已禁用，重新启用同步以完成升级过程。"
+        "default": "CryptoSync 已更新。同步已禁用，重新启用同步以完成升级过程。"
       }
     },
     "BookmarkCreated": {
@@ -55,7 +55,7 @@
     },
     "Title": {
       "key": "App_Title",
-      "default": "xBrowserSync"
+      "default": "CryptoSync"
     }
   },
   "Bookmarks": {
@@ -168,7 +168,7 @@
       },
       "Title": {
         "key": "Error_ContainerChanged_Title",
-        "default": "xBrowserSync 文件夹已更改"
+        "default": "CryptoSync 文件夹已更改"
       }
     },
     "DailyNewSyncLimitReached": {
@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "如果问题仍然存在，请 <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>报告问题</a>。"
+        "default": "如果问题仍然存在，请 <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>报告问题</a>。"
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -244,7 +244,7 @@
     "HttpRequestFailed": {
       "Message": {
         "key": "Error_HttpRequestFailed_Message",
-        "default": "检查您的网络连接，然后重试。 如果问题仍然存在，则 xBrowserSync 服务可能存在问题。"
+        "default": "检查您的网络连接，然后重试。 如果问题仍然存在，则 CryptoSync 服务可能存在问题。"
       },
       "Title": {
         "key": "Error_HttpRequestFailed_Title",
@@ -274,11 +274,11 @@
     "InvalidService": {
       "Message": {
         "key": "Error_InvalidService_Message",
-        "default": "服务 URL 不是有效的 xBrowserSync 服务。"
+        "default": "服务 URL 不是有效的 CryptoSync 服务。"
       },
       "Title": {
         "key": "Error_InvalidService_Title",
-        "default": "无效的 xBrowserSync 服务"
+        "default": "无效的 CryptoSync 服务"
       }
     },
     "LocalContainerNotFound": {
@@ -314,7 +314,7 @@
     "NoDataToRestore": {
       "Message": {
         "key": "Error_NoDataToRestore_Message",
-        "default": "请确保您在恢复之前提供了有效的 xBrowserSync 备份。"
+        "default": "请确保您在恢复之前提供了有效的 CryptoSync 备份。"
       },
       "Title": {
         "key": "Error_NoDataToRestore_Title",
@@ -364,7 +364,7 @@
     "ServiceOffline": {
       "Message": {
         "key": "Error_ServiceOffline_Message",
-        "default": "xBrowserSync 服务目前处于离线状态，请稍后再试。"
+        "default": "CryptoSync 服务目前处于离线状态，请稍后再试。"
       },
       "Title": {
         "key": "Error_ServiceOffline_Title",
@@ -391,12 +391,12 @@
       "Restore": {
         "Message": {
           "key": "Error_SyncVersionNotSupported_Restore_Message",
-          "default": "无法通过此版本的 xBrowserSync 还原备份数据，因为它是用更高版本创建的。"
+          "default": "无法通过此版本的 CryptoSync 还原备份数据，因为它是用更高版本创建的。"
         }
       },
       "Message": {
         "key": "Error_SyncVersionNotSupported_Message",
-        "default": "此ID不能与此版本的 xBrowserSync 同步，因为同步已经升级到更高版本。"
+        "default": "此ID不能与此版本的 CryptoSync 同步，因为同步已经升级到更高版本。"
       },
       "Title": {
         "key": "Error_SyncVersionNotSupported_Title",
@@ -436,8 +436,8 @@
     "UpgradeFailed": {
       "Message": {
         "key": "Error_UpgradeFailed_Message",
-        "android": "重启应用后将重试升级。如果问题仍然存在，请重新安装 xBrowserSync。",
-        "default": "重新启动您的浏览器以重试升级，如果问题仍然存在，请重新安装 xBrowserSync。"
+        "android": "重启应用后将重试升级。如果问题仍然存在，请重新安装 CryptoSync。",
+        "default": "重新启动您的浏览器以重试升级，如果问题仍然存在，请重新安装 CryptoSync。"
       },
       "Title": {
         "key": "Error_UpgradeFailed_Title",
@@ -559,43 +559,43 @@
     "Help": {
       "AddingBookmarks": {
         "key": "View_Help_AddingBookmarks",
-        "default": "<h4>添加书签</h4><p>通过单击“搜索”面板中的书签图标，可以为当前页面添加书签。 将自动为您填充书签属性，您也可以添加描述和一些标记以确保获得更好的搜索结果。</p><p>另外，您只需正常单击浏览器自带的“添加书签”按钮，xBrowserSync 将自动填充书签的属性(必须授予可选权限才能使用，请检查“设置”面板)。</p>",
-        "android": "<h4>添加书签</h4><p>通过浏览器、YouTube、Spotify 等任何可以分享 URL 的应用程序分享到 xBrowserSync，就可以轻松添加书签。</p><p>书签属性将被自动抓取，您也可以添加描述和一些标记以保证更好的搜索结果。</p>"
+        "default": "<h4>添加书签</h4><p>通过单击“搜索”面板中的书签图标，可以为当前页面添加书签。 将自动为您填充书签属性，您也可以添加描述和一些标记以确保获得更好的搜索结果。</p><p>另外，您只需正常单击浏览器自带的“添加书签”按钮，CryptoSync 将自动填充书签的属性(必须授予可选权限才能使用，请检查“设置”面板)。</p>",
+        "android": "<h4>添加书签</h4><p>通过浏览器、YouTube、Spotify 等任何可以分享 URL 的应用程序分享到 CryptoSync，就可以轻松添加书签。</p><p>书签属性将被自动抓取，您也可以添加描述和一些标记以保证更好的搜索结果。</p>"
       },
       "BackingUp": {
         "key": "View_Help_BackingUp",
-        "default": "<h4>记得备份</h4><p>当你使用 xBrowserSync 时，保护你的数据是你的责任，所以聪明点，确保备份。</p><p>转到 “设置” 面板，将未加密的数据备份到本地文件中，如果需要的话，可以用来恢复数据。</p><p>如果您的本地浏览器数据被损坏，而您没有任何备份，您可以随时将数据重置到安装 xBrowserSync 时的原始状态。</p>",
-        "android": "<h4>记住要备份</h4><p>当你使用 xBrowserSync 时，保护你的数据是你的责任，所以聪明点，确保备份。</p><p>转到 “设置” 面板，将未加密的数据备份到本地文件中，如果需要的话，可以用来恢复数据。</p>"
+        "default": "<h4>记得备份</h4><p>当你使用 CryptoSync 时，保护你的数据是你的责任，所以聪明点，确保备份。</p><p>转到 “设置” 面板，将未加密的数据备份到本地文件中，如果需要的话，可以用来恢复数据。</p><p>如果您的本地浏览器数据被损坏，而您没有任何备份，您可以随时将数据重置到安装 CryptoSync 时的原始状态。</p>",
+        "android": "<h4>记住要备份</h4><p>当你使用 CryptoSync 时，保护你的数据是你的责任，所以聪明点，确保备份。</p><p>转到 “设置” 面板，将未加密的数据备份到本地文件中，如果需要的话，可以用来恢复数据。</p>"
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>开始之前</h4> <p> xBrowserSync 会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据以防万一，若使用其他浏览器同步服务或工具(例如<a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'> Google Chrome Sync </a>)，请禁用它们以避免冲突。</p>",
-        "brave": "<h4>开始之前</h4> <p> xBrowserSync会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据，以防万一，若使用其他任何浏览器同步服务或工具(例如<a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'> Brave Sync </a>)，请禁用它们以避免冲突。</p>",
-        "edge": "<h4>开始之前</h4> <p> xBrowserSync会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据，以防万一，若使用其他任何浏览器同步服务或工具( 例如<a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'> Microsoft Edge Sync </a>)，请禁用它们以避免冲突。</p>",
-        "firefox": "<h4>开始之前</h4> <p> xBrowserSync 会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据以防万一，若使用其他浏览器同步服务或工具(例如<a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'> Firefox Sync </a>)，请禁用它们以避免冲突。</p>"
+        "default": "<h4>开始之前</h4> <p> CryptoSync 会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据以防万一，若使用其他浏览器同步服务或工具(例如<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Google Chrome Sync </a>)，请禁用它们以避免冲突。</p>",
+        "brave": "<h4>开始之前</h4> <p> CryptoSync会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据，以防万一，若使用其他任何浏览器同步服务或工具(例如<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Brave Sync </a>)，请禁用它们以避免冲突。</p>",
+        "edge": "<h4>开始之前</h4> <p> CryptoSync会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据，以防万一，若使用其他任何浏览器同步服务或工具( 例如<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Microsoft Edge Sync </a>)，请禁用它们以避免冲突。</p>",
+        "firefox": "<h4>开始之前</h4> <p> CryptoSync 会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据以防万一，若使用其他浏览器同步服务或工具(例如<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Firefox Sync </a>)，请禁用它们以避免冲突。</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
-        "default": "<h4>使用已有 ID 同步</h4> <p>点击“已获得同步ID？” 输入您已有的同步 ID 和密码。 如果您的同步 ID 是在不同的服务上创建的，则在尝试同步之前切换到该服务。</p> <p> xBrowserSync 将使用本地存储的密码检索和解密加密数据，然后会清除本地书签。 </p> <p>同步后，xBrowserSync 每隔15分钟在后台检查一次同步数据的更新，并在需要时自动更新本地书签。 您还可以在“设置”面板中手动同步数据。</p>",
-        "android": "<h4>使用已有 ID 同步</h4><p>首先在 xBrowserSync 桌面浏览器扩展程序的“设置”面板中扫描同步ID QR码(单击您的同步 ID 可以显示它)。 确保输入创建同步时使用了相同密码，否则xBrowserSync 将无法解密您的数据。</p><p>另外，如果您同步到其他 xBrowserSync 服务，请确保它是在“设置”面板中配置的活动服务。</p>"
+        "default": "<h4>使用已有 ID 同步</h4> <p>点击“已获得同步ID？” 输入您已有的同步 ID 和密码。 如果您的同步 ID 是在不同的服务上创建的，则在尝试同步之前切换到该服务。</p> <p> CryptoSync 将使用本地存储的密码检索和解密加密数据，然后会清除本地书签。 </p> <p>同步后，CryptoSync 每隔15分钟在后台检查一次同步数据的更新，并在需要时自动更新本地书签。 您还可以在“设置”面板中手动同步数据。</p>",
+        "android": "<h4>使用已有 ID 同步</h4><p>首先在 CryptoSync 桌面浏览器扩展程序的“设置”面板中扫描同步ID QR码(单击您的同步 ID 可以显示它)。 确保输入创建同步时使用了相同密码，否则CryptoSync 将无法解密您的数据。</p><p>另外，如果您同步到其他 CryptoSync 服务，请确保它是在“设置”面板中配置的活动服务。</p>"
       },
       "FirstSync": {
         "key": "View_Help_FirstSync",
-        "default": "<h4>首次同步</h4> <p>在 xBrowserSync 同步浏览器数据之前，您需要提供加密密码。 请务必使其坚固且令人难忘，如果您忘记了，它将不会重设或提示您，您将无法访问已同步的数据。</p> <p>您的浏览器数据将被你的密码加密并保存到“设置”面板中配置的 xBrowserSync 服务。</p> <p>一旦同步，您对本地书签所做的任何更改都会被 xBrowserSync 自动同步。</p>",
-        "android": "<h4>首次同步</h4> <p> xBrowserSync 会在桌面浏览器之间互相同步浏览器数据(目前不支持与移动浏览器同步)，您可以使用此应用在 Android 移动设备上访问已同步的数据。</p> <p>如果尚未创建同步 ID，请转到桌面浏览器，然后<a href='https://link.xbrowsersync.org/download' class='new-tab'>下载</a> xBrowserSync 扩展。 创建同步后，您可以在此应用中使用该同步 ID 来访问数据。</p>"
+        "default": "<h4>首次同步</h4> <p>在 CryptoSync 同步浏览器数据之前，您需要提供加密密码。 请务必使其坚固且令人难忘，如果您忘记了，它将不会重设或提示您，您将无法访问已同步的数据。</p> <p>您的浏览器数据将被你的密码加密并保存到“设置”面板中配置的 CryptoSync 服务。</p> <p>一旦同步，您对本地书签所做的任何更改都会被 CryptoSync 自动同步。</p>",
+        "android": "<h4>首次同步</h4> <p> CryptoSync 会在桌面浏览器之间互相同步浏览器数据(目前不支持与移动浏览器同步)，您可以使用此应用在 Android 移动设备上访问已同步的数据。</p> <p>如果尚未创建同步 ID，请转到桌面浏览器，然后<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>下载</a> CryptoSync 扩展。 创建同步后，您可以在此应用中使用该同步 ID 来访问数据。</p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>进一步的支持</h4><p>您可以在 <a href='https://link.xbrowsersync.org/faqs' class='new-tab'>常见问答</a> 中找到最常见问题的答案，还可以查看当前 <a href='https://link.xbrowsersync.org/known-issues' class='new-tab'>已知问题</a> 以查看是否在此处列出了您的问题。</p><p>或者，使用 <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>问题跟踪器</a> 报告问题或请求新功能。</p>"
+        "default": "<h4>进一步的支持</h4><p>您可以在 <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#faq' class='new-tab'>常见问答</a> 中找到最常见问题的答案，还可以查看当前 <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>已知问题</a> 以查看是否在此处列出了您的问题。</p><p>或者，使用 <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>问题跟踪器</a> 报告问题或请求新功能。</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>移动端</h4><p>通过 xBrowserSync Android 应用在移动设备中访问已同步的书签, 可在 <a href='https://link.xbrowsersync.org/download-android' class='new-tab'>Google Play</a> 商店, <a href='https://link.xbrowsersync.org/fdroid' class='new-tab'>F-Droid</a> 或者 <a href='https://link.xbrowsersync.org/app-releases-latest' class='new-tab'>直接下载</a>。</p>"
+        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
-        "default": "<h4>支持原生功能</h4><p>您可以继续使用浏览器的原生书签功能，如书签栏和书签管理器，您所做的任何更改都会在后台自动同步。</p><p>如果您已经将现有的书签整理成了文件夹，也不用担心，xBrowserSync 将尊重并维护您现有的书签层次结构。</p>",
-        "firefox": "<h4>支持原生功能</h4><p>您可以继续使用浏览器的原生书签功能，如书签栏和书签管理器，您所做的任何更改都会在后台自动同步。</p><p>如果您已经将现有的书签整理成了文件夹，也不用担心，xBrowserSync 将尊重并维护您现有的书签层次结构。</p><p>但请注意，由于 Firefox 的书签 API 还不支持访问原生的书签标记，因此在同步时，任何现有的标记都会丢失，而通过 xBrowserSync 添加的标记不会被保存为原生标记。</p>"
+        "default": "<h4>支持原生功能</h4><p>您可以继续使用浏览器的原生书签功能，如书签栏和书签管理器，您所做的任何更改都会在后台自动同步。</p><p>如果您已经将现有的书签整理成了文件夹，也不用担心，CryptoSync 将尊重并维护您现有的书签层次结构。</p>",
+        "firefox": "<h4>支持原生功能</h4><p>您可以继续使用浏览器的原生书签功能，如书签栏和书签管理器，您所做的任何更改都会在后台自动同步。</p><p>如果您已经将现有的书签整理成了文件夹，也不用担心，CryptoSync 将尊重并维护您现有的书签层次结构。</p><p>但请注意，由于 Firefox 的书签 API 还不支持访问原生的书签标记，因此在同步时，任何现有的标记都会丢失，而通过 CryptoSync 添加的标记不会被保存为原生标记。</p>"
       },
       "Previous": {
         "key": "View_Help_Previous",
@@ -604,27 +604,27 @@
       "Searching": {
         "key": "View_Help_Searching",
         "default": "<h4>搜索你的书签</h4><p>首次同步后，只需按 Enter 键即可显示您最近的书签，或键入一些关键字或 URL 来搜索您的书签。</p><p>在搜索结果和书签文件夹之间切换以浏览整个层次结构。</p><p>要编辑或删除书签，请将鼠标悬停在书签上，然后单击书签标题旁边浮现的编辑图标。</p>",
-        "android": "<h4>搜索你的书签</h4><p>首次同步后，打开 xBrowserSync 时，书签将按时间顺序显示。 在搜索框中键入一些关键字或 URL 来搜索您的书签。</p><p>在搜索结果和书签文件夹之间切换以浏览整个层次结构。</p><p>您长按书签可以共享，修改或删除它。</p>"
+        "android": "<h4>搜索你的书签</h4><p>首次同步后，打开 CryptoSync 时，书签将按时间顺序显示。 在搜索框中键入一些关键字或 URL 来搜索您的书签。</p><p>在搜索结果和书签文件夹之间切换以浏览整个层次结构。</p><p>您长按书签可以共享，修改或删除它。</p>"
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>使用其他服务同步</h4><p>默认情况下您的数据已同步到 <a href='https://link.xbrowsersync.org/api' class='new-tab'>官方 xBrowserSync 服务</a>, 如果你愿意,也可以在同步数据之前从 xBrowserSync 服务切换到其他服务。</p><p>选择下列可用的<a href='https://link.xbrowsersync.org/service-list' class='new-tab'>公共 xBrowserSync 服务</a>或<a href='https://link.xbrowsersync.org/api-repo' class='new-tab'>运行在你自己的服务上</a>, 为私人使用提供最高安全和隐私。, 或者公开它以供更多人使用 xBrowserSync。</p><p><strong>重要:</strong> xBrowserSync 服务由志愿者独立运行。 服务管理员对您的数据不承担任何责任，因此请记住要定期备份。</p>"
+        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
-        "default": "<h4>使用快捷键！</h4><p>要快速搜索您的书签，请使用默认的键盘快捷键(Ctrl + Space) 激活扩展名，然后只需按 Enter 键即可查看您最近使用的书签或开始输入搜索内容。</p><p>要更改快捷键, 浏览 chrome://extensions/shortcuts 为 xBrowserSync 更改可用的快捷键。</p>",
-        "brave": "<h4>使用快捷键！</h4><p>要快速搜索您的书签，请使用默认的键盘快捷键(Ctrl + Space) 激活扩展名，然后只需按 Enter 键即可查看您最近使用的书签或开始输入搜索内容。</p><p>要更改快捷键, 浏览 brave://extensions/shortcuts 为 xBrowserSync 更改可用的快捷键。</p>",
-        "edge": "<h4>使用快捷键！</h4><p>要快速搜索您的书签，请使用默认的键盘快捷键(Ctrl + Space) 激活扩展名，然后只需按 Enter 键即可查看您最近使用的书签或开始输入搜索内容。</p><p>要更改快捷键, 浏览 edge://extensions/shortcuts 为 xBrowserSync 更改可用的快捷键。</p>",
-        "firefox": "<h4>使用快捷键！</h4><p>要快速搜索您的书签，请使用默认的键盘快捷键(Ctrl + Space) 激活扩展名，然后只需按 Enter 键即可查看您最近使用的书签或开始输入搜索内容。</p><p>要更改快捷键, 浏览 about:addons, 在设置菜单中单击 “管理扩展快捷键” 为 xBrowserSync 更改可用的快捷键。</p>"
+        "default": "<h4>使用快捷键！</h4><p>要快速搜索您的书签，请使用默认的键盘快捷键(Ctrl + Space) 激活扩展名，然后只需按 Enter 键即可查看您最近使用的书签或开始输入搜索内容。</p><p>要更改快捷键, 浏览 chrome://extensions/shortcuts 为 CryptoSync 更改可用的快捷键。</p>",
+        "brave": "<h4>使用快捷键！</h4><p>要快速搜索您的书签，请使用默认的键盘快捷键(Ctrl + Space) 激活扩展名，然后只需按 Enter 键即可查看您最近使用的书签或开始输入搜索内容。</p><p>要更改快捷键, 浏览 brave://extensions/shortcuts 为 CryptoSync 更改可用的快捷键。</p>",
+        "edge": "<h4>使用快捷键！</h4><p>要快速搜索您的书签，请使用默认的键盘快捷键(Ctrl + Space) 激活扩展名，然后只需按 Enter 键即可查看您最近使用的书签或开始输入搜索内容。</p><p>要更改快捷键, 浏览 edge://extensions/shortcuts 为 CryptoSync 更改可用的快捷键。</p>",
+        "firefox": "<h4>使用快捷键！</h4><p>要快速搜索您的书签，请使用默认的键盘快捷键(Ctrl + Space) 激活扩展名，然后只需按 Enter 键即可查看您最近使用的书签或开始输入搜索内容。</p><p>要更改快捷键, 浏览 about:addons, 在设置菜单中单击 “管理扩展快捷键” 为 CryptoSync 更改可用的快捷键。</p>"
       },
       "SyncId": {
         "key": "View_Help_SyncId",
-        "default": "<h4>您的同步 ID </h4> <p> xBrowserSync 可保护您的隐私，不会收集任何个人数据，并且您的浏览器数据在同步之前会被加密。 为了标识您同步的数据，您将获得一个匿名同步 ID，该匿名 ID 可以与您的密码一起用于在其他浏览器和设备上同步数据。</p> <p>请记住，您的同步ID仅适用于 xBrowserSync 服务。 创建该同步的基础上，如果切换到其他 xBrowserSync 服务，则必须创建一个新 ID 或使用以前同步到该服务时已创建的 ID。</p> <p>无论何时同步，您都可以在“设置”面板中查看同步 ID，单击 ID 可以显示 QR 码，以便移动设备扫描二维码进行同步。</p>"
+        "default": "<h4>您的同步 ID </h4> <p> CryptoSync 可保护您的隐私，不会收集任何个人数据，并且您的浏览器数据在同步之前会被加密。 为了标识您同步的数据，您将获得一个匿名同步 ID，该匿名 ID 可以与您的密码一起用于在其他浏览器和设备上同步数据。</p> <p>请记住，您的同步ID仅适用于 CryptoSync 服务。 创建该同步的基础上，如果切换到其他 CryptoSync 服务，则必须创建一个新 ID 或使用以前同步到该服务时已创建的 ID。</p> <p>无论何时同步，您都可以在“设置”面板中查看同步 ID，单击 ID 可以显示 QR 码，以便移动设备扫描二维码进行同步。</p>"
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>欢迎使用 xBrowserSync！</h4> <p> xBrowserSync 是 Google，Mozilla，Opera 等提供的浏览器同步服务的免费开放源代码替代品，它尊重您的隐私并为您提供完全的匿名性(请参阅 <a href='https://link.xbrowsersync.org/www' class='new-tab'>网站</a>了解更多信息)。</p> <p>请花点时间通读此帮助 请使用下面的页面链接或箭头键在页面之间移动，以熟悉 xBrowserSync。</p> <p>请注意：xBrowserSync 目前仅同步书签。 将来的版本中将添加其他浏览器数据的同步，请查看开发<a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>路线图</a>以查看计划的内容 </p>",
-        "android": "<h4>欢迎使用 xBrowserSync！</h4> <p> xBrowserSync 是 Google，Mozilla，Opera 等提供的浏览器同步服务的免费开放源代码替代品，它尊重您的隐私并为您提供完全的匿名性(请参阅 <a href='https://link.xbrowsersync.org/www' class='new-tab'>网站</a>了解更多信息)。</p> <p>花点时间阅读一下 帮助指南，您可以使用下面的页面链接或在页面之间滑动来熟悉 xBrowserSync。</p> <p>请注意：xBrowserSync 当前仅同步书签。 将来的版本中将添加其他浏览器数据的同步，请查看开发<a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>路线图</a>以查看计划的内容 </p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -635,7 +635,7 @@
         },
         "Content": {
           "key": "View_Login_GetSyncId_Content",
-          "default": "下载xBrowserSync 桌面浏览器扩展并创建一个新的同步来访问您的书签。"
+          "default": "下载CryptoSync 桌面浏览器扩展并创建一个新的同步来访问您的书签。"
         }
       },
       "Password": {
@@ -667,7 +667,7 @@
         },
         "Content": {
           "key": "View_Login_Scan_Content",
-          "default": "在桌面浏览器上打开 xBrowserSync，进入设置面板，点击你的同步ID，会显示一个二维码，你可以在这里扫描。"
+          "default": "在桌面浏览器上打开 CryptoSync，进入设置面板，点击你的同步ID，会显示一个二维码，你可以在这里扫描。"
         },
         "ScanCode": {
           "key": "View_Login_Scan_ScanCode",
@@ -706,11 +706,11 @@
         "Update": {
           "Label": {
             "key": "View_Login_Service_Update_Label",
-            "default": "xBrowserSync 服务 URL"
+            "default": "CryptoSync 服务 URL"
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "输入替代的 xBrowserSync 服务的 URL。在这里浏览公开的 xBrowserSync 服务列表 <a href='https://link.xbrowsersync.org/service-list' class='new-tab'></a>。"
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -722,7 +722,7 @@
           },
           "InvalidService": {
             "key": "View_Login_Service_Update_InvalidService",
-            "default": "无效的 xBrowserSync 服务"
+            "default": "无效的 CryptoSync 服务"
           },
           "InvalidUrl": {
             "key": "View_Login_Service_Update_InvalidUrl",
@@ -739,7 +739,7 @@
         },
         "Warning": {
           "key": "View_Login_Service_Warning",
-          "default": "<strong>重要：</strong> xBrowserSync 服务由志愿者独立运行。服务管理员对您的数据不负责任，因此请记住定期备份。"
+          "default": "<strong>Important:</strong> Whoever runs your sync service takes no responsibility for your data, so please remember to back up regularly."
         }
       },
       "Sync": {
@@ -750,7 +750,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_Confirm_Content",
-            "default": "xBrowserSync 将在恢复同步书签之前删除所有本地书签数据。确定继续吗？"
+            "default": "CryptoSync 将在恢复同步书签之前删除所有本地书签数据。确定继续吗？"
           }
         },
         "DisableOthers": {
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "将您的浏览器数据与 xBrowserSync 同步，而其他书签同步工具(如 <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>)正在激活，可能会导致重复并可能损坏数据。 请在继续之前禁用它们。",
-            "brave": "在其他书签同步工具(例如<a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'> Brave Sync </a>)处于活动状态的同时，将浏览器数据与xBrowserSync同步，可能导致重复并可能损坏数据。 请先禁用它们，然后再继续。",
-            "edge": "使用xBrowserSync同步浏览器数据，同时使用其他书签同步工具(如<a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'> Microsoft Edge Sync </a>) 会导致重复并可能损坏数据。 请在继续之前禁用它们。",
-            "firefox": "将您的浏览器数据与 xBrowserSync 同步，而其他书签同步工具(如 <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefox Sync</a>)正在激活，可能会导致重复并可能损坏数据。 请在继续之前禁用它们。"
+            "default": "将您的浏览器数据与 CryptoSync 同步，而其他书签同步工具(如 <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>)正在激活，可能会导致重复并可能损坏数据。 请在继续之前禁用它们。",
+            "brave": "在其他书签同步工具(例如<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Brave Sync </a>)处于活动状态的同时，将浏览器数据与CryptoSync同步，可能导致重复并可能损坏数据。 请先禁用它们，然后再继续。",
+            "edge": "使用CryptoSync同步浏览器数据，同时使用其他书签同步工具(如<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Microsoft Edge Sync </a>) 会导致重复并可能损坏数据。 请在继续之前禁用它们。",
+            "firefox": "将您的浏览器数据与 CryptoSync 同步，而其他书签同步工具(如 <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>)正在激活，可能会导致重复并可能损坏数据。 请在继续之前禁用它们。"
           }
         },
         "Enable": {
@@ -781,7 +781,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeReady_Content",
-            "default": "<p>此同步ID必须升级才能与此版本的 xBrowserSync同步。 升级后，您将无法与任一旧版本的 xBrowserSync 上的版本同步。</p><p>确保您在继续之前更新所有的 xBrowserSync 应用。准备好继续吗？</p>"
+            "default": "<p>此同步ID必须升级才能与此版本的 CryptoSync同步。 升级后，您将无法与任一旧版本的 CryptoSync 上的版本同步。</p><p>确保您在继续之前更新所有的 CryptoSync 应用。准备好继续吗？</p>"
           }
         },
         "UpgradeRequired": {
@@ -791,7 +791,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeRequired_Content",
-            "default": "<p>您的同步必须先升级才能与此版本的 xBrowserSync 同步。</p><p>使用 xBrowserSync 桌面浏览器扩展来升级您的同步，然后在这里重试同步。</p>"
+            "default": "<p>您的同步必须先升级才能与此版本的 CryptoSync 同步。</p><p>使用 CryptoSync 桌面浏览器扩展来升级您的同步，然后在这里重试同步。</p>"
           }
         }
       },
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p> xBrowserSync 会使用可用的元数据自动丰富使用浏览器的“添加书签”按钮添加的书签。要开启它, xBrowserSync <a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'> 需要额外的权限 </a> 才能读取访问的网站数据。</p><p>请确认您是否愿意授予这些权限，或者您可以随时在“设置”面板中添加或删除权限。</p>"
+        "default": "<p> CryptoSync 会使用可用的元数据自动丰富使用浏览器的“添加书签”按钮添加的书签。要开启它, CryptoSync <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'> 需要额外的权限 </a> 才能读取访问的网站数据。</p><p>请确认您是否愿意授予这些权限，或者您可以随时在“设置”面板中添加或删除权限。</p>"
       }
     },
     "Scan": {
@@ -1045,13 +1045,13 @@
           },
           "Invalid": {
             "key": "View_Settings_BackupRestore_Restore_Invalid",
-            "default": "无效的 xBrowserSync 备份数据"
+            "default": "无效的 CryptoSync 备份数据"
           }
         },
         "Reset": {
           "Confirm": {
             "key": "View_Settings_BackupRestore_Reset_Confirm",
-            "default": "<p>如果你继续， 同步将被禁用，当在 {date} 安装了 xBrowserSync时，您的本地浏览器数据将被重置。</p><p>确定继续？</p>"
+            "default": "<p>如果你继续， 同步将被禁用，当在 {date} 安装了 CryptoSync时，您的本地浏览器数据将被重置。</p><p>确定继续？</p>"
           },
           "Button": {
             "key": "View_Settings_BackupRestore_Reset_Button",
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "使用浏览器的“添加书签”按钮时，需要自动将元数据添加到书签(<a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>更多信息</a>)。"
+            "default": "使用浏览器的“添加书签”按钮时，需要自动将元数据添加到书签(<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>更多信息</a>)。"
           }
         },
         "Remove": {
@@ -1173,7 +1173,7 @@
           },
           "Description": {
             "key": "View_Settings_Prefs_CheckForAppUpdates_Description",
-            "default": "当有新版本的 xBrowserSync 时发出通知。"
+            "default": "当有新版本的 CryptoSync 时发出通知。"
           }
         },
         "DarkMode": {
@@ -1218,16 +1218,6 @@
           "Confirmation": {
             "key": "View_Settings_Prefs_SyncToolbar_Confirmation",
             "default": "<p>启用此设置将用您的同步书签替换当前书签工具栏中的书签。</p><p>确定继续吗？</p>"
-          }
-        },
-        "Telemetry": {
-          "Label": {
-            "key": "View_Settings_Prefs_Telemetry_Label",
-            "default": "启用遥测器"
-          },
-          "Description": {
-            "key": "View_Settings_Prefs_Telemetry_Description",
-            "default": "偶尔发送匿名技术数据以帮助改进 xBrowserSync。"
           }
         },
         "Title": {
@@ -1285,7 +1275,7 @@
         "Qr": {
           "Description": {
             "key": "View_Settings_Sync_Qr_Description",
-            "default": "使用 xBrowserSync Android 应用程序扫描此二维码以连接到您的同步数据。"
+            "default": "使用 CryptoSync Android 应用程序扫描此二维码以连接到您的同步数据。"
           },
           "Show": {
             "key": "View_Settings_Sync_Qr_Show",
@@ -1308,32 +1298,6 @@
       "FileDownloaded": {
         "key": "View_Settings_FileDownloaded",
         "default": "文件已保存到下载"
-      },
-      "Support": {
-        "key": "View_Settings_Support",
-        "default": "支持 xBrowserSync"
-      }
-    },
-    "Support": {
-      "Title": {
-        "key": "View_Support_Title",
-        "default": "支持 xBrowserSync!"
-      },
-      "Content": {
-        "key": "View_Support_Content",
-        "default": "<p>我们想要将 xBrowserSync 变成一个浏览器同步工具。 但还有很多事情要做：</p><ul><li>添加浏览器标签和历史同步</li><li>支持所有主要桌面浏览器</li><li>翻译成其他语言</li><li> <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>更多</a>！</li></ul><p>只有在您的支持下，我们才能继续改进xBrowserSync 并确保它在保护在线隐私和提高生产率方面仍然有效。</p>"
-      },
-      "Cryptos": {
-        "key": "View_Support_Cryptos",
-        "default": "加密"
-      },
-      "Liberapay": {
-        "key": "View_Support_Liberapay",
-        "default": "Liberapay"
-      },
-      "Patreon": {
-        "key": "View_Support_Patreon",
-        "default": "Patreon"
       }
     },
     "SyncRemoved": {
@@ -1346,16 +1310,6 @@
         "default": "<p>您的同步未找到可能因为没有活动而被删除。</p><p>您将需要创建一个新的同步, 但首先点击下面的按钮下载您同步数据的备份，然后恢复到新的同步状态。</p>"
       }
     },
-    "TelemetryCheck": {
-      "Title": {
-        "key": "View_TelemetryCheck_Title",
-        "default": "发送匿名遥测？"
-      },
-      "Content": {
-        "key": "View_TelemetryCheck_Content",
-        "default": "<p>xBrowserSync 与传统应用程序不同，因为它是一个完全匿名的隐私优先工具。 维护这样一个工具具有挑战性，因为我们无法访问用户数据来帮助确定如何最好地部署我们有限的资源。 因此，我们请求您允许偶尔发送匿名技术数据，以帮助我们改进 xBrowserSync。</p><p>此遥测数据不包括任何个人或识别数据，也不包括您的任何加密同步数据，并且永远不会 与任何第三方共享（您可以随时在“设置”面板中选择加入或退出）。</p>"
-      }
-    },
     "Updated": {
       "Title": {
         "key": "View_Updated_Title",
@@ -1363,7 +1317,7 @@
       },
       "Content": {
         "key": "View_Updated_Content",
-        "default": "xBrowserSync 已经更新了最新功能和修复。关于此版本中包含的更改的更多详情，请查看发布说明。"
+        "default": "CryptoSync 已经更新了最新功能和修复。关于此版本中包含的更改的更多详情，请查看发布说明。"
       }
     },
     "Working": {

@@ -4,7 +4,6 @@ import { boundMethod } from 'autobind-decorator';
 import { PlatformService } from '../../../shared/global-shared.interface';
 import { LogLevel } from '../../../shared/log/log.enum';
 import { LogService } from '../../../shared/log/log.service';
-import { TelemetryService } from '../../../shared/telemetry/telemetry.service';
 import { UtilityService } from '../../../shared/utility/utility.service';
 import { RoutePath } from '../../app.enum';
 import { AppHelperService } from '../../shared/app-helper/app-helper.service';
@@ -21,25 +20,22 @@ export class IssuesSettingsComponent implements OnInit {
   appHelperSvc: AppHelperService;
   logSvc: LogService;
   platformSvc: PlatformService;
-  telemetrySvc: TelemetryService;
   utilitySvc: UtilityService;
 
   downloadLogCompletedMessage: string;
   logSize: number;
   savingLog = false;
 
-  static $inject = ['AppHelperService', 'LogService', 'PlatformService', 'TelemetryService', 'UtilityService'];
+  static $inject = ['AppHelperService', 'LogService', 'PlatformService', 'UtilityService'];
   constructor(
     AppHelperSvc: AppHelperService,
     LogSvc: LogService,
     PlatformSvc: PlatformService,
-    TelemetrySvc: TelemetryService,
     UtilitySvc: UtilityService
   ) {
     this.appHelperSvc = AppHelperSvc;
     this.logSvc = LogSvc;
     this.platformSvc = PlatformSvc;
-    this.telemetrySvc = TelemetrySvc;
     this.utilitySvc = UtilitySvc;
   }
 
@@ -87,10 +83,16 @@ export class IssuesSettingsComponent implements OnInit {
   }
 
   saveLogFile(): ng.IPromise<string | void> {
-    // Add telemetry to log before saving
-    return this.telemetrySvc
-      .getTelemetryPayload()
-      .then((telemetry) => this.logSvc.logInfo(telemetry))
+    // Add basic diagnostics (local only, never transmitted) to log before saving
+    return this.platformSvc
+      .getAppVersionName()
+      .then((appVersion) =>
+        this.logSvc.logInfo({
+          appVersion,
+          platform: this.utilitySvc.getBrowserName(),
+          ...this.platformSvc.getPlatformInfo()
+        })
+      )
       .then(() => this.logSvc.getLogEntries())
       .then((traceLogItems) => {
         // Convert trace log items into string array

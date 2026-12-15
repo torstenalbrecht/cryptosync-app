@@ -3,12 +3,12 @@
     "AppUpdateAvailable": {
       "Title": {
         "key": "Alert_AppUpdateAvailable_Title",
-        "default": "xBrowserSynciin on saatavilla päivitys"
+        "default": "CryptoSynciin on saatavilla päivitys"
       },
       "Message": {
         "key": "Alert_AppUpdateAvailable_Message",
         "default": "{version} on ladattavissa. Klikkaa saadaksesi lisätietoja.",
-        "android": "xBrowserSync {version} on ladattavissa."
+        "android": "CryptoSync {version} on ladattavissa."
       }
     },
     "AppUpdated": {
@@ -18,7 +18,7 @@
       },
       "Message": {
         "key": "Alert_AppUpdated_Message",
-        "default": "xBrowserSync on päivitetty ja synkronointi on poistettu käytöstä. Viimeistele päivitys ottamalla synkronointi uudelleen käyttöön."
+        "default": "CryptoSync on päivitetty ja synkronointi on poistettu käytöstä. Viimeistele päivitys ottamalla synkronointi uudelleen käyttöön."
       }
     },
     "BookmarkCreated": {
@@ -55,7 +55,7 @@
     },
     "Title": {
       "key": "App_Title",
-      "default": "xBrowserSync"
+      "default": "CryptoSync"
     }
   },
   "Bookmarks": {
@@ -168,7 +168,7 @@
       },
       "Title": {
         "key": "Error_ContainerChanged_Title",
-        "default": "xBrowserSync-kansio muuttunut"
+        "default": "CryptoSync-kansio muuttunut"
       }
     },
     "DailyNewSyncLimitReached": {
@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "Jos ongelma jatkuu, <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>ilmoita ongelmasta</a>."
+        "default": "Jos ongelma jatkuu, <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>ilmoita ongelmasta</a>."
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -244,7 +244,7 @@
     "HttpRequestFailed": {
       "Message": {
         "key": "Error_HttpRequestFailed_Message",
-        "default": "Tarkista verkkoyhteytesi ja yritä uudelleen. Jos ongelma jatkuu, ongelma saattaa olla xBrowserSync-palvelussa."
+        "default": "Tarkista verkkoyhteytesi ja yritä uudelleen. Jos ongelma jatkuu, ongelma saattaa olla CryptoSync-palvelussa."
       },
       "Title": {
         "key": "Error_HttpRequestFailed_Title",
@@ -274,11 +274,11 @@
     "InvalidService": {
       "Message": {
         "key": "Error_InvalidService_Message",
-        "default": "URL-osoite ei ole kelvollinen xBrowserSync-palvelu."
+        "default": "URL-osoite ei ole kelvollinen CryptoSync-palvelu."
       },
       "Title": {
         "key": "Error_InvalidService_Title",
-        "default": "Virheellinen xBrowserSync-palvelu"
+        "default": "Virheellinen CryptoSync-palvelu"
       }
     },
     "LocalContainerNotFound": {
@@ -314,7 +314,7 @@
     "NoDataToRestore": {
       "Message": {
         "key": "Error_NoDataToRestore_Message",
-        "default": "Varmista, että olet antanut oikean xBrowserSync-varmuuskopion ennen palautusta."
+        "default": "Varmista, että olet antanut oikean CryptoSync-varmuuskopion ennen palautusta."
       },
       "Title": {
         "key": "Error_NoDataToRestore_Title",
@@ -364,7 +364,7 @@
     "ServiceOffline": {
       "Message": {
         "key": "Error_ServiceOffline_Message",
-        "default": "xBrowserSync-palvelu ei ole tällä hetkellä tavoitettavissa. Yritä myöhemmin uudelleen."
+        "default": "CryptoSync-palvelu ei ole tällä hetkellä tavoitettavissa. Yritä myöhemmin uudelleen."
       },
       "Title": {
         "key": "Error_ServiceOffline_Title",
@@ -391,12 +391,12 @@
       "Restore": {
         "Message": {
           "key": "Error_SyncVersionNotSupported_Restore_Message",
-          "default": "Varmuuskopion palautus ei ole mahdollista tällä xBrowserSync-versiolla, koska se on luotu uudemmalla versiolla."
+          "default": "Varmuuskopion palautus ei ole mahdollista tällä CryptoSync-versiolla, koska se on luotu uudemmalla versiolla."
         }
       },
       "Message": {
         "key": "Error_SyncVersionNotSupported_Message",
-        "default": "Tunnuksen synkronointi ei ole mahdollista tällä xBrowserSync-versiolla, koska se on päivitetty uudempaan versioon."
+        "default": "Tunnuksen synkronointi ei ole mahdollista tällä CryptoSync-versiolla, koska se on päivitetty uudempaan versioon."
       },
       "Title": {
         "key": "Error_SyncVersionNotSupported_Title",
@@ -436,8 +436,8 @@
     "UpgradeFailed": {
       "Message": {
         "key": "Error_UpgradeFailed_Message",
-        "android": "Päivitystä yritetään uudelleen sovelluksen käynnistyessä. Jos ongelma jatkuu, asenna xBrowserSync uudelleen.",
-        "default": "Yritä päivitystä uudestaan käynnistämällä selain uudelleen. Jos ongelma jatkuu, asenna xBrowserSync uudelleen."
+        "android": "Päivitystä yritetään uudelleen sovelluksen käynnistyessä. Jos ongelma jatkuu, asenna CryptoSync uudelleen.",
+        "default": "Yritä päivitystä uudestaan käynnistämällä selain uudelleen. Jos ongelma jatkuu, asenna CryptoSync uudelleen."
       },
       "Title": {
         "key": "Error_UpgradeFailed_Title",
@@ -559,43 +559,43 @@
     "Help": {
       "AddingBookmarks": {
         "key": "View_Help_AddingBookmarks",
-        "default": "<h4>Kirjanmerkin lisäys</h4><p>Lisää nykyinen sivu klikkaamalla kirjanmerkin kuvaketta hakupaneelissa. Kirjanmerkin ominaisuudet täydennetään puolestasi automaattisesti, muuten lisää kuvaus ja joitakin tunnisteita varmistaaksesi paremmat hakutulokset.</p><p>Vaihtoehtoisesti, klikkaa selaimen “Lisää kirjanmerkki” -painiketta normaalisti, niin xBrowserSync täydentää kirjanmerkin ominaisuudet (jotta tämä toimii, on laajennukselle myönnettävä asetuksista käyttöoikeus).</p>",
-        "android": "<h4>Kirjanmerkin lisäys</h4><p>Lisää kirjanmerkkejä helposti jakamalla xBrowserSync:iin sovelluksista, joilla voi jakaa URL-osoitteita, kuten selaimista, YouTubesta, Spotifysta ja monesta muusta.</p><p>Kirjanmerkkien ominaisuudet täydennetään puolestasi automaattisesti, muuten lisää kuvaus ja joitakin tunnisteita varmistaaksesi paremmat hakutulokset.</p>"
+        "default": "<h4>Kirjanmerkin lisäys</h4><p>Lisää nykyinen sivu klikkaamalla kirjanmerkin kuvaketta hakupaneelissa. Kirjanmerkin ominaisuudet täydennetään puolestasi automaattisesti, muuten lisää kuvaus ja joitakin tunnisteita varmistaaksesi paremmat hakutulokset.</p><p>Vaihtoehtoisesti, klikkaa selaimen “Lisää kirjanmerkki” -painiketta normaalisti, niin CryptoSync täydentää kirjanmerkin ominaisuudet (jotta tämä toimii, on laajennukselle myönnettävä asetuksista käyttöoikeus).</p>",
+        "android": "<h4>Kirjanmerkin lisäys</h4><p>Lisää kirjanmerkkejä helposti jakamalla CryptoSync:iin sovelluksista, joilla voi jakaa URL-osoitteita, kuten selaimista, YouTubesta, Spotifysta ja monesta muusta.</p><p>Kirjanmerkkien ominaisuudet täydennetään puolestasi automaattisesti, muuten lisää kuvaus ja joitakin tunnisteita varmistaaksesi paremmat hakutulokset.</p>"
       },
       "BackingUp": {
         "key": "View_Help_BackingUp",
-        "default": "<h4>Muista varmuuskopiointi</h4><p>Kun käytät xBrowserSyncia, tietosi ovat omalla vastuullasi, joten ole fiksu ja varmuuskopioi.</p><p>Siirry asetuksiin ja varmuuskopioi salaamattomat tietosi paikalliseen tiedostoon, josta ne on helppo tarvittaessa palauttaa.</p><p>Jos selaimesi paikalliset tiedot vaurioituvat eikä sinulla ole varmuuskopioita, voit milloin tahansa palauttaa tietosi takaisin alkuperäiseen, xBrowserSyncin asennusta edeltävään tilaan.</p>",
-        "android": "<h4>Muista varmuuskopiointi</h4><p>Kun käytät xBrowserSyncia tietosi ovat omalla vastuullasi, joten ole fiksu ja varmuuskopioi.</p><p>Siirry asetuspaneeliin ja varmuuskopioi salaamattomat tiedot paikalliseen tiedostoon, jota voidaan käyttää tietojen palauttamiseen, jos tarvetta ilmenee.</p>"
+        "default": "<h4>Muista varmuuskopiointi</h4><p>Kun käytät CryptoSyncia, tietosi ovat omalla vastuullasi, joten ole fiksu ja varmuuskopioi.</p><p>Siirry asetuksiin ja varmuuskopioi salaamattomat tietosi paikalliseen tiedostoon, josta ne on helppo tarvittaessa palauttaa.</p><p>Jos selaimesi paikalliset tiedot vaurioituvat eikä sinulla ole varmuuskopioita, voit milloin tahansa palauttaa tietosi takaisin alkuperäiseen, CryptoSyncin asennusta edeltävään tilaan.</p>",
+        "android": "<h4>Muista varmuuskopiointi</h4><p>Kun käytät CryptoSyncia tietosi ovat omalla vastuullasi, joten ole fiksu ja varmuuskopioi.</p><p>Siirry asetuspaneeliin ja varmuuskopioi salaamattomat tiedot paikalliseen tiedostoon, jota voidaan käyttää tietojen palauttamiseen, jos tarvetta ilmenee.</p>"
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>Ennen kuin aloitat</h4><p>xBrowserSync muokkaa selaimen tietoja, joten on hyvä idea varmuuskopioida kirjamerkit ja muut selaimen tiedot varmuuden vuoksi. Ja jos käytät muita selaimen synkronointipalveluita tai -työkaluja (kuten <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chromen synkronointia</a>), ole hyvä ja poista ne käytöstä ristiriitojen välttämiseksi.</p>",
-        "brave": "<h4>Ennen kuin aloitat</h4><p>xBrowserSync muokkaa selaimen tietoja, joten on hyvä idea varmuuskopioida kirjamerkit ja muut selaimen tiedot varmuuden vuoksi. Ja jos käytät muita selaimen synkronointipalveluita tai -työkaluja (kuten <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Braven synkronointia</a>), ole hyvä ja poista ne käytöstä ristiriitojen välttämiseksi.</p>",
-        "edge": "<h4>Ennen kuin aloitat</h4><p>xBrowserSync muokkaa selaimen tietoja, joten on hyvä idea varmuuskopioida kirjamerkit ja muut selaimen tiedot varmuuden vuoksi. Ja jos käytät muita selaimen synkronointipalveluita tai -työkaluja (kuten <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>Microsoft Edgen synkronointia</a>), ole hyvä ja poista ne käytöstä ristiriitojen välttämiseksi.</p>",
-        "firefox": "<h4>Ennen kuin aloitat</h4><p>xBrowserSync muokkaa selaimen tietoja, joten on hyvä idea varmuuskopioida kirjamerkit ja muut selaimen tiedot varmuuden vuoksi. Ja jos käytät muita selaimen synkronointipalveluita tai -työkaluja (kuten <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefoxin synkronointia</a>), ole hyvä ja poista ne käytöstä ristiriitojen välttämiseksi.</p>"
+        "default": "<h4>Ennen kuin aloitat</h4><p>CryptoSync muokkaa selaimen tietoja, joten on hyvä idea varmuuskopioida kirjamerkit ja muut selaimen tiedot varmuuden vuoksi. Ja jos käytät muita selaimen synkronointipalveluita tai -työkaluja (kuten <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chromen synkronointia</a>), ole hyvä ja poista ne käytöstä ristiriitojen välttämiseksi.</p>",
+        "brave": "<h4>Ennen kuin aloitat</h4><p>CryptoSync muokkaa selaimen tietoja, joten on hyvä idea varmuuskopioida kirjamerkit ja muut selaimen tiedot varmuuden vuoksi. Ja jos käytät muita selaimen synkronointipalveluita tai -työkaluja (kuten <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Braven synkronointia</a>), ole hyvä ja poista ne käytöstä ristiriitojen välttämiseksi.</p>",
+        "edge": "<h4>Ennen kuin aloitat</h4><p>CryptoSync muokkaa selaimen tietoja, joten on hyvä idea varmuuskopioida kirjamerkit ja muut selaimen tiedot varmuuden vuoksi. Ja jos käytät muita selaimen synkronointipalveluita tai -työkaluja (kuten <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edgen synkronointia</a>), ole hyvä ja poista ne käytöstä ristiriitojen välttämiseksi.</p>",
+        "firefox": "<h4>Ennen kuin aloitat</h4><p>CryptoSync muokkaa selaimen tietoja, joten on hyvä idea varmuuskopioida kirjamerkit ja muut selaimen tiedot varmuuden vuoksi. Ja jos käytät muita selaimen synkronointipalveluita tai -työkaluja (kuten <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefoxin synkronointia</a>), ole hyvä ja poista ne käytöstä ristiriitojen välttämiseksi.</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
-        "default": "<h4>Synkronointi olemassa olevalla synkronointitunnuksella</h4><p>Klikkaa “Oletko jo saanut synkronointitunnuksen?” syöttääksesi nykyisen tunnuksenn ja salasanan. Jos tunnuksesi on luotu eri synkronointipalveluun kuin näytettävään palveluun, vaihda palvelu ennen synkronointia.</p><p>xBrowserSync noutaa ja purkaa salatut tietosi käyttäen paikallisesti tallennettua salasanaa. Tyhjennä paikalliset kirjanmerkit ennen kuin ne täydennetään uudelleen puretuista tiedosta.</p><p>Synkronoinnin jälkeen xBrowserSync tarkistaa taustalla 15 minuutin välein onko tietoihin tullut muutoksia ja päivittää paikalliset kirjanmerkit tarvittaessa. Voit synkronoida saatavilla olevat päivitykset asetuksista myös manuaalisesti.</p>",
-        "android": "<h4>Synkronointi olemassa olevalla synkronointitunnuksella</h4><p>Aloita skannaamalla tunnuksen QR-koodi työpöytäselaimesi xBrowserSync-laajennuksen asetuspaneelista (klikkaa tunnusta paljastaaksesi sen). Varmista, että syötät saman salasanan, jota käytettiin synkronoinnin luonnissa tai xBrowserSync ei voi purkaa tietojasi.</p><p>Lisäksi, jos olet synkronoinut tietosi eri xBrowserSync-palveluun, varmista, että se on asetuksissa määritetty aktiiviseksi palveluksi.</p>"
+        "default": "<h4>Synkronointi olemassa olevalla synkronointitunnuksella</h4><p>Klikkaa “Oletko jo saanut synkronointitunnuksen?” syöttääksesi nykyisen tunnuksenn ja salasanan. Jos tunnuksesi on luotu eri synkronointipalveluun kuin näytettävään palveluun, vaihda palvelu ennen synkronointia.</p><p>CryptoSync noutaa ja purkaa salatut tietosi käyttäen paikallisesti tallennettua salasanaa. Tyhjennä paikalliset kirjanmerkit ennen kuin ne täydennetään uudelleen puretuista tiedosta.</p><p>Synkronoinnin jälkeen CryptoSync tarkistaa taustalla 15 minuutin välein onko tietoihin tullut muutoksia ja päivittää paikalliset kirjanmerkit tarvittaessa. Voit synkronoida saatavilla olevat päivitykset asetuksista myös manuaalisesti.</p>",
+        "android": "<h4>Synkronointi olemassa olevalla synkronointitunnuksella</h4><p>Aloita skannaamalla tunnuksen QR-koodi työpöytäselaimesi CryptoSync-laajennuksen asetuspaneelista (klikkaa tunnusta paljastaaksesi sen). Varmista, että syötät saman salasanan, jota käytettiin synkronoinnin luonnissa tai CryptoSync ei voi purkaa tietojasi.</p><p>Lisäksi, jos olet synkronoinut tietosi eri CryptoSync-palveluun, varmista, että se on asetuksissa määritetty aktiiviseksi palveluksi.</p>"
       },
       "FirstSync": {
         "key": "View_Help_FirstSync",
-        "default": "<h4>Ensimmäinen synkronointi</h4><p>Ennen kuin xBrowserSync voi synkronoida selaimesi tiedot, sinun täytyy määrittää salasana salausta varten. Varmista, että se on vahva ja muistat sen, sillä käytettävissäsi ei ole palautustoimintoja tai muistutuksia, joten jos unohdat sen, et voi käyttää synkronoituja tietoja.</p><p>Selaimesi tiedot salataan salasanalla ja tallennetaan aktiiviseen xBrowserSync-palveluun, joka on määritetty asetuksissa.</p><p>Kun synkronointi on suoritettu, kaikki paikallisiin kirjanmerkkeihin tekemäsi muutokset synkronoidaan automaattisesti xBrowserSyncin toimesta.</p>",
-        "android": "<h4>Ensimmäinen synkronointi</h4><p>xBrowserSync synkronoi selaimesi tiedot aktiivisesti työpöytäselainten välillä (synkronointia mobiiliselaimiin ei tueta tällä hetkellä) ja voit käyttää tätä sovellusta päästäksesi käsiksi synkronoituihin tietoihin Android-mobiililaitteessasi.</p><p>Jos et ole vielä luonut synkronointitunnusta, siirry työpöytäselaimeesi ja <a href='https://link.xbrowsersync.org/download' class='new-tab'>lataa</a> xBrowserSync-laajennus. Kun olet luonut synkronoinnin, voit käyttää uutta synkronointitunnustasi tässä sovelluksessa päästäksesi käsiksi tietoihisi.</p>"
+        "default": "<h4>Ensimmäinen synkronointi</h4><p>Ennen kuin CryptoSync voi synkronoida selaimesi tiedot, sinun täytyy määrittää salasana salausta varten. Varmista, että se on vahva ja muistat sen, sillä käytettävissäsi ei ole palautustoimintoja tai muistutuksia, joten jos unohdat sen, et voi käyttää synkronoituja tietoja.</p><p>Selaimesi tiedot salataan salasanalla ja tallennetaan aktiiviseen CryptoSync-palveluun, joka on määritetty asetuksissa.</p><p>Kun synkronointi on suoritettu, kaikki paikallisiin kirjanmerkkeihin tekemäsi muutokset synkronoidaan automaattisesti CryptoSyncin toimesta.</p>",
+        "android": "<h4>Ensimmäinen synkronointi</h4><p>CryptoSync synkronoi selaimesi tiedot aktiivisesti työpöytäselainten välillä (synkronointia mobiiliselaimiin ei tueta tällä hetkellä) ja voit käyttää tätä sovellusta päästäksesi käsiksi synkronoituihin tietoihin Android-mobiililaitteessasi.</p><p>Jos et ole vielä luonut synkronointitunnusta, siirry työpöytäselaimeesi ja <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>lataa</a> CryptoSync-laajennus. Kun olet luonut synkronoinnin, voit käyttää uutta synkronointitunnustasi tässä sovelluksessa päästäksesi käsiksi tietoihisi.</p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>Lisää tukea</h4><p>Löydät vastaukset yleisimpiin kysymyksiin <a href='https://link.xbrowsersync.org/faqs' class='new-tab'>usein kysytyistä kysymyksistä</a> ja tarkista myös nykyiset <a href='https://link.xbrowsersync.org/known-issues' class='new-tab'>tunnetut ongelmat</a> nähdäksesi, onko ongelma listattu siellä.</p><p>Vaihtoehtoisesti, käytä <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>tikettijärjestelmää</a> ilmoittaaksesi ongelmasta tai ehdottaaksesi uusia ominaisuuksia.</p>"
+        "default": "<h4>Lisää tukea</h4><p>Löydät vastaukset yleisimpiin kysymyksiin <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#faq' class='new-tab'>usein kysytyistä kysymyksistä</a> ja tarkista myös nykyiset <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>tunnetut ongelmat</a> nähdäksesi, onko ongelma listattu siellä.</p><p>Vaihtoehtoisesti, käytä <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>tikettijärjestelmää</a> ilmoittaaksesi ongelmasta tai ehdottaaksesi uusia ominaisuuksia.</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>Lähde liikkeelle</h4><p>Käytä synkronoituja kirjanmerkkejä liikkeessä xBrowserSyncin Android-sovelluksella, saatavilla <a href='https://link.xbrowsersync.org/download-android' class='new-tab'>Google Play</a> kaupasta, <a href='https://link.xbrowsersync.org/fdroid' class='new-tab'>F-Droidista</a> tai <a href='https://link.xbrowsersync.org/app-releases-latest' class='new-tab'>suoralla latauksella</a>.</p>"
+        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
-        "default": "<h4>Tukee natiiveja ominaisuuksia</h4><p>Voit jatkaa selaimesi natiivien kirjanmerkkitoimintojen, kuten kirjanmerkkipalkin ja kirjanmerkkien hallinnan käyttöä ja kaikki tekemäsi muutokset synkronoidaan automaattisesti taustalla.</p><p>Jos olet järjestänyt olemassa olevat kirjanmerkit kansioihin, xBrowserSync kunnioittaa ja ylläpitää olemassa olevaa kirjanmerkkihierarkiaasi.</p>",
-        "firefox": "<h4>Tukee natiiveja ominaisuuksia</h4><p>Voit jatkaa selaimesi natiivien kirjanmerkkitoimintojen, kuten kirjanmerkkipalkin ja kirjanmerkkien hallinnan käyttöä ja kaikki tekemäsi muutokset synkronoidaan automaattisesti taustalla.</p><p>Jos olet järjestänyt olemassa olevat kirjanmerkit kansioihin, kunnioittaa ja ylläpitää xBrowserSync olemassa olevaa kirjanmerkkihierarkiaasi.</p><p>Huomioithan, että Firefoxin kirjanmerkkirajapinta ei tue vielä selaimen natiivien tunnisteiden käyttöä ja tunnisteet menetetään synkronoinnin yhteydessä, eikä xBrowserSyncin kautta lisättyjä tunnisteita tallenneta natiiveina tunnisteina.</p>"
+        "default": "<h4>Tukee natiiveja ominaisuuksia</h4><p>Voit jatkaa selaimesi natiivien kirjanmerkkitoimintojen, kuten kirjanmerkkipalkin ja kirjanmerkkien hallinnan käyttöä ja kaikki tekemäsi muutokset synkronoidaan automaattisesti taustalla.</p><p>Jos olet järjestänyt olemassa olevat kirjanmerkit kansioihin, CryptoSync kunnioittaa ja ylläpitää olemassa olevaa kirjanmerkkihierarkiaasi.</p>",
+        "firefox": "<h4>Tukee natiiveja ominaisuuksia</h4><p>Voit jatkaa selaimesi natiivien kirjanmerkkitoimintojen, kuten kirjanmerkkipalkin ja kirjanmerkkien hallinnan käyttöä ja kaikki tekemäsi muutokset synkronoidaan automaattisesti taustalla.</p><p>Jos olet järjestänyt olemassa olevat kirjanmerkit kansioihin, kunnioittaa ja ylläpitää CryptoSync olemassa olevaa kirjanmerkkihierarkiaasi.</p><p>Huomioithan, että Firefoxin kirjanmerkkirajapinta ei tue vielä selaimen natiivien tunnisteiden käyttöä ja tunnisteet menetetään synkronoinnin yhteydessä, eikä CryptoSyncin kautta lisättyjä tunnisteita tallenneta natiiveina tunnisteina.</p>"
       },
       "Previous": {
         "key": "View_Help_Previous",
@@ -604,27 +604,27 @@
       "Searching": {
         "key": "View_Help_Searching",
         "default": "<h4>Etsi kirjanmerkkejäsi</h4><p>Synkronoituasi, paina Enter-näppäintä näyttääksesi viimeisimmät kirjanmerkit tai kirjoita joitakin avainsanoja tai URL-osoite etsiäksesi kirjanmerkkejä.</p><p>Vaihda hakutulosten ja kirjanmerkkikansioiden välillä selataksesi koko hierarkiaa.</p><p>Muokataksesi tai poistaaksesi kirjanmerkin, osoita kirjanmerkkiä ja klikkaa kirjanmerkin nimen viereen ilmestyvää muokkauskuvaketta.</p>",
-        "android": "<h4>Etsi kirjanmerkkejäsi</h4><p>Synkronoituasi, näytetään kirjanmerkkisi aikajärjestyksessä kun avaat xBrowserSyncin. Kirjoita hakukenttään joitakin avainsanoja tai URL-osoite etsiäksesi kirjanmerkkejä.</p><p>Vaihda hakutulosten ja kirjanmerkkikansioiden välillä selataksesi koko hierarkiaa.</p><p>Painamalla kirjanmerkkiä pitkään, voit jakaa, muokata tai poistaa sen.</p>"
+        "android": "<h4>Etsi kirjanmerkkejäsi</h4><p>Synkronoituasi, näytetään kirjanmerkkisi aikajärjestyksessä kun avaat CryptoSyncin. Kirjoita hakukenttään joitakin avainsanoja tai URL-osoite etsiäksesi kirjanmerkkejä.</p><p>Vaihda hakutulosten ja kirjanmerkkikansioiden välillä selataksesi koko hierarkiaa.</p><p>Painamalla kirjanmerkkiä pitkään, voit jakaa, muokata tai poistaa sen.</p>"
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>Synkronointi toiseen palveluun</h4><p>Oletusarvoisesti tietosi synkronoidaan <a href='https://link.xbrowsersync.org/api' class='new-tab'>viralliseen xBrowserSync-palveluun</a>, mutta halutessasi voit synkronoida tietosi toiseen xBrowserSync-palveluun vaihtamalla aktiivisen palvelun ennen synkronointia.</p><p>Katso lista saatavilla olevista <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>julkisista xBrowserSync-palveluista</a> tai <a href='https://link.xbrowsersync.org/api-repo' class='new-tab'>luo oma palvelusi</a> äärimmäisen turvallisuuden ja tietosuojan takaamiseksi tai jaa se julkisesti, jotta useammat ihmiset voivat nauttia xBrowserSyncistä.</p><p><strong>Tärkeää:</strong> xBrowserSync-palveluiden ylläpitäjät ovat riippumattomia vapaaehtoisia, eivätkä he ota vastuuta tiedoistasi, joten muistathan varmuuskopioida ne säännöllisesti.</p>"
+        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
-        "default": "<h4>Käytä pikanäppäimiä!</h4><p>Etsiäksesi kirjanmerkkejä nopeasti, käytä oletusnäppäinyhdistelmää (Ctrl+Space) aktivoidaksesi laajennuksen ja paina sitten vain Enter tarkastellaksesi viimeaikaisia kirjanmerkkejä tai aloittaaksesi haun kirjoituksen.</p><p>Muuttaaksesi näppäinyhdistelmää, avaa osoite chrome://extension/shortcuts ja muuta xBrowserSyncin alla olevia näppäinyhdistelmiä.</p>",
-        "brave": "<h4>Käytä pikanäppäimiä!</h4><p>Etsiäksesi kirjanmerkkejä nopeasti, käytä oletusnäppäinyhdistelmää (Ctrl+Space) aktivoidaksesi laajennuksen ja paina sitten vain Enter tarkastellaksesi viimeaikaisia kirjanmerkkejä tai aloittaaksesi haun kirjoituksen.</p><p>Muuttaaksesi näppäinyhdistelmää, avaa osoite brave://extensions/shortcuts ja muuta xBrowserSyncin alla olevia näppäinyhdistelmiä.</p>",
-        "edge": "<h4>Käytä pikanäppäimiä!</h4><p>Etsiäksesi kirjanmerkkejä nopeasti, käytä oletusnäppäinyhdistelmää (Ctrl+Space) aktivoidaksesi laajennuksen ja paina sitten vain Enter tarkastellaksesi viimeaikaisia kirjanmerkkejä tai aloittaaksesi haun kirjoituksen.</p><p>Muuttaaksesi näppäinyhdistelmää, avaa osoite edge://extensions/shortcuts ja muuta xBrowserSyncin alla olevia näppäinyhdistelmiä.</p>",
-        "firefox": "<h4>Käytä pikanäppäimiä!</h4><p>Etsiäksesi kirjanmerkkejä nopeasti, käytä oletusnäppäinyhdistelmää (Ctrl+Space) aktivoidaksesi laajennuksen ja paina sitten vain Enter tarkastellaksesi viimeaikaisia kirjanmerkkejä tai aloittaaksesi haun kirjoituksen.</p><p>Muuttaaksesi näppäinyhdistelmää, avaa osoite about:addons, napsauttamalla asetusvalikosta (kulman rataskuvake) “Hallitse laajennusten pikänäppäimiä” ja muuta xBrowserSyncin alla olevia näppäinyhdistelmiä.</p>"
+        "default": "<h4>Käytä pikanäppäimiä!</h4><p>Etsiäksesi kirjanmerkkejä nopeasti, käytä oletusnäppäinyhdistelmää (Ctrl+Space) aktivoidaksesi laajennuksen ja paina sitten vain Enter tarkastellaksesi viimeaikaisia kirjanmerkkejä tai aloittaaksesi haun kirjoituksen.</p><p>Muuttaaksesi näppäinyhdistelmää, avaa osoite chrome://extension/shortcuts ja muuta CryptoSyncin alla olevia näppäinyhdistelmiä.</p>",
+        "brave": "<h4>Käytä pikanäppäimiä!</h4><p>Etsiäksesi kirjanmerkkejä nopeasti, käytä oletusnäppäinyhdistelmää (Ctrl+Space) aktivoidaksesi laajennuksen ja paina sitten vain Enter tarkastellaksesi viimeaikaisia kirjanmerkkejä tai aloittaaksesi haun kirjoituksen.</p><p>Muuttaaksesi näppäinyhdistelmää, avaa osoite brave://extensions/shortcuts ja muuta CryptoSyncin alla olevia näppäinyhdistelmiä.</p>",
+        "edge": "<h4>Käytä pikanäppäimiä!</h4><p>Etsiäksesi kirjanmerkkejä nopeasti, käytä oletusnäppäinyhdistelmää (Ctrl+Space) aktivoidaksesi laajennuksen ja paina sitten vain Enter tarkastellaksesi viimeaikaisia kirjanmerkkejä tai aloittaaksesi haun kirjoituksen.</p><p>Muuttaaksesi näppäinyhdistelmää, avaa osoite edge://extensions/shortcuts ja muuta CryptoSyncin alla olevia näppäinyhdistelmiä.</p>",
+        "firefox": "<h4>Käytä pikanäppäimiä!</h4><p>Etsiäksesi kirjanmerkkejä nopeasti, käytä oletusnäppäinyhdistelmää (Ctrl+Space) aktivoidaksesi laajennuksen ja paina sitten vain Enter tarkastellaksesi viimeaikaisia kirjanmerkkejä tai aloittaaksesi haun kirjoituksen.</p><p>Muuttaaksesi näppäinyhdistelmää, avaa osoite about:addons, napsauttamalla asetusvalikosta (kulman rataskuvake) “Hallitse laajennusten pikänäppäimiä” ja muuta CryptoSyncin alla olevia näppäinyhdistelmiä.</p>"
       },
       "SyncId": {
         "key": "View_Help_SyncId",
-        "default": "<h4>Synkronointitunnuksesi</h4><p>xBrowserSync takaa yksityisyytesi, koska henkilökohtaisia tietoja ei koskaan kerätä ja selaimesi tiedot salataan jo ennen synkronointia. Synkronoidut tiedot tunnistetaan saamallasi nimettömällä synkronointitunnuksella, jota voidaan käyttää yhdessä salasanan kanssa tietojen synkronointiin muiden selainten ja laitteiden välillä.</p><p>Muista, että tunnuksesi toimii vain sen xBrowserSync-palvelun kanssa, jolle se on luotu ja jos vaihdat toiseen xBrowserSync-palveluun sinun on luotava uusi synkronointi tai käytettävä olemassa olevaa tunnusta, jota olet aiemmin käyttänyt kyseisen palvelun kanssa.</p><p>Aina kun synkronointi on käytössä, voit tarkastella tunnustasi asetuksissa. Klikkaa sitä paljastaaksesi kätevän QR-koodin, jonka voit skannata synkronoidaksesi mobiililaitteita.</p>"
+        "default": "<h4>Synkronointitunnuksesi</h4><p>CryptoSync takaa yksityisyytesi, koska henkilökohtaisia tietoja ei koskaan kerätä ja selaimesi tiedot salataan jo ennen synkronointia. Synkronoidut tiedot tunnistetaan saamallasi nimettömällä synkronointitunnuksella, jota voidaan käyttää yhdessä salasanan kanssa tietojen synkronointiin muiden selainten ja laitteiden välillä.</p><p>Muista, että tunnuksesi toimii vain sen CryptoSync-palvelun kanssa, jolle se on luotu ja jos vaihdat toiseen CryptoSync-palveluun sinun on luotava uusi synkronointi tai käytettävä olemassa olevaa tunnusta, jota olet aiemmin käyttänyt kyseisen palvelun kanssa.</p><p>Aina kun synkronointi on käytössä, voit tarkastella tunnustasi asetuksissa. Klikkaa sitä paljastaaksesi kätevän QR-koodin, jonka voit skannata synkronoidaksesi mobiililaitteita.</p>"
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>Tervetuloa xBrowserSynciin!</h4><p>xBrowserSync on ilmainen avoimen lähdekoodin vaihtoehto Googlen, Mozillan, Operan ja muiden tarjoamille selaimen synkronointipalveluille. xBrowserSync kunnioittaa yksityisyyttäsi ja antaa sinulle täydellisen anonymiteetin (tutustu <a href='https://link.xbrowsersync.org/www' class='new-tab'>sivustoon</a> saadaksesi lisätietoja).</p><p>Käytä hetki lukeaksesi tämä opas läpi tutustuaksesi xBrowserSync-palveluun. Käytä alla olevia hakulinkkejä tai nuolinäppäimiä liikkuaksesi sivujen välillä.</p><p>Huomaa: xBrowserSync synkronoi tällä hetkellä vain kirjanmerkkejä. Selaimen muiden tietojen synkronointi lisätään tulevaisuudessa, tutustu <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>kehityssuunnitelmaan</a> nähdäksesi mitä on tulossa.</p>",
-        "android": "<h4>Tervetuloa xBrowserSynciin!</h4><p>xBrowserSync on ilmainen ja avoimen lähdekoodin vaihtoehto Googlen, Mozillan, Operan ja muiden tarjoamille selaimen synkronointipalveluille. xBrowserSync kunnioittaa yksityisyyttäsi ja antaa sinulle täydellisen anonymiteetin (tutustu <a href='https://link.xbrowsersync.org/www' class='new-tab'>sivustoon</a> saadaksesi lisätietoja).</p><p>Käytä hetki lukeaksesi tämä opas läpi tutustuaksesi xBrowserSynciin. Käytä alla olevia linkkejä tai pyyhkäise näyttöä liikkuaksesi sivujen välillä.</p><p>Huomaa: xBrowserSync synkronoi tällä hetkellä vain kirjanmerkkejä. Selainten muiden tietojen synkronointi lisätään tulevaisuudessa, tutustu <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>kehityssuunnitelmaan</a> nähdäksesi mitä on tulossa.</p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -635,7 +635,7 @@
         },
         "Content": {
           "key": "View_Login_GetSyncId_Content",
-          "default": "Käyttääksesi kirjanmerkkejäsi täällä, lataa xBrowserSync-laajennus työpöytäselaimeesi ja luo uusi synkronointi."
+          "default": "Käyttääksesi kirjanmerkkejäsi täällä, lataa CryptoSync-laajennus työpöytäselaimeesi ja luo uusi synkronointi."
         }
       },
       "Password": {
@@ -667,7 +667,7 @@
         },
         "Content": {
           "key": "View_Login_Scan_Content",
-          "default": "Avaa xBrowserSync työpöytäselaimessa, siirry sen asetuksiin ja klikkaa synkronointitunnustasi näyttääksesi QR-koodin, jonka voit skannata tässä."
+          "default": "Avaa CryptoSync työpöytäselaimessa, siirry sen asetuksiin ja klikkaa synkronointitunnustasi näyttääksesi QR-koodin, jonka voit skannata tässä."
         },
         "ScanCode": {
           "key": "View_Login_Scan_ScanCode",
@@ -706,11 +706,11 @@
         "Update": {
           "Label": {
             "key": "View_Login_Service_Update_Label",
-            "default": "xBrowserSync-palvelun URL"
+            "default": "CryptoSync-palvelun URL"
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "Syötä vaihtoehtoisen xBrowserSync-palvelun URL-osoite. Selaa luetteloa julkisista xBrowserSync-palveluista <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>täällä</a>."
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -722,7 +722,7 @@
           },
           "InvalidService": {
             "key": "View_Login_Service_Update_InvalidService",
-            "default": "Virheellinen xBrowserSync-palvelu"
+            "default": "Virheellinen CryptoSync-palvelu"
           },
           "InvalidUrl": {
             "key": "View_Login_Service_Update_InvalidUrl",
@@ -739,7 +739,7 @@
         },
         "Warning": {
           "key": "View_Login_Service_Warning",
-          "default": "<strong>Tärkeää:</strong> xBrowserSync-palveluiden ylläpitäjät ovat riippumattomia vapaaehtoisia, eivätkä he ota vastuuta tiedoistasi, joten muistathan varmuuskopioida ne säännöllisesti."
+          "default": "<strong>Important:</strong> Whoever runs your sync service takes no responsibility for your data, so please remember to back up regularly."
         }
       },
       "Sync": {
@@ -750,7 +750,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_Confirm_Content",
-            "default": "xBrowserSync poistaa kaikki paikalliset kirjanmerkit ennen synkronoitujen tietojen palauttamista. Jatketaanko?"
+            "default": "CryptoSync poistaa kaikki paikalliset kirjanmerkit ennen synkronoitujen tietojen palauttamista. Jatketaanko?"
           }
         },
         "DisableOthers": {
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "Selaimesi tietojen synkronointi xBrowserSyncin kanssa muiden synkronointityökalujen (kuten <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chromen synkronointi</a>) ollessa aktiivisena saattaa aiheuttaa ristiriitoja ja mahdollisesti vaurioituneita tietoja. Poista ne käytöstä ennen kuin jatkat.",
-            "brave": "Selaimesi tietojen synkronointi xBrowserSyncin kanssa muiden synkronointityökalujen (kuten <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Braven synkronointi</a>) ollessa aktiivisena saattaa aiheuttaa ristiriitoja ja mahdollisesti vaurioituneita tietoja. Poista ne käytöstä ennen kuin jatkat.",
-            "edge": "Selaimesi tietojen synkronointi xBrowserSyncin kanssa muiden synkronointityökalujen (kuten <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>Edgen synkronointi</a>) ollessa aktiivisena saattaa aiheuttaa ristiriitoja ja mahdollisesti vaurioituneita tietoja. Poista ne käytöstä ennen kuin jatkat.",
-            "firefox": "Selaimesi tietojen synkronointi xBrowserSyncin kanssa muiden synkronointityökalujen (kuten <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefoxin synkronointi</a>) ollessa aktiivisena saattaa aiheuttaa ristiriitoja ja mahdollisesti vaurioituneita tietoja. Poista ne käytöstä ennen kuin jatkat."
+            "default": "Selaimesi tietojen synkronointi CryptoSyncin kanssa muiden synkronointityökalujen (kuten <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chromen synkronointi</a>) ollessa aktiivisena saattaa aiheuttaa ristiriitoja ja mahdollisesti vaurioituneita tietoja. Poista ne käytöstä ennen kuin jatkat.",
+            "brave": "Selaimesi tietojen synkronointi CryptoSyncin kanssa muiden synkronointityökalujen (kuten <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Braven synkronointi</a>) ollessa aktiivisena saattaa aiheuttaa ristiriitoja ja mahdollisesti vaurioituneita tietoja. Poista ne käytöstä ennen kuin jatkat.",
+            "edge": "Selaimesi tietojen synkronointi CryptoSyncin kanssa muiden synkronointityökalujen (kuten <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Edgen synkronointi</a>) ollessa aktiivisena saattaa aiheuttaa ristiriitoja ja mahdollisesti vaurioituneita tietoja. Poista ne käytöstä ennen kuin jatkat.",
+            "firefox": "Selaimesi tietojen synkronointi CryptoSyncin kanssa muiden synkronointityökalujen (kuten <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefoxin synkronointi</a>) ollessa aktiivisena saattaa aiheuttaa ristiriitoja ja mahdollisesti vaurioituneita tietoja. Poista ne käytöstä ennen kuin jatkat."
           }
         },
         "Enable": {
@@ -781,7 +781,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeReady_Content",
-            "default": "<p>Synkronointisi on päivitettävä ennen kuin sitä voidaan käyttää tämän xBrowserSync-version kanssa. Päivityksen jälkeen et enää voi synkronoida aiempien versioiden kanssa.</p><p>Varmista, että olet päivittänyt kaikki xBrowserSync asennuksesi ennen kuin jatkat. Jatketaanko?</p>"
+            "default": "<p>Synkronointisi on päivitettävä ennen kuin sitä voidaan käyttää tämän CryptoSync-version kanssa. Päivityksen jälkeen et enää voi synkronoida aiempien versioiden kanssa.</p><p>Varmista, että olet päivittänyt kaikki CryptoSync asennuksesi ennen kuin jatkat. Jatketaanko?</p>"
           }
         },
         "UpgradeRequired": {
@@ -791,7 +791,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeRequired_Content",
-            "default": "<p>Synkronointi on päivitettävä ennen kuin sitä voidaan käyttää tämän xBrowserSync-version kanssa.</p><p>Päivitä synkronointi käyttäen työpöytäselaimen xBrowserSync-laajennusta ja yritä synkronointia sitten täällä uudelleen.</p>"
+            "default": "<p>Synkronointi on päivitettävä ennen kuin sitä voidaan käyttää tämän CryptoSync-version kanssa.</p><p>Päivitä synkronointi käyttäen työpöytäselaimen CryptoSync-laajennusta ja yritä synkronointia sitten täällä uudelleen.</p>"
           }
         }
       },
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p>xBrowserSync täydentää selaimen \"Lisää kirjanmerkki\" -painikkeella lisättyjä kirjanmerkkejä automaattisesti käytettävissä olevilla metatiedoilla. Tämän ottamiseksi käyttöön xBrowserSync <a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>tarvitsee lisää käyttöoikeuksia</a>, jotta se voi lukea vierailtujen sivustojen tietoja.</p><p>Jos haluat, hyväksy nämä oikeudet pyydettäessä tai vaihtoehtoisesti voit milloin tahansa lisätä ja poistaa käyttöoikeuksia asetuksista.</p>"
+        "default": "<p>CryptoSync täydentää selaimen \"Lisää kirjanmerkki\" -painikkeella lisättyjä kirjanmerkkejä automaattisesti käytettävissä olevilla metatiedoilla. Tämän ottamiseksi käyttöön CryptoSync <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>tarvitsee lisää käyttöoikeuksia</a>, jotta se voi lukea vierailtujen sivustojen tietoja.</p><p>Jos haluat, hyväksy nämä oikeudet pyydettäessä tai vaihtoehtoisesti voit milloin tahansa lisätä ja poistaa käyttöoikeuksia asetuksista.</p>"
       }
     },
     "Scan": {
@@ -1045,13 +1045,13 @@
           },
           "Invalid": {
             "key": "View_Settings_BackupRestore_Restore_Invalid",
-            "default": "Virheelliset xBrowserSync-varmuuskopion tiedot"
+            "default": "Virheelliset CryptoSync-varmuuskopion tiedot"
           }
         },
         "Reset": {
           "Confirm": {
             "key": "View_Settings_BackupRestore_Reset_Confirm",
-            "default": "<p>Jos jatkat, synkronointi poistetaan käytöstä ja selaimesi tiedot palautetaan xBrowserSyncin alkuperäiseen asennuspäivään {date}.</p>\n<p>Jatketaanko?</p>"
+            "default": "<p>Jos jatkat, synkronointi poistetaan käytöstä ja selaimesi tiedot palautetaan CryptoSyncin alkuperäiseen asennuspäivään {date}.</p>\n<p>Jatketaanko?</p>"
           },
           "Button": {
             "key": "View_Settings_BackupRestore_Reset_Button",
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "Vaaditaan automaattista kirjanmerkkien metatietojen täyttöä varten käytettäessä selaimen “Lisää kirjanmerkkeihin” -painiketta (<a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>lisätietoja</a>)."
+            "default": "Vaaditaan automaattista kirjanmerkkien metatietojen täyttöä varten käytettäessä selaimen “Lisää kirjanmerkkeihin” -painiketta (<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>lisätietoja</a>)."
           }
         },
         "Remove": {
@@ -1173,7 +1173,7 @@
           },
           "Description": {
             "key": "View_Settings_Prefs_CheckForAppUpdates_Description",
-            "default": "Ilmoita kun uusi xBrowserSync-versio on saatavilla."
+            "default": "Ilmoita kun uusi CryptoSync-versio on saatavilla."
           }
         },
         "DarkMode": {
@@ -1218,16 +1218,6 @@
           "Confirmation": {
             "key": "View_Settings_Prefs_SyncToolbar_Confirmation",
             "default": "<p>Tämän asetuksen käyttöönotto korvaa kirjanmerkit, jotka ovat tällä hetkellä kirjanmerkkipalkissasi.</p><p>Jatketaanko?</p>"
-          }
-        },
-        "Telemetry": {
-          "Label": {
-            "key": "View_Settings_Prefs_Telemetry_Label",
-            "default": "Käytä telemetriaa"
-          },
-          "Description": {
-            "key": "View_Settings_Prefs_Telemetry_Description",
-            "default": "Lähetä ajoittain nimettömiä teknisiä tietoja xBrowserSyncin parantamiseksi."
           }
         },
         "Title": {
@@ -1285,7 +1275,7 @@
         "Qr": {
           "Description": {
             "key": "View_Settings_Sync_Qr_Description",
-            "default": "Skannaa tämä QR-koodi xBrowserSyncin Android-sovelluksesta yhdistääksesi synkronoituihin tietoihisi."
+            "default": "Skannaa tämä QR-koodi CryptoSyncin Android-sovelluksesta yhdistääksesi synkronoituihin tietoihisi."
           },
           "Show": {
             "key": "View_Settings_Sync_Qr_Show",
@@ -1308,32 +1298,6 @@
       "FileDownloaded": {
         "key": "View_Settings_FileDownloaded",
         "default": "Tiedosto tallennettiin latauskansioon"
-      },
-      "Support": {
-        "key": "View_Settings_Support",
-        "default": "Tue xBrowserSynciä"
-      }
-    },
-    "Support": {
-      "Title": {
-        "key": "View_Support_Title",
-        "default": "Tue xBrowserSynciä!"
-      },
-      "Content": {
-        "key": "View_Support_Content",
-        "default": "<p>Haluamme tehdä xBrowserSyncistä parhaan selaimen synkronointityökalun, mutta tämä vaatii vielä paljon lisättävää:</p><ul><li>Selaimen välilehtien ja historian synkronointi</li><li>Tuki merkittävimmille työpöytäselaimille</li><li>Käännökset muille kielille</li><li>Ja <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>paljon muuta</a>!</li></ul><p>Vain sinun tuellasi voimme jatkaa xBrowserSyncin kehitystä ja varmistamme, että se on jatkossakin tehokas työkalu yksityisyyden suojaukseen sekä tuottavuuden parantamiseen!</p>"
-      },
-      "Cryptos": {
-        "key": "View_Support_Cryptos",
-        "default": "Kryptovaluutat"
-      },
-      "Liberapay": {
-        "key": "View_Support_Liberapay",
-        "default": "Liberapay"
-      },
-      "Patreon": {
-        "key": "View_Support_Patreon",
-        "default": "Patreon"
       }
     },
     "SyncRemoved": {
@@ -1346,16 +1310,6 @@
         "default": "<p>Synkronointiasi ei löydy ja se on saatettu poistaa käyttämättömänä.</p><p>Sinun on luotava uusi synkronointi. Jos haluat säilyttää tietosi, tallenna varmuuskopio synkronoiduista tiedoistasi klikkaamalla alla olevaa painiketta ja lopuksi palauta varmuuskopio uuteen synkronointiisi.</p>"
       }
     },
-    "TelemetryCheck": {
-      "Title": {
-        "key": "View_TelemetryCheck_Title",
-        "default": "Lähetetäänkö nimettömiä telemetriatietoja?"
-      },
-      "Content": {
-        "key": "View_TelemetryCheck_Content",
-        "default": "<p>Perinteisistä sovelluksista poiketen xBrowserSync on täysin anonyymi työkalu, joka asettaa yksityisyyden etusijalle. Tällaisen työkalun ylläpito on haastavaa, koska emme näe käyttäjätietoja, joiden avulla voisimme kohdentaa rajallisia resursseja tehokkaammin. Tämän vuoksi pyydämme lupaasi nimettömien teknisten tietojen ajoittaiseen lähetykseen xBrowserSyncin parantamiseksi.</p><p>Nämä telemetriatiedot eivät sisällä mitään henkilökohtaisia tai tunnistettavia tietoja tai salattuja synkronointitietoja, eikä niitä koskaan jaeta ulkopuolisille tahoille (voit estää tietojen lähetyksen asetuksista koska tahansa).</p>"
-      }
-    },
     "Updated": {
       "Title": {
         "key": "View_Updated_Title",
@@ -1363,7 +1317,7 @@
       },
       "Content": {
         "key": "View_Updated_Content",
-        "default": "<p>xBrowserSync on päivitetty uusimmilla ominaisuuksilla ja korjauksilla.</p></p>Jos synkronointi oli käytössä, on se nyt poistettu käytöstä ja ennen synkronointia tämän xBrowserSync-version kanssa, on synkronointisi päivittettävä. Kytke synkronointi uudelleen käyttöön viimeistelläksesi päivityksen.</p><p>Jos haluat lisätietoja tämän julkaisun muutoksista, tutustu julkaisutietoihin.</p>"
+        "default": "<p>CryptoSync on päivitetty uusimmilla ominaisuuksilla ja korjauksilla.</p></p>Jos synkronointi oli käytössä, on se nyt poistettu käytöstä ja ennen synkronointia tämän CryptoSync-version kanssa, on synkronointisi päivittettävä. Kytke synkronointi uudelleen käyttöön viimeistelläksesi päivityksen.</p><p>Jos haluat lisätietoja tämän julkaisun muutoksista, tutustu julkaisutietoihin.</p>"
       }
     },
     "Working": {

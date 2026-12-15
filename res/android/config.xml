@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<widget id="com.xBrowserSync.android"
+<widget id="com.torstenalbrecht.cryptosync"
   xmlns="http://www.w3.org/ns/widgets" 
   xmlns:android="http://schemas.android.com/apk/res/android" 
   xmlns:cdv="http://cordova.apache.org/ns/1.0">
-  <name>xBrowserSync</name>
-  <description>Browser syncing as it should be: secure, anonymous and free!</description>
-  <author email="admin@xbrowsersync.org" href="https://www.xbrowsersync.org" />
+  <name>CryptoSync</name>
+  <description>End-to-end encrypted bookmark sync with your own server.</description>
+  <author href="https://gitlab.com/torstenalbrecht/apps/cryptosync-app">Torsten Albrecht</author>
   <content src="app.html" />
   <access origin="*" />
   <allow-intent href="http://*/*" />

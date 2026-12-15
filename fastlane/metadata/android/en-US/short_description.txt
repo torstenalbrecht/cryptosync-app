@@ -1,1 +1,1 @@
-Browser syncing as it should be: secure, anonymous and free!
+End-to-end encrypted bookmark sync with your own server.

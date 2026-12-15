@@ -121,6 +121,9 @@ def main():
     write('res/images/logo.svg', svg_icon())
     write('res/images/logo-dark.svg', svg_icon())
 
+    # Store listing icon (Play / F-Droid via fastlane)
+    render(svg_icon(), 'fastlane/metadata/android/en-US/images/icon.png', 512)
+
     # Android legacy launcher icons
     for folder, size in {'mdpi': 48, 'hdpi': 72, 'xhdpi': 96, 'xxhdpi': 144, 'xxxhdpi': 192}.items():
         render(svg_icon(), f'res/android/res/android/mipmap-{folder}/ic_launcher.png', size)

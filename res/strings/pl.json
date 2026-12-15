@@ -3,12 +3,12 @@
     "AppUpdateAvailable": {
       "Title": {
         "key": "Alert_AppUpdateAvailable_Title",
-        "default": "Dostępna jest aktualizacja xBrowserSync"
+        "default": "Dostępna jest aktualizacja CryptoSync"
       },
       "Message": {
         "key": "Alert_AppUpdateAvailable_Message",
         "default": "{version} jest dostępny do pobrania. Kliknij, aby uzyskać więcej informacji.",
-        "android": "xBrowserSync {version} jest dostępny do pobrania."
+        "android": "CryptoSync {version} jest dostępny do pobrania."
       }
     },
     "AppUpdated": {
@@ -18,7 +18,7 @@
       },
       "Message": {
         "key": "Alert_AppUpdated_Message",
-        "default": "xBrowserSync został zaktualizowany. Synchronizacja została wyłączona, włącz synchronizację, aby zakończyć proces aktualizacji."
+        "default": "CryptoSync został zaktualizowany. Synchronizacja została wyłączona, włącz synchronizację, aby zakończyć proces aktualizacji."
       }
     },
     "BookmarkCreated": {
@@ -55,7 +55,7 @@
     },
     "Title": {
       "key": "App_Title",
-      "default": "xBrowserSync"
+      "default": "CryptoSync"
     }
   },
   "Bookmarks": {
@@ -168,7 +168,7 @@
       },
       "Title": {
         "key": "Error_ContainerChanged_Title",
-        "default": "Folder xBrowserSync został zmieniony"
+        "default": "Folder CryptoSync został zmieniony"
       }
     },
     "DailyNewSyncLimitReached": {
@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "Jeśli problem będzie się powtarzał, <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>zgłoś problem</a>."
+        "default": "Jeśli problem będzie się powtarzał, <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>zgłoś problem</a>."
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -244,7 +244,7 @@
     "HttpRequestFailed": {
       "Message": {
         "key": "Error_HttpRequestFailed_Message",
-        "default": "Sprawdź połączenie sieciowe i spróbuj ponownie. Jeśli problem będzie się powtarzał, może to oznaczać problem z usługą xBrowserSync."
+        "default": "Sprawdź połączenie sieciowe i spróbuj ponownie. Jeśli problem będzie się powtarzał, może to oznaczać problem z usługą CryptoSync."
       },
       "Title": {
         "key": "Error_HttpRequestFailed_Title",
@@ -274,11 +274,11 @@
     "InvalidService": {
       "Message": {
         "key": "Error_InvalidService_Message",
-        "default": "Adres URL usługi nie jest poprawną usługą xBrowserSync."
+        "default": "Adres URL usługi nie jest poprawną usługą CryptoSync."
       },
       "Title": {
         "key": "Error_InvalidService_Title",
-        "default": "Nieprawidłowa usługa xBrowserSync"
+        "default": "Nieprawidłowa usługa CryptoSync"
       }
     },
     "LocalContainerNotFound": {
@@ -314,7 +314,7 @@
     "NoDataToRestore": {
       "Message": {
         "key": "Error_NoDataToRestore_Message",
-        "default": "Przed przywróceniem upewnij się, że masz prawidłową kopię zapasową xBrowserSync."
+        "default": "Przed przywróceniem upewnij się, że masz prawidłową kopię zapasową CryptoSync."
       },
       "Title": {
         "key": "Error_NoDataToRestore_Title",
@@ -364,7 +364,7 @@
     "ServiceOffline": {
       "Message": {
         "key": "Error_ServiceOffline_Message",
-        "default": "Usługa xBrowserSync jest obecnie offline, spróbuj ponownie później."
+        "default": "Usługa CryptoSync jest obecnie offline, spróbuj ponownie później."
       },
       "Title": {
         "key": "Error_ServiceOffline_Title",
@@ -391,12 +391,12 @@
       "Restore": {
         "Message": {
           "key": "Error_SyncVersionNotSupported_Restore_Message",
-          "default": "Kopia zapasowa nie może zostać przywrócona przez tę wersję xBrowserSync, ponieważ została utworzona z nowszą wersją."
+          "default": "Kopia zapasowa nie może zostać przywrócona przez tę wersję CryptoSync, ponieważ została utworzona z nowszą wersją."
         }
       },
       "Message": {
         "key": "Error_SyncVersionNotSupported_Message",
-        "default": "Ten identyfikator nie może być zsynchronizowany z tą wersją xBrowserSync, ponieważ synchronizacja została zaktualizowana do nowszej wersji."
+        "default": "Ten identyfikator nie może być zsynchronizowany z tą wersją CryptoSync, ponieważ synchronizacja została zaktualizowana do nowszej wersji."
       },
       "Title": {
         "key": "Error_SyncVersionNotSupported_Title",
@@ -436,8 +436,8 @@
     "UpgradeFailed": {
       "Message": {
         "key": "Error_UpgradeFailed_Message",
-        "android": "Aktualizacja zostanie ponownie wykonana po ponownym uruchomieniu aplikacji. Jeśli problem będzie się powtarzał, zainstaluj ponownie xBrowserSync.",
-        "default": "Zrestartuj przeglądarkę, aby ponowić próbę uaktualnienia, jeśli problem będzie się powtarzał, zainstaluj ponownie xBrowserSync."
+        "android": "Aktualizacja zostanie ponownie wykonana po ponownym uruchomieniu aplikacji. Jeśli problem będzie się powtarzał, zainstaluj ponownie CryptoSync.",
+        "default": "Zrestartuj przeglądarkę, aby ponowić próbę uaktualnienia, jeśli problem będzie się powtarzał, zainstaluj ponownie CryptoSync."
       },
       "Title": {
         "key": "Error_UpgradeFailed_Title",
@@ -559,43 +559,43 @@
     "Help": {
       "AddingBookmarks": {
         "key": "View_Help_AddingBookmarks",
-        "default": "<h4>Dodawanie zakładki</h4><p>Dodaj do zakładek bieżącą stronę klikając ikonę zakładki w panelu wyszukiwania. Właściwości zakładki zostaną automatycznie wypełnione, w przeciwnym razie dodaj opis i niektóre tagi, aby zapewnić lepsze wyniki wyszukiwania.</p><p>Alternatywnie, po prostu kliknij przycisk \"Dodaj tę stronę\" do zakładki jako normalny, a xBrowserSync automatycznie wypełni właściwości zakładki (należy przyznać uprawnienia opcjonalne do działania, sprawdź panel ustawień).</p>",
-        "android": "<h4>Dodawanie zakładki</h4><p>Dodaj zakładki poprzez udostępnianie do xBrowserSync z aplikacji udostępniających adresy URL, takie jak przeglądarki, YouTube, Spotify i wiele innych.</p><p>Właściwości zakładki zostaną pobrane dla Ciebie, w przeciwnym razie dodaj opis i niektóre tagi, aby zapewnić lepsze wyniki wyszukiwania.</p>"
+        "default": "<h4>Dodawanie zakładki</h4><p>Dodaj do zakładek bieżącą stronę klikając ikonę zakładki w panelu wyszukiwania. Właściwości zakładki zostaną automatycznie wypełnione, w przeciwnym razie dodaj opis i niektóre tagi, aby zapewnić lepsze wyniki wyszukiwania.</p><p>Alternatywnie, po prostu kliknij przycisk \"Dodaj tę stronę\" do zakładki jako normalny, a CryptoSync automatycznie wypełni właściwości zakładki (należy przyznać uprawnienia opcjonalne do działania, sprawdź panel ustawień).</p>",
+        "android": "<h4>Dodawanie zakładki</h4><p>Dodaj zakładki poprzez udostępnianie do CryptoSync z aplikacji udostępniających adresy URL, takie jak przeglądarki, YouTube, Spotify i wiele innych.</p><p>Właściwości zakładki zostaną pobrane dla Ciebie, w przeciwnym razie dodaj opis i niektóre tagi, aby zapewnić lepsze wyniki wyszukiwania.</p>"
       },
       "BackingUp": {
         "key": "View_Help_BackingUp",
-        "default": "<h4>Pamiętaj, aby wykonać kopię zapasową</h4><p>Kiedy korzystasz z xBrowserSync, twoja odpowiedzialność spoczywa na Ciebie, więc bądź przezorny i upewnij się, że wykonasz kopie zapasowe.</p><p>Przejdź do panelu ustawień i utwórz kopię zapasową niezaszyfrowanych danych do pliku lokalnego, który może być użyty do przywrócenia Twoich danych w razie potrzeby.</p><p>Jeśli lokalne dane przeglądarki staną się uszkodzone i nie masz żadnych kopii zapasowych, możesz w każdej chwili przywrócić swoje dane z powrotem do oryginalnego stanu, z którego został zainstalowany xBrowserSync.</p>",
-        "android": "<h4>Pamiętaj, aby wykonać kopię zapasową</h4><p>Kiedy korzystasz z xBrowserSync, twoja odpowiedzialność spoczywa na Ciebie, więc bądź przezorny i upewnij się, że wykonujeszkopie zapasowe.</p><p>Przejdź do panelu ustawień i utwórz kopię zapasową niezaszyfrowanych danych do pliku lokalnego, który może być użyty do przywrócenia Twoich danych w razie potrzeby.</p>"
+        "default": "<h4>Pamiętaj, aby wykonać kopię zapasową</h4><p>Kiedy korzystasz z CryptoSync, twoja odpowiedzialność spoczywa na Ciebie, więc bądź przezorny i upewnij się, że wykonasz kopie zapasowe.</p><p>Przejdź do panelu ustawień i utwórz kopię zapasową niezaszyfrowanych danych do pliku lokalnego, który może być użyty do przywrócenia Twoich danych w razie potrzeby.</p><p>Jeśli lokalne dane przeglądarki staną się uszkodzone i nie masz żadnych kopii zapasowych, możesz w każdej chwili przywrócić swoje dane z powrotem do oryginalnego stanu, z którego został zainstalowany CryptoSync.</p>",
+        "android": "<h4>Pamiętaj, aby wykonać kopię zapasową</h4><p>Kiedy korzystasz z CryptoSync, twoja odpowiedzialność spoczywa na Ciebie, więc bądź przezorny i upewnij się, że wykonujeszkopie zapasowe.</p><p>Przejdź do panelu ustawień i utwórz kopię zapasową niezaszyfrowanych danych do pliku lokalnego, który może być użyty do przywrócenia Twoich danych w razie potrzeby.</p>"
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>Zanim zaczniesz</h4><p>xBrowserSync zmodyfikuje dane Twojej lokalnej przeglądarki, więc utworzenie kopii zapasowej zakładek i innych danych przeglądarki jest dobrym pomysłem na wszelki wypadek, i jeśli używasz innych usług lub narzędzi synchronizacji przeglądarki (takich jak <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>) proszę wyłączyć je, aby uniknąć konfliktów.</p>",
-        "brave": "<h4>Zanim zaczniesz</h4><p>xBrowserSync zmodyfikuje dane Twojej lokalnej przeglądarki, więc utworzenie kopii zapasowej zakładek i innych danych przeglądarki jest dobrym pomysłem na wszelki wypadek, i jeśli używasz innych usług lub narzędzi synchronizacji przeglądarki (takich jak <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Brave Sync</a>) proszę wyłączyć je, aby uniknąć konfliktów.</p>",
-        "edge": "<h4>Zanim zaczniesz</h4><p>xBrowserSync zmodyfikuje dane Twojej lokalnej przeglądarki, więc utworzenie kopii zapasowej zakładek i innych danych przeglądarki jest dobrym pomysłem na wszelki wypadek, i jeśli używasz innych usług lub narzędzi synchronizacji przeglądarki (takich jak <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>Microsoft Edge Sync</a>) proszę wyłączyć je, aby uniknąć konfliktów.</p>",
-        "firefox": "<h4>Zanim zaczniesz</h4><p>xBrowserSync zmodyfikuje dane Twojej lokalnej przeglądarki, więc utworzenie kopii zapasowej zakładek i innych danych przeglądarki jest dobrym pomysłem na wszelki wypadek, i jeśli używasz innych usług lub narzędzi synchronizacji przeglądarki (takich jak <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefox Sync</a>) proszę wyłączyć je, aby uniknąć konfliktów.</p>"
+        "default": "<h4>Zanim zaczniesz</h4><p>CryptoSync zmodyfikuje dane Twojej lokalnej przeglądarki, więc utworzenie kopii zapasowej zakładek i innych danych przeglądarki jest dobrym pomysłem na wszelki wypadek, i jeśli używasz innych usług lub narzędzi synchronizacji przeglądarki (takich jak <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) proszę wyłączyć je, aby uniknąć konfliktów.</p>",
+        "brave": "<h4>Zanim zaczniesz</h4><p>CryptoSync zmodyfikuje dane Twojej lokalnej przeglądarki, więc utworzenie kopii zapasowej zakładek i innych danych przeglądarki jest dobrym pomysłem na wszelki wypadek, i jeśli używasz innych usług lub narzędzi synchronizacji przeglądarki (takich jak <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) proszę wyłączyć je, aby uniknąć konfliktów.</p>",
+        "edge": "<h4>Zanim zaczniesz</h4><p>CryptoSync zmodyfikuje dane Twojej lokalnej przeglądarki, więc utworzenie kopii zapasowej zakładek i innych danych przeglądarki jest dobrym pomysłem na wszelki wypadek, i jeśli używasz innych usług lub narzędzi synchronizacji przeglądarki (takich jak <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) proszę wyłączyć je, aby uniknąć konfliktów.</p>",
+        "firefox": "<h4>Zanim zaczniesz</h4><p>CryptoSync zmodyfikuje dane Twojej lokalnej przeglądarki, więc utworzenie kopii zapasowej zakładek i innych danych przeglądarki jest dobrym pomysłem na wszelki wypadek, i jeśli używasz innych usług lub narzędzi synchronizacji przeglądarki (takich jak <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) proszę wyłączyć je, aby uniknąć konfliktów.</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
-        "default": "<h4>Synchronizacja z istniejącym ID</h4><p>Kliknij na \"Już masz ID synchronizacji\", aby móc wprowadzić istniejące ID synchronizacji i hasło. Jeśli Twój identyfikator synchronizacji został utworzony w serwisie innym niż wyświetlany, przełącz się na tę usługę przed próbą synchronizacji.</p><p>xBrowserSync odzyska i odszyfruje Twoje zaszyfrowane dane przy użyciu lokalnego hasła, następnie wyczyść lokalne zakładki przed ponownym załadowaniem ich z odszyfrowanych danych.</p><p>Po synchronizacji, xBrowserSync sprawdza w tle co piętnaście minut aktualizacje zsynchronizowanych danych i automatycznie aktualizuje lokalne zakładki. Możesz również ręcznie zsynchronizować dostępne aktualizacje z synchronizowanymi danymi w panelu Ustawień.</p>",
-        "android": "<h4>Synchronizacja z istniejącym ID</h4><p>Zacznij od skanowania kodu QR synchronizacji w panelu ustawień rozszerzenia xBrowserSync na pulpicie przeglądarki (kliknij na ID synchronizacji, aby go pokazać). Upewnij się, że podczas tworzenia synchronizacji wprowadziłeś to samo hasło szyfrowania, w przeciwnym razie xBrowserSync nie będzie w stanie odszyfrować Twoich danych.</p><p>Ponadto, jeśli jesteś zsynchronizowany z inną usługą xBrowserSync, upewnij się, że jest to usługa aktywna skonfigurowana w panelu Ustawień.</p>"
+        "default": "<h4>Synchronizacja z istniejącym ID</h4><p>Kliknij na \"Już masz ID synchronizacji\", aby móc wprowadzić istniejące ID synchronizacji i hasło. Jeśli Twój identyfikator synchronizacji został utworzony w serwisie innym niż wyświetlany, przełącz się na tę usługę przed próbą synchronizacji.</p><p>CryptoSync odzyska i odszyfruje Twoje zaszyfrowane dane przy użyciu lokalnego hasła, następnie wyczyść lokalne zakładki przed ponownym załadowaniem ich z odszyfrowanych danych.</p><p>Po synchronizacji, CryptoSync sprawdza w tle co piętnaście minut aktualizacje zsynchronizowanych danych i automatycznie aktualizuje lokalne zakładki. Możesz również ręcznie zsynchronizować dostępne aktualizacje z synchronizowanymi danymi w panelu Ustawień.</p>",
+        "android": "<h4>Synchronizacja z istniejącym ID</h4><p>Zacznij od skanowania kodu QR synchronizacji w panelu ustawień rozszerzenia CryptoSync na pulpicie przeglądarki (kliknij na ID synchronizacji, aby go pokazać). Upewnij się, że podczas tworzenia synchronizacji wprowadziłeś to samo hasło szyfrowania, w przeciwnym razie CryptoSync nie będzie w stanie odszyfrować Twoich danych.</p><p>Ponadto, jeśli jesteś zsynchronizowany z inną usługą CryptoSync, upewnij się, że jest to usługa aktywna skonfigurowana w panelu Ustawień.</p>"
       },
       "FirstSync": {
         "key": "View_Help_FirstSync",
-        "default": "<h4>Synchronizacja po raz pierwszy</h4><p>Zanim xBrowserSync będzie mógł zsynchronizować dane przeglądarki musisz podać hasło szyfrowania. Upewnij się, że jest silne, ale również łatwe do zapamiętania, nie ma resetów ani przypomnień hasła, więc jeśli je zapomnisz nie będziesz mógł uzyskać dostępu do synchronizowanych danych.</p><p>Twoje dane przeglądarki zostaną zaszyfrowane przy użyciu hasła i zapisane w aktywnej usłudze xBrowserSync skonfigurowanej w panelu Ustawienia.</p><p>Po zsynchronizowaniu wszystkie zmiany wprowadzone w lokalnych zakładkach zostaną automatycznie zsynchronizowane przez xBrowserSync.</p>",
-        "android": "<h4>Synchronizacja po raz pierwszy</h4><p>xBrowserSync aktywnie synchronizuje dane przeglądarki pomiędzy przeglądarkami komputerowymi (synchronizacja z przeglądarkami mobilnymi nie jest obecnie obsługiwana), możesz użyć tej aplikacji, aby uzyskać dostęp do zsynchronizowanych danych na urządzeniu mobilnym Android.</p><p>Jeśli nie utworzyłeś jeszcze ID synchronizacji, przejdź do przeglądarki na pulpicie i <a href='https://link.xbrowsersync.org/download' class='new-tab'>pobierz</a> rozszerzenie xBrowserSync. Po utworzeniu synchronizacji możesz użyć nowego ID synchronizacji w tej aplikacji, aby uzyskać dostęp do danych.</p>"
+        "default": "<h4>Synchronizacja po raz pierwszy</h4><p>Zanim CryptoSync będzie mógł zsynchronizować dane przeglądarki musisz podać hasło szyfrowania. Upewnij się, że jest silne, ale również łatwe do zapamiętania, nie ma resetów ani przypomnień hasła, więc jeśli je zapomnisz nie będziesz mógł uzyskać dostępu do synchronizowanych danych.</p><p>Twoje dane przeglądarki zostaną zaszyfrowane przy użyciu hasła i zapisane w aktywnej usłudze CryptoSync skonfigurowanej w panelu Ustawienia.</p><p>Po zsynchronizowaniu wszystkie zmiany wprowadzone w lokalnych zakładkach zostaną automatycznie zsynchronizowane przez CryptoSync.</p>",
+        "android": "<h4>Synchronizacja po raz pierwszy</h4><p>CryptoSync aktywnie synchronizuje dane przeglądarki pomiędzy przeglądarkami komputerowymi (synchronizacja z przeglądarkami mobilnymi nie jest obecnie obsługiwana), możesz użyć tej aplikacji, aby uzyskać dostęp do zsynchronizowanych danych na urządzeniu mobilnym Android.</p><p>Jeśli nie utworzyłeś jeszcze ID synchronizacji, przejdź do przeglądarki na pulpicie i <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>pobierz</a> rozszerzenie CryptoSync. Po utworzeniu synchronizacji możesz użyć nowego ID synchronizacji w tej aplikacji, aby uzyskać dostęp do danych.</p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>Dalsze wsparcie</h4><p>Odpowiedzi na najczęściej zadawane pytania znajdziesz w <a href='https://link.xbrowsersync.org/faqs' class='new-tab'>FAQ</a>, sprawdź również bieżące <a href='https://link.xbrowsersync.org/known-issues' class='new-tab'>znane problemy</a>, aby sprawdzić, czy problem jest tam wymieniony.</p><p>Alternatywnie, użyj <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>trackera problemów</a>, aby zgłosić problem lub poprosić o nową funkcję.</p>"
+        "default": "<h4>Dalsze wsparcie</h4><p>Odpowiedzi na najczęściej zadawane pytania znajdziesz w <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#faq' class='new-tab'>FAQ</a>, sprawdź również bieżące <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>znane problemy</a>, aby sprawdzić, czy problem jest tam wymieniony.</p><p>Alternatywnie, użyj <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>trackera problemów</a>, aby zgłosić problem lub poprosić o nową funkcję.</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>Przejdź na komórkę</h4><p>Uzyskaj dostęp do zsynchronizowanych zakładek z aplikacją xBrowserSync Android dostępną w sklepie <a href='https://link.xbrowsersync.org/download-android' class='new-tab'>Google Play</a>, <a href='https://link.xbrowsersync.org/fdroid' class='new-tab'>F-Droid</a> lub <a href='https://link.xbrowsersync.org/app-releases-latest' class='new-tab'>bezpośrednie pobranie</a>.</p>"
+        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
-        "default": "<h4>Obsługiwane funkcje natywne</h4><p>Możesz nadal korzystać z natywnych funkcji zakładek w przeglądarce, takich jak pasek zakładek i menedżer zakładek, wszelkie wprowadzone zmiany zostaną automatycznie zsynchronizowane w tle.</p><p>Jeśli zorganizowałeś swoje istniejące zakładki w foldery nie martw się, xBrowserSync będzie respektował i utrzymywał istniejącą hierarchię zakładek.</p>",
-        "firefox": "<h4>Obsługiwane funkcje natywne</h4><p>Możesz nadal korzystać z natywnych funkcji zakładek w przeglądarce, takich jak pasek narzędzi zakładek i biblioteka zakładek, wszelkie wprowadzone zmiany zostaną automatycznie zsynchronizowane w tle.</p><p>Jeśli zorganizowałeś swoje istniejące zakładki w folderach nie martw się, xBrowserSync będzie respektował i utrzymywał istniejącą hierarchię zakładek.</p><p>Pamiętaj, że API zakładek Firefox nie obsługuje jeszcze dostępu do natywnych znaczników zakładek, wszystkie istniejące tagi zostaną utracone podczas synchronizacji, a tagi dodane przez xBrowserSync nie będą zapisywane jako natywne tagi.</p>"
+        "default": "<h4>Obsługiwane funkcje natywne</h4><p>Możesz nadal korzystać z natywnych funkcji zakładek w przeglądarce, takich jak pasek zakładek i menedżer zakładek, wszelkie wprowadzone zmiany zostaną automatycznie zsynchronizowane w tle.</p><p>Jeśli zorganizowałeś swoje istniejące zakładki w foldery nie martw się, CryptoSync będzie respektował i utrzymywał istniejącą hierarchię zakładek.</p>",
+        "firefox": "<h4>Obsługiwane funkcje natywne</h4><p>Możesz nadal korzystać z natywnych funkcji zakładek w przeglądarce, takich jak pasek narzędzi zakładek i biblioteka zakładek, wszelkie wprowadzone zmiany zostaną automatycznie zsynchronizowane w tle.</p><p>Jeśli zorganizowałeś swoje istniejące zakładki w folderach nie martw się, CryptoSync będzie respektował i utrzymywał istniejącą hierarchię zakładek.</p><p>Pamiętaj, że API zakładek Firefox nie obsługuje jeszcze dostępu do natywnych znaczników zakładek, wszystkie istniejące tagi zostaną utracone podczas synchronizacji, a tagi dodane przez CryptoSync nie będą zapisywane jako natywne tagi.</p>"
       },
       "Previous": {
         "key": "View_Help_Previous",
@@ -604,27 +604,27 @@
       "Searching": {
         "key": "View_Help_Searching",
         "default": "<h4>Wyszukiwanie zakładek</h4><p>Po zsynchronizowaniu, po prostu naciśnij Enter, aby wyświetlić Twoje ostatnie zakładki lub wpisz słowa kluczowe lub adres URL, aby wyszukać zakładki.</p><p>Przełącz pomiędzy wynikami wyszukiwania i folderami zakładek, aby przeglądać całą hierarchię.</p><p>Aby edytować lub usunąć zakładkę, najedź na zakładkę i kliknij teraz widoczną ikonę edycji obok tytułu zakładki.</p>",
-        "android": "<h4>Wyszukiwanie zakładek</h4><p>Po zsynchronizowaniu, zakładki są wyświetlane w porządku chronologicznym po otwarciu xBrowserSync. Wpisz niektóre słowa kluczowe lub adres URL w polu wyszukiwania, aby wyszukać zakładki.</p><p>Przełączaj się pomiędzy wynikami wyszukiwania i folderami zakładek, aby przeglądać całą hierarchię.</p><p>Długie naciśnięcie zakładki pozwoli Ci bezpośrednio udostępniać, modyfikować lub usuwać zakładkę.</p>"
+        "android": "<h4>Wyszukiwanie zakładek</h4><p>Po zsynchronizowaniu, zakładki są wyświetlane w porządku chronologicznym po otwarciu CryptoSync. Wpisz niektóre słowa kluczowe lub adres URL w polu wyszukiwania, aby wyszukać zakładki.</p><p>Przełączaj się pomiędzy wynikami wyszukiwania i folderami zakładek, aby przeglądać całą hierarchię.</p><p>Długie naciśnięcie zakładki pozwoli Ci bezpośrednio udostępniać, modyfikować lub usuwać zakładkę.</p>"
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>Synchronizacja z inną usługą</h4><p>Domyślnie Twoje dane są zsynchronizowane z <a href='https://link.xbrowsersync.org/api' class='new-tab'>oficjalną usługą xBrowserSync</a>, jeśli chcesz zsynchronizować swoje dane z alternatywną usługą xBrowserSync możesz przełączyć aktywną usługę przed synchronizacją.</p><p>Sprawdź listę dostępnych <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>publicznych usług xBrowserSync</a> lub <a href='https://link.xbrowsersync.org/api-repo' class='new-tab'>uruchom własną usługę</a>do użytku prywatnego w celu zapewnienia bezpieczeństwa i prywatności, lub do użytku publicznego, tak aby więcej osób mogło cieszyć się xBrowserSync.</p><p><strong>Ważne:</strong> usługi xBrowserSync są wykonywane niezależnie przez wolontariuszy. Administrator serwisu nie ponosi odpowiedzialności za Twoje dane, więc pamiętaj, aby regularnie wykonywać kopie zapasowe.</p>"
+        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
-        "default": "<h4>Użyj skrótów!</h4><p>Aby szybko wyszukać zakładki, użyj domyślnego skrótu klawiszowego (Ctrl+Space), aby aktywować rozszerzenie, następnie po prostu naciśnij Enter, aby wyświetlić ostatnie zakładki lub zacznij pisać aby wyszukać.</p><p>Aby zmienić skrót, przejdź do chrome://extensions/shortcuts i zaktualizuj dostępne skróty w xBrowserSync.</p>",
-        "brave": "<h4>Użyj skrótów!</h4><p>Aby szybko wyszukać zakładki, użyj domyślnego skrótu klawiszowego (Ctrl+Space), aby aktywować rozszerzenie, następnie po prostu naciśnij Enter, aby wyświetlić ostatnie zakładki lub zacznij pisać aby wyszukać.</p><p>Aby zmienić skrót, przejdź do brave://extensions/shortcuts i zaktualizuj dostępne skróty w xBrowserSync.</p>",
-        "edge": "<h4>Użyj skrótów!</h4><p>Aby szybko wyszukać zakładki, użyj domyślnego skrótu klawiszowego (Ctrl+Space), aby aktywować rozszerzenie, następnie po prostu naciśnij Enter, aby wyświetlić ostatnie zakładki lub zacznij pisać aby wyszukać.</p><p>Aby zmienić skrót, przejdź do edge://extensions/shortcuts i zaktualizuj dostępne skróty w xBrowserSync.</p>",
-        "firefox": "<h4>Użyj skrótów!</h4><p>Aby szybko wyszukać zakładki, użyj domyślnego skrótu klawiszowego (Ctrl+Space), aby aktywować rozszerzenie, następnie po prostu naciśnij Enter, aby wyświetlić ostatnie zakładki lub zacznij pisać aby wyszukać.</p><p>Aby zmienić przypisany skrót klawiszowy, przejdź do about:addons, wybierz z menu Opcji \"Zarządzaj skrótami rozszerzeń\" i zaktualizuj dostępne skróty dla xBrowserSync.</p>"
+        "default": "<h4>Użyj skrótów!</h4><p>Aby szybko wyszukać zakładki, użyj domyślnego skrótu klawiszowego (Ctrl+Space), aby aktywować rozszerzenie, następnie po prostu naciśnij Enter, aby wyświetlić ostatnie zakładki lub zacznij pisać aby wyszukać.</p><p>Aby zmienić skrót, przejdź do chrome://extensions/shortcuts i zaktualizuj dostępne skróty w CryptoSync.</p>",
+        "brave": "<h4>Użyj skrótów!</h4><p>Aby szybko wyszukać zakładki, użyj domyślnego skrótu klawiszowego (Ctrl+Space), aby aktywować rozszerzenie, następnie po prostu naciśnij Enter, aby wyświetlić ostatnie zakładki lub zacznij pisać aby wyszukać.</p><p>Aby zmienić skrót, przejdź do brave://extensions/shortcuts i zaktualizuj dostępne skróty w CryptoSync.</p>",
+        "edge": "<h4>Użyj skrótów!</h4><p>Aby szybko wyszukać zakładki, użyj domyślnego skrótu klawiszowego (Ctrl+Space), aby aktywować rozszerzenie, następnie po prostu naciśnij Enter, aby wyświetlić ostatnie zakładki lub zacznij pisać aby wyszukać.</p><p>Aby zmienić skrót, przejdź do edge://extensions/shortcuts i zaktualizuj dostępne skróty w CryptoSync.</p>",
+        "firefox": "<h4>Użyj skrótów!</h4><p>Aby szybko wyszukać zakładki, użyj domyślnego skrótu klawiszowego (Ctrl+Space), aby aktywować rozszerzenie, następnie po prostu naciśnij Enter, aby wyświetlić ostatnie zakładki lub zacznij pisać aby wyszukać.</p><p>Aby zmienić przypisany skrót klawiszowy, przejdź do about:addons, wybierz z menu Opcji \"Zarządzaj skrótami rozszerzeń\" i zaktualizuj dostępne skróty dla CryptoSync.</p>"
       },
       "SyncId": {
         "key": "View_Help_SyncId",
-        "default": "<h4>Twój identyfikator synchronizacji</h4><p>xBrowserSync zapewnia Twoją prywatność, ponieważ żadne dane osobowe nie są gromadzone a dane przeglądarki są szyfrowane przed synchronizacją. Aby zidentyfikować zsynchronizowane dane, otrzymujesz anonimowy identyfikator synchronizacji, który może być używany wraz z hasłem do synchronizacji danych na innych przeglądarkach i urządzeniach.</p><p>Pamiętaj, że Twój identyfikator synchronizacji będzie działać tylko z usługą xBrowserSync, na której został utworzony, jeśli przełączysz się na inną usługę xBrowserSync musisz utworzyć nową synchronizację lub użyć istniejącego ID synchronizacji utworzonego podczas poprzedniej synchronizacji z tą usługą.</p><p>Za każdym razem, gdy synchronizujesz się możesz wyświetlić ID synchronizacji w panelu ustawień, kliknij go, aby pokazać poręczny kod QR do skanowania podczas synchronizacji na urządzeniach mobilnych.</p>"
+        "default": "<h4>Twój identyfikator synchronizacji</h4><p>CryptoSync zapewnia Twoją prywatność, ponieważ żadne dane osobowe nie są gromadzone a dane przeglądarki są szyfrowane przed synchronizacją. Aby zidentyfikować zsynchronizowane dane, otrzymujesz anonimowy identyfikator synchronizacji, który może być używany wraz z hasłem do synchronizacji danych na innych przeglądarkach i urządzeniach.</p><p>Pamiętaj, że Twój identyfikator synchronizacji będzie działać tylko z usługą CryptoSync, na której został utworzony, jeśli przełączysz się na inną usługę CryptoSync musisz utworzyć nową synchronizację lub użyć istniejącego ID synchronizacji utworzonego podczas poprzedniej synchronizacji z tą usługą.</p><p>Za każdym razem, gdy synchronizujesz się możesz wyświetlić ID synchronizacji w panelu ustawień, kliknij go, aby pokazać poręczny kod QR do skanowania podczas synchronizacji na urządzeniach mobilnych.</p>"
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>Witamy w xBrowserSync!</h4><p>xBrowserSync jest darmową i otwartą alternatywą dla usług synchronizacji przeglądarki oferowanych przez Google, Mozillę, Opera i inne, która szanuje Twoją prywatność i zapewnia pełną anonimowość (sprawdź stronę <a href='https://link.xbrowsersync.org/www' class='new-tab'></a>, aby uzyskać więcej informacji).</p><p>Poświęć chwilę, aby przeczytać ten przewodnik pomocy, aby zapoznać się z xBrowserSync, za pomocą linków do stronicowania poniżej lub klawiszy strzałek, aby poruszać się między stronami.</p><p>Uwaga: xBrowserSync obecnie synchronizuje tylko zakładki. Synchronizacja dodatkowych danych przeglądarki zostanie dodana w przyszłych wersjach, sprawdź mapę drogową <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'></a>, aby zobaczyć co jest planowane.</p>",
-        "android": "<h4>Witamy w xBrowserSync!</h4><p>xBrowserSync jest darmową i otwartą alternatywą dla usług synchronizacji przeglądarki oferowanych przez Google, Mozillę, Opera i inne, która szanuje Twoją prywatność i zapewnia pełną anonimowość (sprawdź stronę <a href='https://link.xbrowsersync.org/www' class='new-tab'></a>, aby uzyskać więcej informacji).</p><p>Poświęć chwilę, aby przeczytać ten przewodnik pomocy, aby zapoznać się z xBrowserSync, za pomocą linków do stronicowania poniżej lub klawiszy strzałek, aby poruszać się między stronami.</p><p>Uwaga: xBrowserSync obecnie synchronizuje tylko zakładki. Synchronizacja dodatkowych danych przeglądarki zostanie dodana w przyszłych wersjach, sprawdź mapę drogową <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'></a>, aby zobaczyć co jest planowane.</p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -635,7 +635,7 @@
         },
         "Content": {
           "key": "View_Login_GetSyncId_Content",
-          "default": "Pobierz rozszerzenie xBrowserSync dla przeglądarki desktop i utwórz nową synchronizację, aby uzyskać dostęp do jej zakładek."
+          "default": "Pobierz rozszerzenie CryptoSync dla przeglądarki desktop i utwórz nową synchronizację, aby uzyskać dostęp do jej zakładek."
         }
       },
       "Password": {
@@ -667,7 +667,7 @@
         },
         "Content": {
           "key": "View_Login_Scan_Content",
-          "default": "Otwórz xBrowserSync w przeglądarce komputera, przejdź do panelu ustawień i kliknij na ID synchronizacji, aby wyświetlić kod QR, który możesz zeskanować tutaj."
+          "default": "Otwórz CryptoSync w przeglądarce komputera, przejdź do panelu ustawień i kliknij na ID synchronizacji, aby wyświetlić kod QR, który możesz zeskanować tutaj."
         },
         "ScanCode": {
           "key": "View_Login_Scan_ScanCode",
@@ -706,11 +706,11 @@
         "Update": {
           "Label": {
             "key": "View_Login_Service_Update_Label",
-            "default": "xBrowserSync URL synchronizacji"
+            "default": "CryptoSync URL synchronizacji"
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "Wprowadź adres URL alternatywnej usługi xBrowserSync. Przeglądaj listę publicznych usług xBrowserSync <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>tutaj</a>."
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -722,7 +722,7 @@
           },
           "InvalidService": {
             "key": "View_Login_Service_Update_InvalidService",
-            "default": "Nieprawidłowa usługa xBrowserSync"
+            "default": "Nieprawidłowa usługa CryptoSync"
           },
           "InvalidUrl": {
             "key": "View_Login_Service_Update_InvalidUrl",
@@ -739,7 +739,7 @@
         },
         "Warning": {
           "key": "View_Login_Service_Warning",
-          "default": "<strong>Ważne:</strong> usługi xBrowserSync są wykonywane niezależnie przez wolontariuszy. Administrator usługi nie ponosi odpowiedzialności za Twoje dane, więc pamiętaj, aby regularnie wykonywać kopie zapasowe."
+          "default": "<strong>Important:</strong> Whoever runs your sync service takes no responsibility for your data, so please remember to back up regularly."
         }
       },
       "Sync": {
@@ -750,7 +750,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_Confirm_Content",
-            "default": "xBrowserSync usunie wszystkie lokalne zakładki przed przywróceniem synchronizowanych zakładek. OK, aby kontynuować?"
+            "default": "CryptoSync usunie wszystkie lokalne zakładki przed przywróceniem synchronizowanych zakładek. OK, aby kontynuować?"
           }
         },
         "DisableOthers": {
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "Synchronizowanie danych przeglądarki z xBrowserSync, podczas gdy inne narzędzia synchronizacji zakładek (takie jak <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>) są aktywne, mogą spowodować duplikację i być może uszkodzenie danych. Proszę je wyłączyć przed kontynuowaniem.",
-            "brave": "Synchronizowanie danych przeglądarki z xBrowserSync, podczas gdy inne narzędzia synchronizacji zakładek (takie jak <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Brave Sync</a>) są aktywne, mogą spowodować duplikację i być może uszkodzenie danych. Proszę je wyłączyć przed kontynuowaniem.",
-            "edge": "Synchronizowanie danych przeglądarki z xBrowserSync, podczas gdy inne narzędzia synchronizacji zakładek (takie jak <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>Microsoft Edge Sync</a>) są aktywne, mogą spowodować duplikację i być może uszkodzenie danych. Proszę je wyłączyć przed kontynuowaniem.",
-            "firefox": "Synchronizowanie danych przeglądarki z xBrowserSync, podczas gdy inne narzędzia synchronizacji zakładek (takie jak <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefox Sync</a>) są aktywne, mogą spowodować duplikację i być może uszkodzenie danych. Proszę je wyłączyć przed kontynuowaniem."
+            "default": "Synchronizowanie danych przeglądarki z CryptoSync, podczas gdy inne narzędzia synchronizacji zakładek (takie jak <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) są aktywne, mogą spowodować duplikację i być może uszkodzenie danych. Proszę je wyłączyć przed kontynuowaniem.",
+            "brave": "Synchronizowanie danych przeglądarki z CryptoSync, podczas gdy inne narzędzia synchronizacji zakładek (takie jak <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) są aktywne, mogą spowodować duplikację i być może uszkodzenie danych. Proszę je wyłączyć przed kontynuowaniem.",
+            "edge": "Synchronizowanie danych przeglądarki z CryptoSync, podczas gdy inne narzędzia synchronizacji zakładek (takie jak <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) są aktywne, mogą spowodować duplikację i być może uszkodzenie danych. Proszę je wyłączyć przed kontynuowaniem.",
+            "firefox": "Synchronizowanie danych przeglądarki z CryptoSync, podczas gdy inne narzędzia synchronizacji zakładek (takie jak <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) są aktywne, mogą spowodować duplikację i być może uszkodzenie danych. Proszę je wyłączyć przed kontynuowaniem."
           }
         },
         "Enable": {
@@ -781,7 +781,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeReady_Content",
-            "default": "<p>Twoja synchronizacja musi zostać zaktualizowana przed synchronizacją z tą wersją xBrowserSync. Po aktualizacji nie będziesz już w stanie synchronizować z poprzednimi wersjami xBrowserSync.</p><p>Upewnij się, że chcesz zaktualizować xBrowserSync na wszystkich zsynchronizowanych urządzeniach przed kontynuowaniem. Czy chcesz kontynuować?</p>"
+            "default": "<p>Twoja synchronizacja musi zostać zaktualizowana przed synchronizacją z tą wersją CryptoSync. Po aktualizacji nie będziesz już w stanie synchronizować z poprzednimi wersjami CryptoSync.</p><p>Upewnij się, że chcesz zaktualizować CryptoSync na wszystkich zsynchronizowanych urządzeniach przed kontynuowaniem. Czy chcesz kontynuować?</p>"
           }
         },
         "UpgradeRequired": {
@@ -791,7 +791,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeRequired_Content",
-            "default": "<p>Twoja synchronizacja musi zostać zaktualizowana przed synchronizacją z tą wersją xBrowserSync.</p><p>Użyj rozszerzenia przeglądarki xBrowserSync do aktualizacji synchronizacji, a następnie spróbuj ponownie tutaj.</p>"
+            "default": "<p>Twoja synchronizacja musi zostać zaktualizowana przed synchronizacją z tą wersją CryptoSync.</p><p>Użyj rozszerzenia przeglądarki CryptoSync do aktualizacji synchronizacji, a następnie spróbuj ponownie tutaj.</p>"
           }
         }
       },
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p>xBrowserSync automatycznie wzbogaca dodane zakładki za pomocą przycisku Dodaj zakładkę do przeglądarki z dostępnymi metadanymi. Aby to włączyć, xBrowserSync <a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>wymaga dodatkowych uprawnień</a>, aby móc odczytywać dane odwiedzanych stron internetowych.</p><p>Proszę wskazać, czy zostaniesz poproszony czy chętnie udzielisz tych uprawnień, alternatywnie możesz dodać lub usunąć uprawnienia w dowolnym momencie w panelu Ustawienia.</p>"
+        "default": "<p>CryptoSync automatycznie wzbogaca dodane zakładki za pomocą przycisku Dodaj zakładkę do przeglądarki z dostępnymi metadanymi. Aby to włączyć, CryptoSync <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>wymaga dodatkowych uprawnień</a>, aby móc odczytywać dane odwiedzanych stron internetowych.</p><p>Proszę wskazać, czy zostaniesz poproszony czy chętnie udzielisz tych uprawnień, alternatywnie możesz dodać lub usunąć uprawnienia w dowolnym momencie w panelu Ustawienia.</p>"
       }
     },
     "Scan": {
@@ -1045,13 +1045,13 @@
           },
           "Invalid": {
             "key": "View_Settings_BackupRestore_Restore_Invalid",
-            "default": "Nieprawidłowe dane kopii zapasowej xBrowserSync"
+            "default": "Nieprawidłowe dane kopii zapasowej CryptoSync"
           }
         },
         "Reset": {
           "Confirm": {
             "key": "View_Settings_BackupRestore_Reset_Confirm",
-            "default": "<p>Jeśli kontynuujesz, każda aktywna synchronizacja zostanie wyłączona, a Twoje dane lokalne zostaną przywrócone po zainstalowaniu xBrowserSync na {date}.</p><p>Czy chcesz kontynuować?</p>"
+            "default": "<p>Jeśli kontynuujesz, każda aktywna synchronizacja zostanie wyłączona, a Twoje dane lokalne zostaną przywrócone po zainstalowaniu CryptoSync na {date}.</p><p>Czy chcesz kontynuować?</p>"
           },
           "Button": {
             "key": "View_Settings_BackupRestore_Reset_Button",
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "Wymagane do automatycznego dodawania metadanych do zakładek podczas korzystania z przycisku \"Dodaj tę stronę\" w przeglądarce (<a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>więcej informacji</a>)."
+            "default": "Wymagane do automatycznego dodawania metadanych do zakładek podczas korzystania z przycisku \"Dodaj tę stronę\" w przeglądarce (<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>więcej informacji</a>)."
           }
         },
         "Remove": {
@@ -1173,7 +1173,7 @@
           },
           "Description": {
             "key": "View_Settings_Prefs_CheckForAppUpdates_Description",
-            "default": "Zostań powiadomiony, gdy nowa wersja xBrowserSync jest dostępna."
+            "default": "Zostań powiadomiony, gdy nowa wersja CryptoSync jest dostępna."
           }
         },
         "DarkMode": {
@@ -1218,16 +1218,6 @@
           "Confirmation": {
             "key": "View_Settings_Prefs_SyncToolbar_Confirmation",
             "default": "<p>Włączenie tego ustawienia zastąpi zakładki znajdujące się obecnie w pasku zakładek twoimi zsynchronizowanymi zakładkami.</p><p>OK, aby kontynuować?</p>"
-          }
-        },
-        "Telemetry": {
-          "Label": {
-            "key": "View_Settings_Prefs_Telemetry_Label",
-            "default": "Włącz telemetrię"
-          },
-          "Description": {
-            "key": "View_Settings_Prefs_Telemetry_Description",
-            "default": "Od czasu do czasu wysyłaj anonimowe dane techniczne, aby pomóc ulepszyć xBrowserSync."
           }
         },
         "Title": {
@@ -1285,7 +1275,7 @@
         "Qr": {
           "Description": {
             "key": "View_Settings_Sync_Qr_Description",
-            "default": "Zeskanuj ten kod QR używając aplikacji xBrowserSync Android, aby połączyć się z twoimi zsynchronizowanymi danymi."
+            "default": "Zeskanuj ten kod QR używając aplikacji CryptoSync Android, aby połączyć się z twoimi zsynchronizowanymi danymi."
           },
           "Show": {
             "key": "View_Settings_Sync_Qr_Show",
@@ -1308,32 +1298,6 @@
       "FileDownloaded": {
         "key": "View_Settings_FileDownloaded",
         "default": "Plik zapisany do Pobierz"
-      },
-      "Support": {
-        "key": "View_Settings_Support",
-        "default": "Wspomóż xBrowserSync"
-      }
-    },
-    "Support": {
-      "Title": {
-        "key": "View_Support_Title",
-        "default": "Wspomóż xBrowserSync!"
-      },
-      "Content": {
-        "key": "View_Support_Content",
-        "default": "<p>Chcemy sprawić, by xBrowserSync był narzędziem synchronizacji przeglądarki numer jeden, ale wciąż pozostaje wiele do zrobienia:</p><ul><li>Dodaj synchronizację kart przeglądarki i historii</li><li>Wesprzyj wszystkie główne przeglądarki komputerów stacjonarnych</li><li>Przetłumacz na inne języki</li><li>i <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>więcej</a>!</li></ul><p>Tylko przy twoim wsparciu możemy kontynuować ulepszanie xBrowserSync i zapewnić jego skuteczność w ochronie prywatności w Internecie i zwiększaniu wydajności.</p>"
-      },
-      "Cryptos": {
-        "key": "View_Support_Cryptos",
-        "default": "Kryptowaluta"
-      },
-      "Liberapay": {
-        "key": "View_Support_Liberapay",
-        "default": "Liberapay"
-      },
-      "Patreon": {
-        "key": "View_Support_Patreon",
-        "default": "Patreon"
       }
     },
     "SyncRemoved": {
@@ -1346,16 +1310,6 @@
         "default": "<p>Twoja synchronizacja nie została znaleziona i mogła zostać usunięta z powodu braku aktywności.</p><p>Będziesz musiał utworzyć nową synchronizację, ale najpierw kliknij na poniższy przycisk, aby pobrać kopię zapasową zsynchronizowanych danych, którą możesz następnie przywrócić do nowej synchronizacji.</p>"
       }
     },
-    "TelemetryCheck": {
-      "Title": {
-        "key": "View_TelemetryCheck_Title",
-        "default": "Wysłać anonimową telemetrię?"
-      },
-      "Content": {
-        "key": "View_TelemetryCheck_Content",
-        "default": "<p>xBrowserSync różni się od tradycyjnych aplikacji, ponieważ jest całkowicie anonimowym narzędziem zapewniającym prywatność. Utrzymanie takiego narzędzia jest trudne, ponieważ nie mamy dostępu do danych użytkowników, aby pomóc określić, jak najlepiej wykorzystać nasze ograniczone zasoby. Dlatego prosimy o pozwolenie na okazjonalne wysyłanie anonimowych danych technicznych, które pomogą nam ulepszyć xBrowserSync.</p><p>Te dane telemetryczne nie zawierają żadnych danych osobowych ani identyfikujących, ani żadnych zaszyfrowanych danych synchronizacji i nigdy nie są. udostępniane stronom trzecim (możesz wyrazić zgodę lub zrezygnować w dowolnym momencie w panelu Ustawienia).</p>"
-      }
-    },
     "Updated": {
       "Title": {
         "key": "View_Updated_Title",
@@ -1363,7 +1317,7 @@
       },
       "Content": {
         "key": "View_Updated_Content",
-        "default": "xBrowserSync został zaktualizowany najnowszymi funkcjami i poprawkami. Aby uzyskać więcej informacji o zmianach zawartych w tej wersji, sprawdź informacje o wydaniu."
+        "default": "CryptoSync został zaktualizowany najnowszymi funkcjami i poprawkami. Aby uzyskać więcej informacji o zmianach zawartych w tej wersji, sprawdź informacje o wydaniu."
       }
     },
     "Working": {

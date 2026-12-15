@@ -1,3 +1,4 @@
+const webpack = require('webpack');
 const BundleAnalyzerPlugin = require('webpack-bundle-analyzer').BundleAnalyzerPlugin;
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 const TerserPlugin = require('terser-webpack-plugin');
@@ -90,6 +91,10 @@ module.exports = (env, argv) => {
       filename: '[name].js'
     },
     plugins: [
+      new webpack.DefinePlugin({
+        // Default sync service URL, e.g. CRYPTOSYNC_DEFAULT_SERVICE_URL=https://sync.example.org npm run build:chromium
+        'process.env.CRYPTOSYNC_DEFAULT_SERVICE_URL': JSON.stringify(process.env.CRYPTOSYNC_DEFAULT_SERVICE_URL || '')
+      }),
       new MiniCssExtractPlugin({ filename: '[name].css' }),
       new BundleAnalyzerPlugin({
         analyzerMode: createBundleReport ? 'static' : 'disabled'

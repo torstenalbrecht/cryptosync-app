@@ -3,12 +3,12 @@
     "AppUpdateAvailable": {
       "Title": {
         "key": "Alert_AppUpdateAvailable_Title",
-        "default": "xBrowserSync-update beschikbaar"
+        "default": "CryptoSync-update beschikbaar"
       },
       "Message": {
         "key": "Alert_AppUpdateAvailable_Message",
         "default": "{version} is beschikbaar om te downloaden. Klik voor meer informatie.",
-        "android": "xBrowserSync {version} is beschikbaar om te downloaden."
+        "android": "CryptoSync {version} is beschikbaar om te downloaden."
       }
     },
     "AppUpdated": {
@@ -18,7 +18,7 @@
       },
       "Message": {
         "key": "Alert_AppUpdated_Message",
-        "default": "xBrowserSync is bijgewerkt. In verband hiermee is synchronisatie uitgeschakeld. Schakel synchronisatie opnieuw in om het upgradeproces te voltooien."
+        "default": "CryptoSync is bijgewerkt. In verband hiermee is synchronisatie uitgeschakeld. Schakel synchronisatie opnieuw in om het upgradeproces te voltooien."
       }
     },
     "BookmarkCreated": {
@@ -55,7 +55,7 @@
     },
     "Title": {
       "key": "App_Title",
-      "default": "xBrowserSync"
+      "default": "CryptoSync"
     }
   },
   "Bookmarks": {
@@ -168,7 +168,7 @@
       },
       "Title": {
         "key": "Error_ContainerChanged_Title",
-        "default": "xBrowserSync-map gewijzigd"
+        "default": "CryptoSync-map gewijzigd"
       }
     },
     "DailyNewSyncLimitReached": {
@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "Als het probleem zich blijft voordoen, ga dan naar <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>om het probleem te melden</a>."
+        "default": "Als het probleem zich blijft voordoen, ga dan naar <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>om het probleem te melden</a>."
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -244,7 +244,7 @@
     "HttpRequestFailed": {
       "Message": {
         "key": "Error_HttpRequestFailed_Message",
-        "default": "Controleer uw netwerkverbinding en probeer het opnieuw. Als het probleem aanhoudt, is er mogelijk een probleem met de xBrowserSync-service."
+        "default": "Controleer uw netwerkverbinding en probeer het opnieuw. Als het probleem aanhoudt, is er mogelijk een probleem met de CryptoSync-service."
       },
       "Title": {
         "key": "Error_HttpRequestFailed_Title",
@@ -274,11 +274,11 @@
     "InvalidService": {
       "Message": {
         "key": "Error_InvalidService_Message",
-        "default": "De service-URL is geen geldige xBrowserSync-service."
+        "default": "De service-URL is geen geldige CryptoSync-service."
       },
       "Title": {
         "key": "Error_InvalidService_Title",
-        "default": "Ongeldige xBrowserSync-service"
+        "default": "Ongeldige CryptoSync-service"
       }
     },
     "LocalContainerNotFound": {
@@ -314,7 +314,7 @@
     "NoDataToRestore": {
       "Message": {
         "key": "Error_NoDataToRestore_Message",
-        "default": "Zorg ervoor dat er een geldige xBrowserSync-back-up is opgegeven voordat je herstelt."
+        "default": "Zorg ervoor dat er een geldige CryptoSync-back-up is opgegeven voordat je herstelt."
       },
       "Title": {
         "key": "Error_NoDataToRestore_Title",
@@ -364,7 +364,7 @@
     "ServiceOffline": {
       "Message": {
         "key": "Error_ServiceOffline_Message",
-        "default": "De xBrowserSync-service is momenteel offline, probeer het later opnieuw."
+        "default": "De CryptoSync-service is momenteel offline, probeer het later opnieuw."
       },
       "Title": {
         "key": "Error_ServiceOffline_Title",
@@ -391,12 +391,12 @@
       "Restore": {
         "Message": {
           "key": "Error_SyncVersionNotSupported_Restore_Message",
-          "default": "De back-upgegevens kunnen niet worden hersteld door deze versie van xBrowserSync, omdat deze zijn aangemaakt met een latere versie."
+          "default": "De back-upgegevens kunnen niet worden hersteld door deze versie van CryptoSync, omdat deze zijn aangemaakt met een latere versie."
         }
       },
       "Message": {
         "key": "Error_SyncVersionNotSupported_Message",
-        "default": "Deze ID kan niet worden gesynchroniseerd met deze versie van xBrowserSync, omdat de synchronisatie is bijgewerkt naar een latere versie."
+        "default": "Deze ID kan niet worden gesynchroniseerd met deze versie van CryptoSync, omdat de synchronisatie is bijgewerkt naar een latere versie."
       },
       "Title": {
         "key": "Error_SyncVersionNotSupported_Title",
@@ -436,8 +436,8 @@
     "UpgradeFailed": {
       "Message": {
         "key": "Error_UpgradeFailed_Message",
-        "android": "Upgrade zal opnieuw worden geprobeerd bij het herstarten van de app. Als het probleem zich blijft voordoen, installeer dan xBrowserSync opnieuw.",
-        "default": "Herstart uw browser om opnieuw te upgraden, als het probleem zich blijft voordoen, installeer xBrowserSync opnieuw."
+        "android": "Upgrade zal opnieuw worden geprobeerd bij het herstarten van de app. Als het probleem zich blijft voordoen, installeer dan CryptoSync opnieuw.",
+        "default": "Herstart uw browser om opnieuw te upgraden, als het probleem zich blijft voordoen, installeer CryptoSync opnieuw."
       },
       "Title": {
         "key": "Error_UpgradeFailed_Title",
@@ -559,43 +559,43 @@
     "Help": {
       "AddingBookmarks": {
         "key": "View_Help_AddingBookmarks",
-        "default": "<h4>Een bladwijzer toevoegen</h4><p>Maak een bladwijzer voor de huidige pagina door te klikken op het bladwijzerpictogram in het zoekvenster. De eigenschappen van de bladwijzer worden automatisch ingevuld, of voeg anders een beschrijving en enkele labels toe om verzekerd te zijn betere zoekresultaten.</p><p>Als alternatief. Klik eenvoudig normaal op de browserknop \"Bladwijzer deze pagina\" en xBrowserSync zal de eigenschappen van de bladwijzer automatisch vullen (optionele machtigingen moeten worden verleend om dit te laten werken. Vink dit aan in het instellingenpaneel).</p>",
-        "android": "<h4>Een bladwijzer toevoegen</h4><p>Voeg eenvoudig bladwijzers toe door het te delen met xBrowserSync vanuit apps die URL's delen zoals browsers, YouTube, Spotify en nog veel meer.</p><p>De eigenschappen van de bladwijzer worden voor je opgehaald, of voeg zelf een beschrijving en enkele labels toe om verzekerd te zijn van betere zoekresultaten.</p>"
+        "default": "<h4>Een bladwijzer toevoegen</h4><p>Maak een bladwijzer voor de huidige pagina door te klikken op het bladwijzerpictogram in het zoekvenster. De eigenschappen van de bladwijzer worden automatisch ingevuld, of voeg anders een beschrijving en enkele labels toe om verzekerd te zijn betere zoekresultaten.</p><p>Als alternatief. Klik eenvoudig normaal op de browserknop \"Bladwijzer deze pagina\" en CryptoSync zal de eigenschappen van de bladwijzer automatisch vullen (optionele machtigingen moeten worden verleend om dit te laten werken. Vink dit aan in het instellingenpaneel).</p>",
+        "android": "<h4>Een bladwijzer toevoegen</h4><p>Voeg eenvoudig bladwijzers toe door het te delen met CryptoSync vanuit apps die URL's delen zoals browsers, YouTube, Spotify en nog veel meer.</p><p>De eigenschappen van de bladwijzer worden voor je opgehaald, of voeg zelf een beschrijving en enkele labels toe om verzekerd te zijn van betere zoekresultaten.</p>"
       },
       "BackingUp": {
         "key": "View_Help_BackingUp",
-        "default": "<h4>Vergeet niet om een back-up te maken van</h4><p>Als je xBrowserSync gebruikt, zijn je gegevens jouw verantwoordelijkheid. Wees verstandig en zorg ervoor dat je back-ups maakt.</p><p>Ga naar het instellingenpaneel en maak een back-up van je niet-versleutelde gegevens naar een lokaal bestand dat gebruikt kan worden om uw gegevens te herstellen als dat nodig is.</p><p>Als je lokale browsergegevens beschadigd raken en je geen back-ups hebt, kun je op elk moment je gegevens terugzetten naar de originele toestand van het moment dat xBrowserSync werd geïnstalleerd.</p>",
-        "android": "<h4>Vergeet niet om een back-up te maken</h4><p>Als je xBrowserSync gebruikt, zijn jouw gegevens jouw verantwoordelijkheid. Daarom is het verstandig dat je back-ups maakt.</p><p>Ga naar het instellingenpaneel en maak een back-up van je niet-versleutelde gegevens naar een lokaal bestand dat gebruikt kan worden om je gegevens te herstellen als dat nodig is.</p>"
+        "default": "<h4>Vergeet niet om een back-up te maken van</h4><p>Als je CryptoSync gebruikt, zijn je gegevens jouw verantwoordelijkheid. Wees verstandig en zorg ervoor dat je back-ups maakt.</p><p>Ga naar het instellingenpaneel en maak een back-up van je niet-versleutelde gegevens naar een lokaal bestand dat gebruikt kan worden om uw gegevens te herstellen als dat nodig is.</p><p>Als je lokale browsergegevens beschadigd raken en je geen back-ups hebt, kun je op elk moment je gegevens terugzetten naar de originele toestand van het moment dat CryptoSync werd geïnstalleerd.</p>",
+        "android": "<h4>Vergeet niet om een back-up te maken</h4><p>Als je CryptoSync gebruikt, zijn jouw gegevens jouw verantwoordelijkheid. Daarom is het verstandig dat je back-ups maakt.</p><p>Ga naar het instellingenpaneel en maak een back-up van je niet-versleutelde gegevens naar een lokaal bestand dat gebruikt kan worden om je gegevens te herstellen als dat nodig is.</p>"
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>Voordat je begint</h4><p>xBrowserSync wijzigt jouw lokale browsergegevens en daarom is het een goed idee om een back-up te maken van je bladwijzers en andere browsergegevens, voor het geval dat. Wanneer je een andere browser synchronisatiediensten of tools gebuikt (zoals <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>), schakel deze dan uit om conflicten te voorkomen.</p>",
-        "brave": "<h4>Voordat je begint</h4><p>xBrowserSync wijzigt jouw lokale browsergegevens en daarom is het een goed idee om een back-up te maken van je bladwijzers en andere browsergegevens, voor het geval dat. Wanneer je een andere browser synchronisatiediensten of tools gebuikt (zoals <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Brave Sync</a>), schakel deze dan uit om conflicten te voorkomen.</p>",
-        "edge": "<h4>Voordat je begint</h4><p>xBrowserSync wijzigt jouw lokale browsergegevens en daarom is het een goed idee om een back-up te maken van je bladwijzers en andere browsergegevens, voor het geval dat. Wanneer je een andere browser synchronisatiediensten of tools gebuikt (zoals <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>Microsoft Edge Sync</a>), schakel deze dan uit om conflicten te voorkomen.</p>",
-        "firefox": "<h4>Voordat je begint</h4><p>xBrowserSync wijzigt jouw lokale browsergegevens en daarom is het een goed idee om een back-up te maken van je bladwijzers en andere browsergegevens, voor het geval dat. Wanneer je een andere browser synchronisatiediensten of tools gebuikt (zoals <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefox Sync</a>), schakel deze dan uit om conflicten te voorkomen.</p>"
+        "default": "<h4>Voordat je begint</h4><p>CryptoSync wijzigt jouw lokale browsergegevens en daarom is het een goed idee om een back-up te maken van je bladwijzers en andere browsergegevens, voor het geval dat. Wanneer je een andere browser synchronisatiediensten of tools gebuikt (zoals <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>), schakel deze dan uit om conflicten te voorkomen.</p>",
+        "brave": "<h4>Voordat je begint</h4><p>CryptoSync wijzigt jouw lokale browsergegevens en daarom is het een goed idee om een back-up te maken van je bladwijzers en andere browsergegevens, voor het geval dat. Wanneer je een andere browser synchronisatiediensten of tools gebuikt (zoals <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>), schakel deze dan uit om conflicten te voorkomen.</p>",
+        "edge": "<h4>Voordat je begint</h4><p>CryptoSync wijzigt jouw lokale browsergegevens en daarom is het een goed idee om een back-up te maken van je bladwijzers en andere browsergegevens, voor het geval dat. Wanneer je een andere browser synchronisatiediensten of tools gebuikt (zoals <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>), schakel deze dan uit om conflicten te voorkomen.</p>",
+        "firefox": "<h4>Voordat je begint</h4><p>CryptoSync wijzigt jouw lokale browsergegevens en daarom is het een goed idee om een back-up te maken van je bladwijzers en andere browsergegevens, voor het geval dat. Wanneer je een andere browser synchronisatiediensten of tools gebuikt (zoals <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>), schakel deze dan uit om conflicten te voorkomen.</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
-        "default": "<h4>Synchroniseren met uw bestaande ID</h4><p>Klik op \"Heb je al een synchronisatie-ID?\" om je bestaande synchronisatie-ID en wachtwoord in te voeren. Als je synchronisatie-ID is aangemaakt op een service die verschilt van die welke wordt weergegeven, schakel dan over naar die service voordat je probeert te synchroniseren.</p><p>xBrowserSync zal je versleutelde gegevens ophalen en ontsleutelen met het lokaal opgeslagen wachtwoord, en wis vervolgens uw lokale bladwijzers voordat ze opnieuw gevuld worden door de ontsleutelde gegevens.</p><p>Eenmaal gesynchroniseerd, controleert xBrowserSync elke vijftien minuten in de achtergrond voor updates aan uw gesynchroniseerde gegevens en zal zo nodig je lokale bladwijzers automatisch bijwerken. Je kan ook handmatig beschikbare updates synchroniseren met je gesynchroniseerde gegevens in het instellingenvenster.</p>",
-        "android": "<h4>Synchroniseren met je bestaande ID </h4><p>Begin met het scannen van de QR-code van de synchronisatie-ID in het paneel Instellingen van de xBrowserSync-desktopbrowser-extensie (klik op je synchronisatie-ID om deze weer te geven). Zorg ervoor dat je hetzelfde versleutelingswachtwoord invoert als bij het aanmaken van de synchronisatie, anders kan xBrowserSync je gegevens niet ontsleutelen.</p><p>Wanneer er gesynchroniseerd wordt met een andere xBrowserSync-service, zorg er dan voor dat dit de actieve service is die is geconfigureerd in het instellingenpaneel. </p>"
+        "default": "<h4>Synchroniseren met uw bestaande ID</h4><p>Klik op \"Heb je al een synchronisatie-ID?\" om je bestaande synchronisatie-ID en wachtwoord in te voeren. Als je synchronisatie-ID is aangemaakt op een service die verschilt van die welke wordt weergegeven, schakel dan over naar die service voordat je probeert te synchroniseren.</p><p>CryptoSync zal je versleutelde gegevens ophalen en ontsleutelen met het lokaal opgeslagen wachtwoord, en wis vervolgens uw lokale bladwijzers voordat ze opnieuw gevuld worden door de ontsleutelde gegevens.</p><p>Eenmaal gesynchroniseerd, controleert CryptoSync elke vijftien minuten in de achtergrond voor updates aan uw gesynchroniseerde gegevens en zal zo nodig je lokale bladwijzers automatisch bijwerken. Je kan ook handmatig beschikbare updates synchroniseren met je gesynchroniseerde gegevens in het instellingenvenster.</p>",
+        "android": "<h4>Synchroniseren met je bestaande ID </h4><p>Begin met het scannen van de QR-code van de synchronisatie-ID in het paneel Instellingen van de CryptoSync-desktopbrowser-extensie (klik op je synchronisatie-ID om deze weer te geven). Zorg ervoor dat je hetzelfde versleutelingswachtwoord invoert als bij het aanmaken van de synchronisatie, anders kan CryptoSync je gegevens niet ontsleutelen.</p><p>Wanneer er gesynchroniseerd wordt met een andere CryptoSync-service, zorg er dan voor dat dit de actieve service is die is geconfigureerd in het instellingenpaneel. </p>"
       },
       "FirstSync": {
         "key": "View_Help_FirstSync",
-        "default": "<h4>De eerste keer synchroniseren</h4><p>Voordat xBrowserSync jouw browsergegevens kan synchroniseren, moet je een coderingswachtwoord opgeven. Zorg ervoor dat je het sterk maar ook memorabel maakt, er zijn geen resets of herinneringen, dus als je het vergeet, verlies je de toegang tot tot je gesynchroniseerde gegevens.</p><p>Jouw browsergegevens worden versleuteld met je wachtwoord en opgeslagen in de actieve xBrowserSync-service die is geconfigureerd in het paneel Instellingen.</p><p>Eenmaal gesynchroniseerd, worden alle wijzigingen die je aanbrengt in je lokale bladwijzers door xBrowserSync automatisch gesynchroniseerd.</p>",
-        "android": "<h4>De eerste keer synchroniseren</h4><p>xBrowserSync synchroniseert actief jouw browsergegevens tussen je desktopbrowsers (synchronisatie met mobiele browsers wordt momenteel niet ondersteund). Je kunt deze app gebruiken om toegang te krijgen tot je gesynchroniseerde gegevens op je Android mobiel apparaat.</p><p>Als je nog geen synchronisatie-ID hebt aangemaakt, ga dan naar je desktopbrowser en <a href='https://link.xbrowsersync.org/download' class='new- tab '>download</a> de xBrowserSync-extensie. Wanneer je een synchronisatie heeft gemaakt, kun je je nieuwe synchronisatie-ID binnen deze app gebruiken om toegang te krijgen tot je gegevens. </p>"
+        "default": "<h4>De eerste keer synchroniseren</h4><p>Voordat CryptoSync jouw browsergegevens kan synchroniseren, moet je een coderingswachtwoord opgeven. Zorg ervoor dat je het sterk maar ook memorabel maakt, er zijn geen resets of herinneringen, dus als je het vergeet, verlies je de toegang tot tot je gesynchroniseerde gegevens.</p><p>Jouw browsergegevens worden versleuteld met je wachtwoord en opgeslagen in de actieve CryptoSync-service die is geconfigureerd in het paneel Instellingen.</p><p>Eenmaal gesynchroniseerd, worden alle wijzigingen die je aanbrengt in je lokale bladwijzers door CryptoSync automatisch gesynchroniseerd.</p>",
+        "android": "<h4>De eerste keer synchroniseren</h4><p>CryptoSync synchroniseert actief jouw browsergegevens tussen je desktopbrowsers (synchronisatie met mobiele browsers wordt momenteel niet ondersteund). Je kunt deze app gebruiken om toegang te krijgen tot je gesynchroniseerde gegevens op je Android mobiel apparaat.</p><p>Als je nog geen synchronisatie-ID hebt aangemaakt, ga dan naar je desktopbrowser en <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new- tab '>download</a> de CryptoSync-extensie. Wanneer je een synchronisatie heeft gemaakt, kun je je nieuwe synchronisatie-ID binnen deze app gebruiken om toegang te krijgen tot je gegevens. </p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>Verdere ondersteuning</h4><p>Je kunt de antwoorden op vaak gestelde vragen vinden in de <a href='https://link.xbrowsersync.org/faqs' class='new-tab'> FAQs</a>. Controleer ook de huidige <a href='https://link.xbrowsersync.org/known-issues' class='new-tab'>bekende problemen</a> om te zien of jouw probleem daar wordt vermeld.</p><p>Je kunt ook de <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>issue tracker</a> gebruiken om een probleem te melden of verzoek om een nieuwe functie te doen.</p>"
+        "default": "<h4>Verdere ondersteuning</h4><p>Je kunt de antwoorden op vaak gestelde vragen vinden in de <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#faq' class='new-tab'> FAQs</a>. Controleer ook de huidige <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>bekende problemen</a> om te zien of jouw probleem daar wordt vermeld.</p><p>Je kunt ook de <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>issue tracker</a> gebruiken om een probleem te melden of verzoek om een nieuwe functie te doen.</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>Ga mobiel</h4><p>Krijg onderweg toegang tot je gesynchroniseerde bladwijzers met de xBrowserSync Android-app, beschikbaar op <a href='https://link.xbrowsersync.org/download-android' class='new-tab'>Google Play</a> winkel, <a href='https://link.xbrowsersync.org/fdroid' class='new-tab'> F-Droid</a> of <a href='https://link.xbrowsersync.org/app-releases-latest' class='new-tab'> directe download</a>. </p>"
+        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
-        "default": "<h4>Standaardfuncties worden ondersteund</h4><p>Voel je vrij om gebruik te blijven maken van de originele bladwijzerfunctie van je browser zoals de bladwijzerbalk en bladwijzerbeheer. Wijzigingen die je aanbrengt worden automatisch op de achtergrond gesynchroniseerd.</p><p>Als je je bestaande bladwijzers in mappen hebt georganiseerd, zal xBrowserSync je bestaande hiërarchie respecteren en onderhouden.</p>",
-        "firefox": "<h4>Standaardfuncties ondersteund</h4><p>Voel je vrij om gebruik te blijven maken van de originele bladwijzerfunctie van je browser zoals de bladwijzerwerkbalk en bladwijzerbibliotheek. Wijzigingen die je aanbrengt worden automatisch op de achtergrond gesynchroniseerd.</p><p>Als je je bestaande bladwijzers in mappen hebt georganiseerd, zal xBrowserSync je bestaande bladwijzerhiërarchie respecteren en onderhouden.</p><p>Houd er echter rekening mee dat Firefox's bladwijzer-API de toegang tot oorspronkelijke bladwijzerlabels nog niet ondersteunt. Bestaande labels zullen verloren gaan bij het synchroniseren en labels toegevoegd via xBrowserSync zullen niet worden opgeslagen als standaard-labels.</p>"
+        "default": "<h4>Standaardfuncties worden ondersteund</h4><p>Voel je vrij om gebruik te blijven maken van de originele bladwijzerfunctie van je browser zoals de bladwijzerbalk en bladwijzerbeheer. Wijzigingen die je aanbrengt worden automatisch op de achtergrond gesynchroniseerd.</p><p>Als je je bestaande bladwijzers in mappen hebt georganiseerd, zal CryptoSync je bestaande hiërarchie respecteren en onderhouden.</p>",
+        "firefox": "<h4>Standaardfuncties ondersteund</h4><p>Voel je vrij om gebruik te blijven maken van de originele bladwijzerfunctie van je browser zoals de bladwijzerwerkbalk en bladwijzerbibliotheek. Wijzigingen die je aanbrengt worden automatisch op de achtergrond gesynchroniseerd.</p><p>Als je je bestaande bladwijzers in mappen hebt georganiseerd, zal CryptoSync je bestaande bladwijzerhiërarchie respecteren en onderhouden.</p><p>Houd er echter rekening mee dat Firefox's bladwijzer-API de toegang tot oorspronkelijke bladwijzerlabels nog niet ondersteunt. Bestaande labels zullen verloren gaan bij het synchroniseren en labels toegevoegd via CryptoSync zullen niet worden opgeslagen als standaard-labels.</p>"
       },
       "Previous": {
         "key": "View_Help_Previous",
@@ -604,27 +604,27 @@
       "Searching": {
         "key": "View_Help_Searching",
         "default": "<h4>Bladwijzers doorzoeken</h4><p>Druk na synchronisatie op Enter om je recente bladwijzers weer te geven of typ enkele trefwoorden of een URL om je bladwijzers te doorzoeken.</p><p>Schakel tussen zoekresultaten en bladwijzermappen om door de hele hiërarchie te bladeren.</p><p>Om een bladwijzer te bewerken of te verwijderen, beweeg je de muisaanwijzer over de bladwijzer en klik je op het dan zichtbare bewerkingspictogram naast de titel van de bladwijzer.</p>",
-        "android": "<h4>Bladwijzers doorzoeken</h4><p>Na synchronisatie worden je bladwijzers in chronologische volgorde weergegeven wanneer je xBrowserSync opent. Typ enkele trefwoorden of een URL in het zoekvak om je bladwijzers te doorzoeken.</p><p>Schakel tussen zoekresultaten en bladwijzermappen om door de hele hiërarchie te bladeren.</p><p>Door lang op een bladwijzer te drukken, kun je deze rechtstreeks delen, wijzigen of verwijderen.</p>"
+        "android": "<h4>Bladwijzers doorzoeken</h4><p>Na synchronisatie worden je bladwijzers in chronologische volgorde weergegeven wanneer je CryptoSync opent. Typ enkele trefwoorden of een URL in het zoekvak om je bladwijzers te doorzoeken.</p><p>Schakel tussen zoekresultaten en bladwijzermappen om door de hele hiërarchie te bladeren.</p><p>Door lang op een bladwijzer te drukken, kun je deze rechtstreeks delen, wijzigen of verwijderen.</p>"
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>Synchronisatie met een andere service</h4><p>Standaard worden je gegevens gesynchroniseerd met de <a href='https://link.xbrowsersync.org/api' class='new-tab'> officiële xBrowserSync-service</a>, maar als je je gegevens wilt synchroniseren met een alternatieve xBrowserSync-service, kun je de actieve service wijzigen voordat u synchroniseert.</p><p>Controleer de lijst met beschikbare <a href='https://link.xbrowsersync.org/service-list' class='new-tab '> openbare xBrowserSync-services </a> of <a href='https://link.xbrowsersync.org/api-repo' class='new-tab'> draai je eigen service </a>, hetzij voor privégebruik voor ultieme veiligheid en privacy, of voor openbaar gebruik zodat meer mensen kunnen genieten van xBrowserSync.</p><p><strong>Belangrijk:</strong> xBrowserSync diensten worden onafhankelijk gerund door vrijwilligers. De servicebeheerder is niet verantwoordelijk voor jouw gegevens, dus vergeet niet om regelmatig een back-up te maken.</p>"
+        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
-        "default": "<h4>Gebruik snelkoppelingen!</h4><p>Gebruik de standaard sneltoets om je bladwijzers snel te doorzoeken (Ctrl+Space) om de extensie te activeren, druk vervolgens op Enter om je recente bladwijzers te bekijken of begin met typen om te zoeken.</p><p>Als je de snelkoppeling wilt wijzigen, blader naar chrome://extensions/shortcuts en update de beschikbare snelkoppelingen onder xBrowserSync.</p>",
-        "brave": "<h4>Gebruik snelkoppelingen!</h4><p>Gebruik de standaard sneltoets om je bladwijzers snel te doorzoeken (Ctrl+Space) om de extensie te activeren, druk vervolgens op Enter om je recente bladwijzers te bekijken of begin met typen om te zoeken.</p><p>Als je de snelkoppeling wilt wijzigen, blader naar brave://extensions/shortcuts en update de beschikbare snelkoppelingen onder xBrowserSync.</p>",
-        "edge": "<h4>Gebruik snelkoppelingen!</h4><p>Gebruik de standaard sneltoets om je bladwijzers snel te doorzoeken (Ctrl+Space) om de extensie te activeren, druk vervolgens op Enter om je recente bladwijzers te bekijken of begin met typen om te zoeken.</p><p>Als je de snelkoppeling wilt wijzigen, blader naar edge://extensions/shortcuts en update de beschikbare snelkoppelingen onder xBrowserSync.</p>",
-        "firefox": "<h4>Gebruik snelkoppelingen!</h4><p>Gebruik de standaard sneltoets om je bladwijzers snel te doorzoeken (Ctrl+Space) om de extensie te activeren, druk vervolgens op Enter om uw recente bladwijzers te bekijken of te beginnen met typen om te zoeken.</p><p>Als je de snelkoppeling wilt wijzigen, blader naar extra:extensies, Klik op \"Extensie Snelkoppelingen beheren\" in het menu Instellingen en werk de beschikbare sneltoetsen bij onder xBrowserSync.</p>"
+        "default": "<h4>Gebruik snelkoppelingen!</h4><p>Gebruik de standaard sneltoets om je bladwijzers snel te doorzoeken (Ctrl+Space) om de extensie te activeren, druk vervolgens op Enter om je recente bladwijzers te bekijken of begin met typen om te zoeken.</p><p>Als je de snelkoppeling wilt wijzigen, blader naar chrome://extensions/shortcuts en update de beschikbare snelkoppelingen onder CryptoSync.</p>",
+        "brave": "<h4>Gebruik snelkoppelingen!</h4><p>Gebruik de standaard sneltoets om je bladwijzers snel te doorzoeken (Ctrl+Space) om de extensie te activeren, druk vervolgens op Enter om je recente bladwijzers te bekijken of begin met typen om te zoeken.</p><p>Als je de snelkoppeling wilt wijzigen, blader naar brave://extensions/shortcuts en update de beschikbare snelkoppelingen onder CryptoSync.</p>",
+        "edge": "<h4>Gebruik snelkoppelingen!</h4><p>Gebruik de standaard sneltoets om je bladwijzers snel te doorzoeken (Ctrl+Space) om de extensie te activeren, druk vervolgens op Enter om je recente bladwijzers te bekijken of begin met typen om te zoeken.</p><p>Als je de snelkoppeling wilt wijzigen, blader naar edge://extensions/shortcuts en update de beschikbare snelkoppelingen onder CryptoSync.</p>",
+        "firefox": "<h4>Gebruik snelkoppelingen!</h4><p>Gebruik de standaard sneltoets om je bladwijzers snel te doorzoeken (Ctrl+Space) om de extensie te activeren, druk vervolgens op Enter om uw recente bladwijzers te bekijken of te beginnen met typen om te zoeken.</p><p>Als je de snelkoppeling wilt wijzigen, blader naar extra:extensies, Klik op \"Extensie Snelkoppelingen beheren\" in het menu Instellingen en werk de beschikbare sneltoetsen bij onder CryptoSync.</p>"
       },
       "SyncId": {
         "key": "View_Help_SyncId",
-        "default": "<h4>Jouw synchronisatie-ID</h4><p>xBrowserSync verzekert jouw privacy omdat er nooit persoonlijke gegevens worden verzameld en je browsergegevens worden versleuteld voordat ze worden gesynchroniseerd. Om jouw gesynchroniseerde gegevens te identificeren, wordt je een anonieme synchronisatie-ID verstrekt die samen met jouw wachtwoord kan worden gebruikt om je gegevens op andere browsers en apparaten te synchroniseren.</p><p>Vergeet niet dat jouw sync-ID alleen werkt met de xBrowserSync-service waarop deze is aangemaakt. Als je overschakelt naar een andere xBrowserSync-service moet je een nieuwe sync aanmaken of een bestaande sync ID gebruiken die aangemaakt is toen deze service eerder gesynchroniseerd werd.</p><p>Wanneer je gesynchroniseerd bent, kun je je synchronisatie-ID bekijken in het Instellingen paneel, klik erop om een handige QR-code te tonen om te scannen bij het synchroniseren op mobiele apparaten.</p>"
+        "default": "<h4>Jouw synchronisatie-ID</h4><p>CryptoSync verzekert jouw privacy omdat er nooit persoonlijke gegevens worden verzameld en je browsergegevens worden versleuteld voordat ze worden gesynchroniseerd. Om jouw gesynchroniseerde gegevens te identificeren, wordt je een anonieme synchronisatie-ID verstrekt die samen met jouw wachtwoord kan worden gebruikt om je gegevens op andere browsers en apparaten te synchroniseren.</p><p>Vergeet niet dat jouw sync-ID alleen werkt met de CryptoSync-service waarop deze is aangemaakt. Als je overschakelt naar een andere CryptoSync-service moet je een nieuwe sync aanmaken of een bestaande sync ID gebruiken die aangemaakt is toen deze service eerder gesynchroniseerd werd.</p><p>Wanneer je gesynchroniseerd bent, kun je je synchronisatie-ID bekijken in het Instellingen paneel, klik erop om een handige QR-code te tonen om te scannen bij het synchroniseren op mobiele apparaten.</p>"
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>Welkom bij xBrowserSync!</h4><p>xBrowserSync is een gratis en open-source alternatief voor browsersynchronisatiediensten van Google, Mozilla, Opera en anderen die je privacy respecteert en je volledige anonimiteit geeft (bekijk de <a href='https://link.xbrowsersync.org/www' class='new-tab'>website</a> voor meer informatie).</p><p>Neem even de tijd om deze snelgids door te lezen om jezelf vertrouwd te maken met xBrowserSync, gebruik de pagina-snelkoppelingen hieronder of de pijltjestoetsen om tussen pagina's te bewegen.</p><p>Let op: xBrowserSync synchroniseert momenteel alleen bladwijzers. Synchronisatie van aanvullende browsergegevens zal worden toegevoegd in toekomstige versies, bekijk de ontwikkeling <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>roadmap</a> om te zien wat er gepland is.</p>",
-        "android": "<h4>Welkom bij xBrowserSync!</h4><p>xBrowserSync is een gratis en open-source alternatief voor browsersynchronisatiediensten van Google, Mozilla, Opera en anderen die je privacy respecteert en je volledige anonimiteit geeft (bekijk de <a href='https://link.xbrowsersync.org/www' class='new-tab'>website</a> voor meer informatie).</p><p>Neem even de tijd om deze snelgids door te lezen om jezelf vertrouwd te maken met xBrowserSync, gebruik de pagina-snelkoppelingen hieronder of veeg om tussen pagina's te bewegen.</p><p>Let op: xBrowserSync synchroniseert momenteel alleen bladwijzers. Synchronisatie van aanvullende browsergegevens zal worden toegevoegd in toekomstige versies, bekijk de ontwikkeling <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>roadmap</a> om te zien wat er gepland is.</p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -635,7 +635,7 @@
         },
         "Content": {
           "key": "View_Login_GetSyncId_Content",
-          "default": "Download de xBrowserSync-desktopbrowser-extensie en maak een nieuwe synchronisatie om hier toegang te krijgen tot je bladwijzers."
+          "default": "Download de CryptoSync-desktopbrowser-extensie en maak een nieuwe synchronisatie om hier toegang te krijgen tot je bladwijzers."
         }
       },
       "Password": {
@@ -667,7 +667,7 @@
         },
         "Content": {
           "key": "View_Login_Scan_Content",
-          "default": "Open xBrowserSync in je desktopbrowser, ga naar het paneel Instellingen en klik op je synchronisatie-ID om een QR-code weer te geven die je hier kunt scannen."
+          "default": "Open CryptoSync in je desktopbrowser, ga naar het paneel Instellingen en klik op je synchronisatie-ID om een QR-code weer te geven die je hier kunt scannen."
         },
         "ScanCode": {
           "key": "View_Login_Scan_ScanCode",
@@ -706,11 +706,11 @@
         "Update": {
           "Label": {
             "key": "View_Login_Service_Update_Label",
-            "default": "URL van xBrowserSync-service"
+            "default": "URL van CryptoSync-service"
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "Voer de URL in van een alternatieve xBrowserSync-service. Blader <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>hier</a> door de lijst met openbare xBrowserSync-services."
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -722,7 +722,7 @@
           },
           "InvalidService": {
             "key": "View_Login_Service_Update_InvalidService",
-            "default": "Geen geldige xBrowserSync-service"
+            "default": "Geen geldige CryptoSync-service"
           },
           "InvalidUrl": {
             "key": "View_Login_Service_Update_InvalidUrl",
@@ -739,7 +739,7 @@
         },
         "Warning": {
           "key": "View_Login_Service_Warning",
-          "default": "<strong>Belangrijk:</strong> xBrowserSync-diensten worden onafhankelijk uitgevoerd door vrijwilligers. De beheerder neemt geen verantwoordelijkheid voor jouw gegevens, dus vergeet niet regelmatig een back-up te maken."
+          "default": "<strong>Important:</strong> Whoever runs your sync service takes no responsibility for your data, so please remember to back up regularly."
         }
       },
       "Sync": {
@@ -750,7 +750,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_Confirm_Content",
-            "default": "xBrowserSync zal alle lokale bladwijzergegevens verwijderen voordat je gesynchroniseerde bladwijzers herstelt. OK om verder te gaan?"
+            "default": "CryptoSync zal alle lokale bladwijzergegevens verwijderen voordat je gesynchroniseerde bladwijzers herstelt. OK om verder te gaan?"
           }
         },
         "DisableOthers": {
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "Het synchroniseren van je browsergegevens met xBrowserSync terwijl andere bladwijzersynchronisatie-tools (zoals <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>) actief zijn, kan dubbel werken en mogelijk beschadigde gegevens veroorzaken. Schakel deze uit voordat je verder gaat.",
-            "brave": "Het synchroniseren van je browsergegevens met xBrowserSync terwijl andere bladwijzersynchronisatie-tools (zoals <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Brave Sync</a>) actief zijn, kan dubbel werken en mogelijk beschadigde gegevens veroorzaken. Schakel deze uit voordat je verder gaat.",
-            "edge": "Het synchroniseren van je browsergegevens met xBrowserSync terwijl andere bladwijzersynchronisatie-tools (zoals <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>Microsoft Edge Sync</a>) actief zijn, kan dubbel werken en mogelijk beschadigde gegevens veroorzaken. Schakel deze uit voordat je verder gaat.",
-            "firefox": "Het synchroniseren van je browsergegevens met xBrowserSync terwijl andere bladwijzersynchronisatie-tools (zoals <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefox Sync</a>) actief zijn, kan dubbel werken en mogelijk beschadigde gegevens veroorzaken. Schakel deze uit voordat je verder gaat."
+            "default": "Het synchroniseren van je browsergegevens met CryptoSync terwijl andere bladwijzersynchronisatie-tools (zoals <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) actief zijn, kan dubbel werken en mogelijk beschadigde gegevens veroorzaken. Schakel deze uit voordat je verder gaat.",
+            "brave": "Het synchroniseren van je browsergegevens met CryptoSync terwijl andere bladwijzersynchronisatie-tools (zoals <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) actief zijn, kan dubbel werken en mogelijk beschadigde gegevens veroorzaken. Schakel deze uit voordat je verder gaat.",
+            "edge": "Het synchroniseren van je browsergegevens met CryptoSync terwijl andere bladwijzersynchronisatie-tools (zoals <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) actief zijn, kan dubbel werken en mogelijk beschadigde gegevens veroorzaken. Schakel deze uit voordat je verder gaat.",
+            "firefox": "Het synchroniseren van je browsergegevens met CryptoSync terwijl andere bladwijzersynchronisatie-tools (zoals <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) actief zijn, kan dubbel werken en mogelijk beschadigde gegevens veroorzaken. Schakel deze uit voordat je verder gaat."
           }
         },
         "Enable": {
@@ -781,7 +781,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeReady_Content",
-            "default": "<p>Jouw synchronisatiegegevens moeten worden vernieuwd voordat je deze versie van xBrowserSync kunt gebruiken. Na de upgrade is het niet meer mogelijk om te synchroniseren met oudere versies van xBrowserSync.</p><p>Zorg ervoor dat xBrowserSync op alle gesynchroniseerde apparaten wordt bijgewerkt. Klaar om verder te gaan?</p>"
+            "default": "<p>Jouw synchronisatiegegevens moeten worden vernieuwd voordat je deze versie van CryptoSync kunt gebruiken. Na de upgrade is het niet meer mogelijk om te synchroniseren met oudere versies van CryptoSync.</p><p>Zorg ervoor dat CryptoSync op alle gesynchroniseerde apparaten wordt bijgewerkt. Klaar om verder te gaan?</p>"
           }
         },
         "UpgradeRequired": {
@@ -791,7 +791,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeRequired_Content",
-            "default": "<p>Uw synchronisatie moet worden opgewaardeerd voordat deze versie van xBrowserSync kan worden gebruikt.</p><p>Gebruik de xBrowserSync desktop browserextensie om de synchronisatie bij te werken en probeer dan opnieuw om hier te synchroniseren.</p>"
+            "default": "<p>Uw synchronisatie moet worden opgewaardeerd voordat deze versie van CryptoSync kan worden gebruikt.</p><p>Gebruik de CryptoSync desktop browserextensie om de synchronisatie bij te werken en probeer dan opnieuw om hier te synchroniseren.</p>"
           }
         }
       },
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p>xBrowserSync voegt automatisch bladwijzers toe met behulp van de browserknop Bladwijzers toevoegen met beschikbare metadata. Om dit in te schakelen, vereist xBrowserSync <a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>extra rechten</a> om bezochte website-gegevens te kunnen lezen.</p><p>Geef aan of je deze machtigingen wilt verlenen, daarbij kan je op elk gewenst moment machtigingen toevoegen of verwijderen in het instellingenpaneel.</p>"
+        "default": "<p>CryptoSync voegt automatisch bladwijzers toe met behulp van de browserknop Bladwijzers toevoegen met beschikbare metadata. Om dit in te schakelen, vereist CryptoSync <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>extra rechten</a> om bezochte website-gegevens te kunnen lezen.</p><p>Geef aan of je deze machtigingen wilt verlenen, daarbij kan je op elk gewenst moment machtigingen toevoegen of verwijderen in het instellingenpaneel.</p>"
       }
     },
     "Scan": {
@@ -1045,13 +1045,13 @@
           },
           "Invalid": {
             "key": "View_Settings_BackupRestore_Restore_Invalid",
-            "default": "Ongeldige xBrowserSync back-upgegevens"
+            "default": "Ongeldige CryptoSync back-upgegevens"
           }
         },
         "Reset": {
           "Confirm": {
             "key": "View_Settings_BackupRestore_Reset_Confirm",
-            "default": "<p>Als je doorgaat, wordt de synchronisatie uitgeschakeld en de lokale browsergegevens worden teruggezet naar de situatie toen xBrowserSync is geïnstalleerd op {date}.</p><p>OK om verder te gaan?</p>"
+            "default": "<p>Als je doorgaat, wordt de synchronisatie uitgeschakeld en de lokale browsergegevens worden teruggezet naar de situatie toen CryptoSync is geïnstalleerd op {date}.</p><p>OK om verder te gaan?</p>"
           },
           "Button": {
             "key": "View_Settings_BackupRestore_Reset_Button",
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "Vereist om automatisch metadata toe te voegen aan bladwijzers bij het gebruik van de browserknop \"Bladwijzer deze pagina\" (<a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>meer info</a>)."
+            "default": "Vereist om automatisch metadata toe te voegen aan bladwijzers bij het gebruik van de browserknop \"Bladwijzer deze pagina\" (<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>meer info</a>)."
           }
         },
         "Remove": {
@@ -1173,7 +1173,7 @@
           },
           "Description": {
             "key": "View_Settings_Prefs_CheckForAppUpdates_Description",
-            "default": "Krijg een melding wanneer er een nieuwe versie van xBrowserSync beschikbaar is."
+            "default": "Krijg een melding wanneer er een nieuwe versie van CryptoSync beschikbaar is."
           }
         },
         "DarkMode": {
@@ -1218,16 +1218,6 @@
           "Confirmation": {
             "key": "View_Settings_Prefs_SyncToolbar_Confirmation",
             "default": "<p>Het inschakelen van deze instelling zal de huidige bladwijzers in de bladwijzerwerkbalk vervangen door je gesynchroniseerde bladwijzers.</p><p>OK om door te gaan?</p>"
-          }
-        },
-        "Telemetry": {
-          "Label": {
-            "key": "View_Settings_Prefs_Telemetry_Label",
-            "default": "Telemetrie inschakelen"
-          },
-          "Description": {
-            "key": "View_Settings_Prefs_Telemetry_Description",
-            "default": "Stuur af en toe anonieme technische gegevens om xBrowserSync te helpen verbeteren."
           }
         },
         "Title": {
@@ -1285,7 +1275,7 @@
         "Qr": {
           "Description": {
             "key": "View_Settings_Sync_Qr_Description",
-            "default": "Scan deze QR-code met behulp van de xBrowserSync Android-app om verbinding te maken met jouw gesynchroniseerde gegevens."
+            "default": "Scan deze QR-code met behulp van de CryptoSync Android-app om verbinding te maken met jouw gesynchroniseerde gegevens."
           },
           "Show": {
             "key": "View_Settings_Sync_Qr_Show",
@@ -1308,32 +1298,6 @@
       "FileDownloaded": {
         "key": "View_Settings_FileDownloaded",
         "default": "Bestand opgeslagen in Downloads"
-      },
-      "Support": {
-        "key": "View_Settings_Support",
-        "default": "Steun xBrowserSync"
-      }
-    },
-    "Support": {
-      "Title": {
-        "key": "View_Support_Title",
-        "default": "Steun xBrowserSync!"
-      },
-      "Content": {
-        "key": "View_Support_Content",
-        "default": "<p>We willen xBrowserSync de nummer één synchronisatietool maken, maar er is nog veel te doen:</p><ul><li>Synchronisatie van browsertabbladen en geschiedenis toevoegen</li><li>Alle grote desktop browsers ondersteunen</li><li>Vertaling in andere talen</li><li>en <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>veel meer</a>!</li></ul><p>Alleen met jouw steun kunnen we xBrowserSync blijven verbeteren en ervoor zorgen dat het effectief blijft bij het beschermen van online privacy en het verhogen van de productiviteit.</p>"
-      },
-      "Cryptos": {
-        "key": "View_Support_Cryptos",
-        "default": "Cryptos"
-      },
-      "Liberapay": {
-        "key": "View_Support_Liberapay",
-        "default": "Liberapay"
-      },
-      "Patreon": {
-        "key": "View_Support_Patreon",
-        "default": "Patreon"
       }
     },
     "SyncRemoved": {
@@ -1346,16 +1310,6 @@
         "default": "<p>Je synchronisatie kon niet worden gevonden en is mogelijk verwijderd door inactiviteit.</p><p>Je moet een nieuwe synchronisatie aanmaken, maar klik eerst op de knop hieronder om een back-up van je gesynchroniseerde gegevens te downloaden die je vervolgens kunt terugzetten naar je nieuwe synchronisatie.</p>"
       }
     },
-    "TelemetryCheck": {
-      "Title": {
-        "key": "View_TelemetryCheck_Title",
-        "default": "Anonieme telemetrie versturen?"
-      },
-      "Content": {
-        "key": "View_TelemetryCheck_Content",
-        "default": "<p>xBrowserSync is anders dan traditionele apps, omdat het een volledig anonieme, privacy-first tool is. Het onderhouden van een dergelijke tool is een uitdaging omdat we geen toegang hebben tot gebruikersgegevens om te helpen bepalen hoe we onze beperkte middelen het beste kunnen inzetten. Daarom vragen we uw toestemming om af en toe anonieme technische gegevens te verzenden om ons te helpen xBrowserSync te verbeteren.</p><p>Deze telemetriegegevens bevatten geen persoonlijke of identificerende gegevens, noch uw versleutelde synchronisatiegegevens en zijn nooit gedeeld met derden (u kunt zich op elk moment aan- of afmelden in het instellingenpaneel).</p>"
-      }
-    },
     "Updated": {
       "Title": {
         "key": "View_Updated_Title",
@@ -1363,7 +1317,7 @@
       },
       "Content": {
         "key": "View_Updated_Content",
-        "default": "xBrowserSync has been updated with the latest features and fixes. For more details about the changes contained in this release, check out the release notes."
+        "default": "CryptoSync has been updated with the latest features and fixes. For more details about the changes contained in this release, check out the release notes."
       }
     },
     "Working": {
