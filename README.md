@@ -119,6 +119,21 @@ Release APKs are signed with your own key: put your keystore at `res/android/cry
 SIGNING_ALIAS=… SIGNING_PASSWORD=… SIGNING_STORE_PASSWORD=… npm run package:android
 ```
 
+### Releasing
+
+1. Set the new version in `package.json` (the Android version code is derived from it) and add a `## CryptoSync vX.Y.Z` section at the top of `CHANGELOG.md`.
+2. Commit, then tag and push:
+
+   ```bash
+   git tag -a vX.Y.Z -m "CryptoSync X.Y.Z"
+   git push origin main vX.Y.Z
+   ```
+
+The tag pipeline builds the packages, uploads them to the project's Package Registry (kept permanently) and creates the GitLab release with the CHANGELOG section (`release` job, `scripts/gitlab-release.py`). It fails if the tag does not match `package.json`. Stable download links to the newest release:
+
+- `https://gitlab.com/powertothepeople/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_chromium.zip`
+- `https://gitlab.com/powertothepeople/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_firefox.xpi`
+
 ### Website
 
 The project website lives in `website/` (English and German, no cookies or trackers) and is deployed with GitLab Pages by the `pages` CI job. See [website/README.md](website/README.md) for building it and setting up a custom domain.
