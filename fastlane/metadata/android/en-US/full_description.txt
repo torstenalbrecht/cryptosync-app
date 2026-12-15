@@ -1,27 +1,18 @@
-xBrowserSync is a completely free and open source tool for syncing your bookmarks and browser data between your desktop browsers. xBrowserSync respects your privacy and gives you complete anonymity — no sign up is required and no personal data is ever collected. It is also completely secure; your data is encrypted client-side with military grade encryption, Even if someone intercepted your data, only you can decrypt it.
+CryptoSync is a free and open-source tool for syncing your bookmarks between your desktop browsers and your Android device. Your data is encrypted on your device before it leaves it, so only you can read it, not even whoever runs the sync service.
 
-xBrowserSync enriches your bookmarks with the addition of descriptions and tags. An intuitive search interface lets you find bookmarks quickly and easily, or simply browse your bookmarks hierarchy by folders. And don’t ever worry about losing your data thanks to the included back up and restore functionality.
+CryptoSync does not come with a public sync service: you sync to a service you run yourself or trust. The server is open source as well and runs with Docker Compose (https://gitlab.com/torstenalbrecht/apps/cryptosync-api).
 
-The web extension fully supports your native desktop browser bookmarking features; xBrowserSync will preserve your existing bookmarks hierarchy and any changes you make using the native bookmarking functionality are synced by xBrowserSync automatically. xBrowserSync will even add metadata to new bookmarks automatically!
+The Android app gives you access to the bookmarks you synced with the CryptoSync browser extension. Scan your sync ID QR code from the extension's settings and enter your password to connect. Add new bookmarks by sharing from your favourite apps (browsers, YouTube, Spotify and any other app that shares URLs); CryptoSync fills in the bookmark details for you.
 
-With the xBrowserSync mobile app you can use xBrowserSync on the go with your Android device. Once you have created a new sync on your desktop browser using the web extension, simply scan your sync ID code into the app and enter your password to connect to your synced data. Add new bookmarks easily by sharing from your favourite apps (browsers, YouTube, Spotify and any other app that shares URLs), xBrowserSync will even populate the bookmark properties for you.
+Key features:
 
-For ultimate privacy, configure your very own xBrowserSync cloud service on your Linux or Windows server to sync to. The code for the xBrowserSync cloud service is open source and is easy to set up for any relatively tech savvy individual.
+★ Sync bookmarks between desktop browsers and access them on Android.
+★ End-to-end encryption (AES-GCM, key derived from your password); the service only ever sees encrypted data.
+★ No account and no personal data required.
+★ Sync to your own server or one you trust.
+★ Browse, search, edit and share bookmarks; add descriptions and tags.
+★ Works with your browser's native bookmark features.
+★ Back up and restore your data.
+★ No telemetry.
 
-Welcome to browser syncing as it should be: secure, anonymous and free!
-
-Key features: 
-
-★ Sync bookmarks between desktop browsers (syncing of additional browser data will be added in future versions), and access bookmarks on the move using the xBrowserSync Android app.
-★ Absolutely free, there are no charges for using the service. Ever.
-★ Totally anonymous, no sign up or submission of personal data required, just install and sync.
-★ Encrypts your browser data client-side using military grade encryption that only you can decrypt.
-★ Browse, find, modify and share bookmarks quickly and easily.
-★ Enrich your bookmarks with descriptions and tags.
-★ Works with native desktop browser bookmarking features.
-★ Add bookmarks with the mobile app by sharing from your favourite apps.
-★ Share bookmarks with friends with the mobile app.
-★ Back up and restore your synced data for total peace of mind.
-★ Run your very own xBrowserSync cloud service for syncing in complete privacy.
-
-For more information visit www.xbrowsersync.org.
+CryptoSync is a fork of xBrowserSync and is licensed under the GPL-3.0. Source code and issue tracker: https://gitlab.com/torstenalbrecht/apps/cryptosync-app

@@ -1,15 +1,15 @@
 {
-  "name": "xbrowsersync-app",
-  "description": "The xBrowserSync client app.",
+  "name": "cryptosync-app",
+  "description": "CryptoSync browser extensions and Android app: end-to-end encrypted bookmark sync (fork of xBrowserSync).",
   "version": "1.8.0",
-  "author": "xBrowserSync",
+  "author": "Torsten Albrecht",
   "license": "GPL-3.0-only",
   "repository": {
     "type": "git",
-    "url": "https://github.com/xbrowsersync/app.git"
+    "url": "https://gitlab.com/torstenalbrecht/apps/cryptosync-app.git"
   },
   "bugs": {
-    "url": "https://github.com/xbrowsersync/app/issues"
+    "url": "https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues"
   },
   "scripts": {
     "test": "jest --coverage --passWithNoTests",
@@ -185,5 +185,9 @@
   },
   "engines": {
     "node": ">=22.12.0"
-  }
+  },
+  "homepage": "https://gitlab.com/torstenalbrecht/apps/cryptosync-app",
+  "contributors": [
+    "xBrowserSync contributors (original project, https://github.com/xbrowsersync/app)"
+  ]
 }

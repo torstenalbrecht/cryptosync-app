@@ -5,3 +5,6 @@ coverage
 dist
 node_modules
 PACKAGE_VERSION
+# Android release signing key: place your own as res/android/cryptosync.keystore, never commit it
+*.keystore
+*.jks

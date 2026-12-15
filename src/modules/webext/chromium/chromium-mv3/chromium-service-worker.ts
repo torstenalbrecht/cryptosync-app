@@ -49,7 +49,7 @@ const ensureOffscreenDocument = async (): Promise<boolean> => {
     offscreenReady = false;
     creatingOffscreen = chrome.offscreen
       .createDocument({
-        justification: 'Runs the xBrowserSync sync engine, which requires a DOM.',
+        justification: 'Runs the CryptoSync sync engine, which requires a DOM.',
         reasons: ['DOM_PARSER', 'BLOBS', 'LOCAL_STORAGE'],
         url: OFFSCREEN_URL
       })

@@ -5,7 +5,6 @@ import { PlatformService } from '../../shared/global-shared.interface';
 import { StoreKey } from '../../shared/store/store.enum';
 import { StoreService } from '../../shared/store/store.service';
 import { UtilityService } from '../../shared/utility/utility.service';
-import { RoutePath } from '../app.enum';
 import { AppHelperService } from '../shared/app-helper/app-helper.service';
 
 @Component({
@@ -45,7 +44,7 @@ export class AppUpdatedComponent implements OnInit {
   close(event?: Event): void {
     event?.preventDefault();
     this.storeSvc.set(StoreKey.DisplayUpdated, false);
-    this.appHelperSvc.switchView(RoutePath.Support);
+    this.appHelperSvc.switchView();
   }
 
   @boundMethod

@@ -253,6 +253,12 @@ export class XbrowsersyncLoginComponent implements OnInit {
           this.appHelperSvc.focusOnElement('.active-login-form  input[name="txtPassword"]');
         }
 
+        // No service configured yet: ask for the user's own service URL first
+        if (!this.serviceInfo.url) {
+          this.$timeout(() => this.switchService(), Globals.InterfaceReadyTimeout);
+          return;
+        }
+
         // Refresh service info
         this.refreshServiceStatus()
           // Set links to open in new tabs
@@ -383,10 +389,15 @@ export class XbrowsersyncLoginComponent implements OnInit {
   }
 
   validateServiceUrl() {
+    // Nothing entered yet: no request (an empty URL would otherwise fall back to the stored one)
+    const url = (this.newServiceInfo.url ?? '').trim().replace(/\/$/, '');
+    if (!url) {
+      return this.$q.resolve(undefined);
+    }
+
     this.validatingServiceUrl = true;
 
     // Check service url status
-    const url = this.newServiceInfo.url.replace(/\/$/, '');
     return this.apiSvc
       .checkServiceStatus(url)
       .catch((err) => {

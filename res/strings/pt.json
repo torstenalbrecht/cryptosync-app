@@ -3,12 +3,12 @@
     "AppUpdateAvailable": {
       "Title": {
         "key": "Alert_AppUpdateAvailable_Title",
-        "default": "Atualização do xBrowserSync disponível"
+        "default": "Atualização do CryptoSync disponível"
       },
       "Message": {
         "key": "Alert_AppUpdateAvailable_Message",
         "default": "{version} está disponível para download. Clique para maiores informações.",
-        "android": "xBrowserSync {version} está disponível para download."
+        "android": "CryptoSync {version} está disponível para download."
       }
     },
     "AppUpdated": {
@@ -18,7 +18,7 @@
       },
       "Message": {
         "key": "Alert_AppUpdated_Message",
-        "default": "O xBrowserSync foi atualizado. A sincronização foi desativada, reative a sincronização para completar o processo de atualização."
+        "default": "O CryptoSync foi atualizado. A sincronização foi desativada, reative a sincronização para completar o processo de atualização."
       }
     },
     "BookmarkCreated": {
@@ -55,7 +55,7 @@
     },
     "Title": {
       "key": "App_Title",
-      "default": "xBrowserSync"
+      "default": "CryptoSync"
     }
   },
   "Bookmarks": {
@@ -168,7 +168,7 @@
       },
       "Title": {
         "key": "Error_ContainerChanged_Title",
-        "default": "A pasta xBrowserSync foi alterada"
+        "default": "A pasta CryptoSync foi alterada"
       }
     },
     "DailyNewSyncLimitReached": {
@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "Se o problema persistir, por favor <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>reporte o problema</a>."
+        "default": "Se o problema persistir, por favor <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>reporte o problema</a>."
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -244,7 +244,7 @@
     "HttpRequestFailed": {
       "Message": {
         "key": "Error_HttpRequestFailed_Message",
-        "default": "Verifique sua conexão de rede e tente novamente. Se o problema persistir, pode haver um problema com o serviço xBrowserSync."
+        "default": "Verifique sua conexão de rede e tente novamente. Se o problema persistir, pode haver um problema com o serviço CryptoSync."
       },
       "Title": {
         "key": "Error_HttpRequestFailed_Title",
@@ -274,11 +274,11 @@
     "InvalidService": {
       "Message": {
         "key": "Error_InvalidService_Message",
-        "default": "A URL do serviço não é um serviço xBrowserSync válido."
+        "default": "A URL do serviço não é um serviço CryptoSync válido."
       },
       "Title": {
         "key": "Error_InvalidService_Title",
-        "default": "Serviço xBrowserSync inválido"
+        "default": "Serviço CryptoSync inválido"
       }
     },
     "LocalContainerNotFound": {
@@ -314,7 +314,7 @@
     "NoDataToRestore": {
       "Message": {
         "key": "Error_NoDataToRestore_Message",
-        "default": "Certifique-se de ter fornecido um backup do xBrowserSync válido antes de restaurá-lo."
+        "default": "Certifique-se de ter fornecido um backup do CryptoSync válido antes de restaurá-lo."
       },
       "Title": {
         "key": "Error_NoDataToRestore_Title",
@@ -364,7 +364,7 @@
     "ServiceOffline": {
       "Message": {
         "key": "Error_ServiceOffline_Message",
-        "default": "O serviço xBrowserSync está offline no momento, tente novamente mais tarde."
+        "default": "O serviço CryptoSync está offline no momento, tente novamente mais tarde."
       },
       "Title": {
         "key": "Error_ServiceOffline_Title",
@@ -391,12 +391,12 @@
       "Restore": {
         "Message": {
           "key": "Error_SyncVersionNotSupported_Restore_Message",
-          "default": "Os dados de backup não podem ser restaurados por esta versão do xBrowserSync pois foram criados com uma versão posterior."
+          "default": "Os dados de backup não podem ser restaurados por esta versão do CryptoSync pois foram criados com uma versão posterior."
         }
       },
       "Message": {
         "key": "Error_SyncVersionNotSupported_Message",
-        "default": "Esta ID não pode ser sincronizada com a versão atual do xBrowserSync pois a sincronização foi atualizada para uma versão posterior."
+        "default": "Esta ID não pode ser sincronizada com a versão atual do CryptoSync pois a sincronização foi atualizada para uma versão posterior."
       },
       "Title": {
         "key": "Error_SyncVersionNotSupported_Title",
@@ -436,8 +436,8 @@
     "UpgradeFailed": {
       "Message": {
         "key": "Error_UpgradeFailed_Message",
-        "android": "A atualização será reiniciada ao reiniciar o aplicativo. Se o problema persistir, por favor reinstale xBrowserSync.",
-        "default": "Reinicie seu navegador para tentar fazer a atualização novamente, se o problema persistir, reinstale o xBrowserSync."
+        "android": "A atualização será reiniciada ao reiniciar o aplicativo. Se o problema persistir, por favor reinstale CryptoSync.",
+        "default": "Reinicie seu navegador para tentar fazer a atualização novamente, se o problema persistir, reinstale o CryptoSync."
       },
       "Title": {
         "key": "Error_UpgradeFailed_Title",
@@ -559,43 +559,43 @@
     "Help": {
       "AddingBookmarks": {
         "key": "View_Help_AddingBookmarks",
-        "default": "<h4>Adicionando um favorito</h4><p>Marque a página atual clicando no ícone do marcador no painel de pesquisa. As propriedades dos favoritos serão preenchidas automaticamente, caso contrário, adicione uma descrição e tag para garantir melhores resultados de pesquisa.</p><p>Alternativamente, basta clicar no botão \"Adicionar página aos favoritos\" do navegador como normal e o xBrowserSync preencherá automaticamente as propriedades do favorito (permissões opcionais devem ser concedidas para que isto funcione, verifique o painel de configurações).</p>",
-        "android": "<h4>Adicionando um favorito</h4><p>Adicione favoritos facilmente compartilhando o xBrowserSync de todos os aplicativos que compartilhem URLs como navegadores, YouTube, Spotify e muito mais.</p><p>As propriedades dos favoritos serão buscadas para você, caso contrário, adicione uma descrição e algumas tags para garantir melhores resultados de pesquisa.</p>"
+        "default": "<h4>Adicionando um favorito</h4><p>Marque a página atual clicando no ícone do marcador no painel de pesquisa. As propriedades dos favoritos serão preenchidas automaticamente, caso contrário, adicione uma descrição e tag para garantir melhores resultados de pesquisa.</p><p>Alternativamente, basta clicar no botão \"Adicionar página aos favoritos\" do navegador como normal e o CryptoSync preencherá automaticamente as propriedades do favorito (permissões opcionais devem ser concedidas para que isto funcione, verifique o painel de configurações).</p>",
+        "android": "<h4>Adicionando um favorito</h4><p>Adicione favoritos facilmente compartilhando o CryptoSync de todos os aplicativos que compartilhem URLs como navegadores, YouTube, Spotify e muito mais.</p><p>As propriedades dos favoritos serão buscadas para você, caso contrário, adicione uma descrição e algumas tags para garantir melhores resultados de pesquisa.</p>"
       },
       "BackingUp": {
         "key": "View_Help_BackingUp",
-        "default": "<h4>Lembre-se de fazer backup</h4><p>Quando você usa o xBrowserSync, seus dados são sua responsabilidade, então seja esperto e certifique-se de fazer backups.</p><p>Vá para o painel de configurações e faça backup dos seus dados não criptografados em um arquivo local, que depois pode ser usado para restaurar seus dados sempre que você precisar.</p><p>Se os dados do seu navegador local ficarem corrompidos e você não tiver backups, a qualquer momento você pode reverter seus dados para seu estado original no momento em que o xBrowserSync foi instalado.</p>",
-        "android": "<h4>Lembre-se de fazer backup de</h4><p>Quando você usa xBrowserSync é de sua responsabilidade e interessante certificar de fazer backups.</p><p>Vá para o painel de configurações e faça backup dos seus dados não criptografados em um arquivo local que pode ser usado para restaurar seus dados se você precisar.</p>"
+        "default": "<h4>Lembre-se de fazer backup</h4><p>Quando você usa o CryptoSync, seus dados são sua responsabilidade, então seja esperto e certifique-se de fazer backups.</p><p>Vá para o painel de configurações e faça backup dos seus dados não criptografados em um arquivo local, que depois pode ser usado para restaurar seus dados sempre que você precisar.</p><p>Se os dados do seu navegador local ficarem corrompidos e você não tiver backups, a qualquer momento você pode reverter seus dados para seu estado original no momento em que o CryptoSync foi instalado.</p>",
+        "android": "<h4>Lembre-se de fazer backup de</h4><p>Quando você usa CryptoSync é de sua responsabilidade e interessante certificar de fazer backups.</p><p>Vá para o painel de configurações e faça backup dos seus dados não criptografados em um arquivo local que pode ser usado para restaurar seus dados se você precisar.</p>"
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>Antes de começar o</h4><p>xBrowserSync modifica os dados do seu navegador local para que seja uma boa ideia fazer o backup dos seus favoritos e de outros dados do navegador para o caso, e se você estiver usando qualquer outro navegador de sincronização ou ferramentas (como o <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>), desative-os para evitar conflitos.</p>",
-        "brave": "<h4>Antes de começar</h4><p> O xBrowserSync modifica os dados do navegador, por isso é inteeressante efetuar um backup de seus favoritos e outros dados do navegador, caso esteja usando qualquer outro serviço ou ferramenta de sincronização do navegador ( como <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'> Brave Sync </a>) desative-os para evitar conflitos. </p>",
-        "edge": "<h4>Antes de começar</h4><p> O xBrowserSync modifica os dados do navegador, por isso é inteeressante efetuar um backup de seus favoritos e outros dados do navegador, caso esteja usando qualquer outro serviço ou ferramenta de sincronização do navegador ( como <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'> Microsoft Edge</a>) desative-os para evitar conflitos. </p>",
-        "firefox": "<h4>Antes de começar o</h4><p>xBrowserSync modifica os dados do seu navegador local para que seja uma boa ideia fazer o backup dos seus favoritos e de outros dados do navegador para o caso, e se você estiver usando qualquer outro navegador de sincronização ou ferramentas (como o <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefox Sync</a>), desative-os para evitar conflitos.</p>"
+        "default": "<h4>Antes de começar o</h4><p>CryptoSync modifica os dados do seu navegador local para que seja uma boa ideia fazer o backup dos seus favoritos e de outros dados do navegador para o caso, e se você estiver usando qualquer outro navegador de sincronização ou ferramentas (como o <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>), desative-os para evitar conflitos.</p>",
+        "brave": "<h4>Antes de começar</h4><p> O CryptoSync modifica os dados do navegador, por isso é inteeressante efetuar um backup de seus favoritos e outros dados do navegador, caso esteja usando qualquer outro serviço ou ferramenta de sincronização do navegador ( como <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Brave Sync </a>) desative-os para evitar conflitos. </p>",
+        "edge": "<h4>Antes de começar</h4><p> O CryptoSync modifica os dados do navegador, por isso é inteeressante efetuar um backup de seus favoritos e outros dados do navegador, caso esteja usando qualquer outro serviço ou ferramenta de sincronização do navegador ( como <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'> Microsoft Edge</a>) desative-os para evitar conflitos. </p>",
+        "firefox": "<h4>Antes de começar o</h4><p>CryptoSync modifica os dados do seu navegador local para que seja uma boa ideia fazer o backup dos seus favoritos e de outros dados do navegador para o caso, e se você estiver usando qualquer outro navegador de sincronização ou ferramentas (como o <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>), desative-os para evitar conflitos.</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
-        "default": "<h4>Sincronizando com seu ID existente</h4><p>Clique em \"Já tem um ID de sincronização?\" para inserir seu ID e senha de sincronização existentes. Se o seu ID de sincronização foi criado em um serviço diferente do exibido, então mude para esse serviço antes de tentar sincronizar.</p><p>xBrowserSync irá recuperar e descriptografar seus dados criptografados usando sua senha armazenada localmente, então limpe seus favoritos locais antes de repreenchê-los a partir dos dados descriptografados.</p><p>Quando sincronizado, O xBrowserSync verifica em segundo plano a cada quinze minutos atualizações dos seus dados sincronizados e atualizará automaticamente seus favoritos locais quando necessário. Você também pode sincronizar manualmente as atualizações disponíveis para os seus dados sincronizados no painel de Configurações.</p>",
-        "android": "<h4>Sincronizando com seu ID existente</h4><p>Comece digitalizando o código QR do ID de sincronização no painel de configurações da extensão do navegador xBrowserSync desktop (clique no seu ID de sincronização para revelá-lo). Certifique-se de inserir a mesma senha de criptografia usada ao criar a sincronização, caso contrário, o xBrowserSync não será capaz de descriptografar seus dados.</p><p>Além disso, se você estiver sincronizado com um serviço xBrowserSync diferente certifique-se de que o serviço ativo esteja configurado no painel de Configurações.</p>"
+        "default": "<h4>Sincronizando com seu ID existente</h4><p>Clique em \"Já tem um ID de sincronização?\" para inserir seu ID e senha de sincronização existentes. Se o seu ID de sincronização foi criado em um serviço diferente do exibido, então mude para esse serviço antes de tentar sincronizar.</p><p>CryptoSync irá recuperar e descriptografar seus dados criptografados usando sua senha armazenada localmente, então limpe seus favoritos locais antes de repreenchê-los a partir dos dados descriptografados.</p><p>Quando sincronizado, O CryptoSync verifica em segundo plano a cada quinze minutos atualizações dos seus dados sincronizados e atualizará automaticamente seus favoritos locais quando necessário. Você também pode sincronizar manualmente as atualizações disponíveis para os seus dados sincronizados no painel de Configurações.</p>",
+        "android": "<h4>Sincronizando com seu ID existente</h4><p>Comece digitalizando o código QR do ID de sincronização no painel de configurações da extensão do navegador CryptoSync desktop (clique no seu ID de sincronização para revelá-lo). Certifique-se de inserir a mesma senha de criptografia usada ao criar a sincronização, caso contrário, o CryptoSync não será capaz de descriptografar seus dados.</p><p>Além disso, se você estiver sincronizado com um serviço CryptoSync diferente certifique-se de que o serviço ativo esteja configurado no painel de Configurações.</p>"
       },
       "FirstSync": {
         "key": "View_Help_FirstSync",
-        "default": "<h4>Sincronizando pela primeira vez</h4><p>Antes de xBrowserSync pode sincronizar os dados do seu navegador, você precisará fornecer uma senha de criptografia. Certifique-se de torná-lo forte, mas também memorável, não há redefinições ou lembretes, então se você esquecer que você não será capaz de acessar seus dados sincronizados.</p><p>Os dados do seu navegador serão criptografados usando sua senha e salvos no serviço xBrowserSync ativo configurado no painel Configurações.</p><p>Depois de sincronizado, as alterações que você fizer nos seus favoritos locais serão sincronizadas automaticamente pelo xBrowserSync.</p>",
-        "android": "<h4>Sincronizar pela primeira vez</h4><p>xBrowserSync sincroniza ativamente os dados do seu navegador entre os navegadores do computador (sincronizar com navegadores do computador não é suportado no momento), você pode usar este app para acessar seus dados sincronizados no seu dispositivo móvel Android.</p><p>Se você não tiver criado um ID de sincronização, Acesse seu navegador e <a href='https://link.xbrowsersync.org/download' class='new-tab'>faça o download</a> da extensão xBrowserSync. Depois de criar uma sincronização, você pode usar seu novo ID de sincronização dentro deste aplicativo para acessar seus dados.</p>"
+        "default": "<h4>Sincronizando pela primeira vez</h4><p>Antes de CryptoSync pode sincronizar os dados do seu navegador, você precisará fornecer uma senha de criptografia. Certifique-se de torná-lo forte, mas também memorável, não há redefinições ou lembretes, então se você esquecer que você não será capaz de acessar seus dados sincronizados.</p><p>Os dados do seu navegador serão criptografados usando sua senha e salvos no serviço CryptoSync ativo configurado no painel Configurações.</p><p>Depois de sincronizado, as alterações que você fizer nos seus favoritos locais serão sincronizadas automaticamente pelo CryptoSync.</p>",
+        "android": "<h4>Sincronizar pela primeira vez</h4><p>CryptoSync sincroniza ativamente os dados do seu navegador entre os navegadores do computador (sincronizar com navegadores do computador não é suportado no momento), você pode usar este app para acessar seus dados sincronizados no seu dispositivo móvel Android.</p><p>Se você não tiver criado um ID de sincronização, Acesse seu navegador e <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>faça o download</a> da extensão CryptoSync. Depois de criar uma sincronização, você pode usar seu novo ID de sincronização dentro deste aplicativo para acessar seus dados.</p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>Suporte adicional</h4><p>Você pode encontrar as respostas para as perguntas mais comuns nas <a href='https://link.xbrowsersync.org/faqs' class='new-tab'>Perguntas Frequentes</a>, também verifique os <a href='https://link.xbrowsersync.org/known-issues' class='new-tab'>problemas conhecidos atuais</a> para ver se seu problema está listado lá.</p><p>Alternativamente, use o <a href='https://link.xbrowsersync.org/app-issues' class='new-tab'>rastreador de problemas</a> para relatar um problema ou solicitar um novo recurso.</p>"
+        "default": "<h4>Suporte adicional</h4><p>Você pode encontrar as respostas para as perguntas mais comuns nas <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#faq' class='new-tab'>Perguntas Frequentes</a>, também verifique os <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>problemas conhecidos atuais</a> para ver se seu problema está listado lá.</p><p>Alternativamente, use o <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues' class='new-tab'>rastreador de problemas</a> para relatar um problema ou solicitar um novo recurso.</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>Vá para o celular</h4><p>Acesse seus favoritos sincronizados em movimento com o aplicativo xBrowserSync para Android, disponível na <a href='https://link.xbrowsersync.org/download-android' class='new-tab'>loja Google Play</a> , <a href='https://link.xbrowsersync.org/fdroid' class='new-tab'>F-Droid</a> ou <a href='https://link.xbrowsersync.org/app-releases-latest' class='new-tab'>baixar direto</a>.</p>"
+        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
-        "default": "<h4>Os recursos nativos são suportados</h4><p>Sinta-se à vontade para continuar usando os recursos nativos de favoritos do seu navegador, como a barra de favoritos e o gerenciador de favoritos, qualquer alteração que você fizer será sincronizada automaticamente em segundo plano.</p><p>Se você tiver organizado seus favoritos existentes em pastas não se preocupe, o xBrowserSync respeitará e manterá sua hierarquia de favoritos existente.</p>",
-        "firefox": "<h4>Funcionalidades nativas suportadas</h4><p>Sinta-se à vontade para continuar usando recursos de favoritos nativos do seu navegador, como a barra de favoritos e a biblioteca de favoritos, qualquer alteração que você fizer será sincronizada automaticamente em segundo plano.</p><p>Se você tiver organizado seus favoritos existentes em pastas não se preocupe, o xBrowserSync respeitará e manterá sua hierarquia de favoritos existente.</p><p>Note no entanto, os favoritos do Firefox ainda não suportam acessar as tags nativas, quaisquer tags existentes serão perdidas quando a sincronização e tags adicionadas via xBrowserSync não serão salvas como tags nativas.</p>"
+        "default": "<h4>Os recursos nativos são suportados</h4><p>Sinta-se à vontade para continuar usando os recursos nativos de favoritos do seu navegador, como a barra de favoritos e o gerenciador de favoritos, qualquer alteração que você fizer será sincronizada automaticamente em segundo plano.</p><p>Se você tiver organizado seus favoritos existentes em pastas não se preocupe, o CryptoSync respeitará e manterá sua hierarquia de favoritos existente.</p>",
+        "firefox": "<h4>Funcionalidades nativas suportadas</h4><p>Sinta-se à vontade para continuar usando recursos de favoritos nativos do seu navegador, como a barra de favoritos e a biblioteca de favoritos, qualquer alteração que você fizer será sincronizada automaticamente em segundo plano.</p><p>Se você tiver organizado seus favoritos existentes em pastas não se preocupe, o CryptoSync respeitará e manterá sua hierarquia de favoritos existente.</p><p>Note no entanto, os favoritos do Firefox ainda não suportam acessar as tags nativas, quaisquer tags existentes serão perdidas quando a sincronização e tags adicionadas via CryptoSync não serão salvas como tags nativas.</p>"
       },
       "Previous": {
         "key": "View_Help_Previous",
@@ -604,27 +604,27 @@
       "Searching": {
         "key": "View_Help_Searching",
         "default": "<h4> Pesquisando seus favoritos </h4> <p> Depois de sincronizado, basta pressionar Enter para exibir seus favoritos recentes ou digitar algumas palavras-chave ou alguma URL para pesquisar seus favoritos. </p> <p> Alternar entre resultados de pesquisa e pastas de favoritos para navegar por toda a hierarquia. </p> <p> Para editar ou excluir um favorito, passe o mouse sobre o favorito e clique no ícone de edição agora visível ao lado do título do favorito. </p>",
-        "android": "<h4>Procurando seus favoritos</h4><p>Uma vez sincronizado, seus favoritos são exibidos em ordem cronológica quando você abre o xBrowserSync. Digite algumas palavras-chave ou uma URL na caixa de pesquisa para pesquisar os favoritos.</p><p>Alterne entre os resultados da pesquisa e as pastas de favoritos para procurar por toda a hierarquia.</p><p>Pressionar e segurar em um marcador lhe permitirá compartilhar, modificar ou apagar diretamente o favorito.</p>"
+        "android": "<h4>Procurando seus favoritos</h4><p>Uma vez sincronizado, seus favoritos são exibidos em ordem cronológica quando você abre o CryptoSync. Digite algumas palavras-chave ou uma URL na caixa de pesquisa para pesquisar os favoritos.</p><p>Alterne entre os resultados da pesquisa e as pastas de favoritos para procurar por toda a hierarquia.</p><p>Pressionar e segurar em um marcador lhe permitirá compartilhar, modificar ou apagar diretamente o favorito.</p>"
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>Sincronizando com outro serviço</h4><p>Por padrão, seus dados são sincronizados com o <a href='https://link.xbrowsersync.org/api' class='new-tab'>serviço oficial xBrowserSync</a>, no entanto se você quiser sincronizar seus dados para um serviço alternativo xBrowserSync, você pode alternar o serviço ativo antes de sincronizar.</p><p>Verifique a lista de disponíveis <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>serviços públicos xBrowserSync</a> ou <a href='https://link.xbrowsersync.org/api-repo' class='new-tab'>executar o seu próprio serviço</a>, seja para uso privado em segurança máxima e privacidade, ou para uso público, para que mais pessoas possam desfrutar do xBrowserSync.</p><p><strong>Importantes:</strong> xBrowserSync serviços são executados independentemente por voluntários. O administrador do serviço não assume nenhuma responsabilidade sobre seus dados, por isso, lembre-se de fazer backup regularmente.</p>"
+        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
-        "default": "<h4>Utilize atalhos!</h4><p>Para procurar os favoritos rapidamente, use o atalho de teclado padrão (Ctrl+Espaço) para ativar a extensão, então simplesmente pressione Enter para ver seus favoritos recentes ou comece a digitar para pesquisar.</p><p>Para alterar o atalho, navegue para chrome://extensions/shortcuts e atualize os atalhos disponíveis sob xBrowserSync.</p>",
-        "brave": "<h4>Utilize atalhos!</h4><p>Para procurar os favoritos rapidamente, use o atalho de teclado padrão (Ctrl+Espaço) para ativar a extensão, então simplesmente pressione Enter para ver seus favoritos recentes ou comece a digitar para pesquisar.</p><p>Para alterar o atalho, procure em brave://extensions/shortcuts e atualize os atalhos disponíveis sob xBrowserSync.</p>",
-        "edge": "<h4>Utilize atalhos!</h4><p>Para procurar os favoritos rapidamente, use o atalho de teclado padrão (Ctrl+Espaço) para ativar a extensão, então simplesmente pressione Enter para ver seus favoritos recentes ou comece a digitar para pesquisar.</p><p>Para alterar o atalho, navegue para edge://extensions/shortcuts e atualize os atalhos disponíveis no xBrowserSync.</p>",
-        "firefox": "<h4>Utilize atalhos!</h4><p>Para procurar os favoritos rapidamente, use o atalho de teclado padrão (Ctrl+Espaço) para ativar a extensão, então simplesmente pressione Enter para ver seus favoritos recentes ou comece a digitar para pesquisar.</p><p>Para alterar o atalho, navegue para about:addons, clique em \"Gerenciar Atalhos de Extensões\" no menu Configurações e atualize os atalhos disponíveis no xBrowserSync.</p>"
+        "default": "<h4>Utilize atalhos!</h4><p>Para procurar os favoritos rapidamente, use o atalho de teclado padrão (Ctrl+Espaço) para ativar a extensão, então simplesmente pressione Enter para ver seus favoritos recentes ou comece a digitar para pesquisar.</p><p>Para alterar o atalho, navegue para chrome://extensions/shortcuts e atualize os atalhos disponíveis sob CryptoSync.</p>",
+        "brave": "<h4>Utilize atalhos!</h4><p>Para procurar os favoritos rapidamente, use o atalho de teclado padrão (Ctrl+Espaço) para ativar a extensão, então simplesmente pressione Enter para ver seus favoritos recentes ou comece a digitar para pesquisar.</p><p>Para alterar o atalho, procure em brave://extensions/shortcuts e atualize os atalhos disponíveis sob CryptoSync.</p>",
+        "edge": "<h4>Utilize atalhos!</h4><p>Para procurar os favoritos rapidamente, use o atalho de teclado padrão (Ctrl+Espaço) para ativar a extensão, então simplesmente pressione Enter para ver seus favoritos recentes ou comece a digitar para pesquisar.</p><p>Para alterar o atalho, navegue para edge://extensions/shortcuts e atualize os atalhos disponíveis no CryptoSync.</p>",
+        "firefox": "<h4>Utilize atalhos!</h4><p>Para procurar os favoritos rapidamente, use o atalho de teclado padrão (Ctrl+Espaço) para ativar a extensão, então simplesmente pressione Enter para ver seus favoritos recentes ou comece a digitar para pesquisar.</p><p>Para alterar o atalho, navegue para about:addons, clique em \"Gerenciar Atalhos de Extensões\" no menu Configurações e atualize os atalhos disponíveis no CryptoSync.</p>"
       },
       "SyncId": {
         "key": "View_Help_SyncId",
-        "default": "<h4>Seu ID de sincronização</h4><p>xBrowserSync garante sua privacidade, pois nenhum dado pessoal será coletado e os dados do seu navegador serão criptografados antes de serem sincronizados. Para identificar seus dados sincronizados, você recebe um ID de sincronização anônimo que pode ser usado juntamente com sua senha para sincronizar seus dados em outros navegadores e dispositivos.</p><p>Lembre-se de que o seu ID de sincronização só funcionará com o serviço xBrowserSync no qual ele foi criado, se você alternar para um serviço diferente xBrowserSync. você deve criar uma nova sincronização ou usar um ID de sincronização existente criado quando sincronizado anteriormente para esse serviço.</p><p>Sempre que você estiver sincronizado, você pode ver seu ID de sincronização no painel Configurações, clique nele para revelar um código QR útil para escanear ao sincronizar em dispositivos móveis.</p>"
+        "default": "<h4>Seu ID de sincronização</h4><p>CryptoSync garante sua privacidade, pois nenhum dado pessoal será coletado e os dados do seu navegador serão criptografados antes de serem sincronizados. Para identificar seus dados sincronizados, você recebe um ID de sincronização anônimo que pode ser usado juntamente com sua senha para sincronizar seus dados em outros navegadores e dispositivos.</p><p>Lembre-se de que o seu ID de sincronização só funcionará com o serviço CryptoSync no qual ele foi criado, se você alternar para um serviço diferente CryptoSync. você deve criar uma nova sincronização ou usar um ID de sincronização existente criado quando sincronizado anteriormente para esse serviço.</p><p>Sempre que você estiver sincronizado, você pode ver seu ID de sincronização no painel Configurações, clique nele para revelar um código QR útil para escanear ao sincronizar em dispositivos móveis.</p>"
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>Bem vindo ao xBrowserSync!</h4><p>xBrowserSync é uma alternativa gratuita e de código aberto para os serviços de sincronização oferecidos pelo Google, Mozilla, Opera e outros, que respeitam a sua privacidade e oferecem anonimato total (confira o <a href='https://link.xbrowsersync.org/www' class='new-tab'>site</a> para mais informações).</p><p>Reserve um momento para ler este guia de ajuda para familiarizar-se com xBrowserSync, usando os links de paginação abaixo ou as setas do teclado para se mover entre as páginas.</p><p>Por favor, note: xBrowserSync atualmente só sincroniza favoritos. A sincronização de dados adicionais do navegador será adicionada em versões futuras, verifique o roteiro de desenvolvimento <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'></a> para ver o que é planejado. <h4></p>",
-        "android": "<h4>Bem-vindo ao xBrowserSync!</h4><p>xBrowserSync é uma alternativa gratuita e de código aberto para os serviços de sincronização do navegador oferecidos pelo Google, Mozilla, Opera e outros, que respeitam a sua privacidade e lhe dão total anonimato (confira o <a href='https://link.xbrowsersync.org/www' class='new-tab'>site</a> para mais informações).</p><p>Reserve um momento para ler este guia de ajuda para se familiarizar com xBrowserSync, usando os links de paginação abaixo ou as setas do teclado para se mover entre páginas.</p><p>Por favor, note: xBrowserSync atualmente apenas sincroniza favoritos. A sincronização de dados adicionais do navegador será adicionada em versões futuras, confira o roteiro de desenvolvimento <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'></a> para ver o que é planejado.</p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -635,7 +635,7 @@
         },
         "Content": {
           "key": "View_Login_GetSyncId_Content",
-          "default": "Faça o download da extensão de navegador para desktop xBrowserSync e crie uma nova sincronização para acessar seus favoritos aqui."
+          "default": "Faça o download da extensão de navegador para desktop CryptoSync e crie uma nova sincronização para acessar seus favoritos aqui."
         }
       },
       "Password": {
@@ -667,7 +667,7 @@
         },
         "Content": {
           "key": "View_Login_Scan_Content",
-          "default": "Abra o xBrowserSync no seu navegador desktop, vá para o painel de configurações e clique no seu ID de sincronização para exibir um código QR que você pode escanear aqui."
+          "default": "Abra o CryptoSync no seu navegador desktop, vá para o painel de configurações e clique no seu ID de sincronização para exibir um código QR que você pode escanear aqui."
         },
         "ScanCode": {
           "key": "View_Login_Scan_ScanCode",
@@ -706,11 +706,11 @@
         "Update": {
           "Label": {
             "key": "View_Login_Service_Update_Label",
-            "default": "URL de serviço xBrowserSync"
+            "default": "URL de serviço CryptoSync"
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "Digite a URL de um serviço alternativo xBrowserSync. Navegue pela lista de serviços públicos xBrowserSync <a href='https://link.xbrowsersync.org/service-list' class='new-tab'>aqui</a>."
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -722,7 +722,7 @@
           },
           "InvalidService": {
             "key": "View_Login_Service_Update_InvalidService",
-            "default": "Não é um serviço válido do xBrowserSync"
+            "default": "Não é um serviço válido do CryptoSync"
           },
           "InvalidUrl": {
             "key": "View_Login_Service_Update_InvalidUrl",
@@ -739,7 +739,7 @@
         },
         "Warning": {
           "key": "View_Login_Service_Warning",
-          "default": "<strong>Importante:</strong> os serviços xBrowserSync são executados de forma independente por voluntários. O administrador do serviço não assume responsabilidade por seus dados, então lembre-se de fazer backup regularmente."
+          "default": "<strong>Important:</strong> Whoever runs your sync service takes no responsibility for your data, so please remember to back up regularly."
         }
       },
       "Sync": {
@@ -750,7 +750,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_Confirm_Content",
-            "default": "xBrowserSync irá apagar todos os dados locais dos favoritos antes de restaurar os favoritos sincronizados. OK para continuar?"
+            "default": "CryptoSync irá apagar todos os dados locais dos favoritos antes de restaurar os favoritos sincronizados. OK para continuar?"
           }
         },
         "DisableOthers": {
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "A sincronização dos dados do seu navegador com o xBrowserSync enquanto outras ferramentas de sincronização de favoritos (como o <a href='https://link.xbrowsersync.org/chrome-sync' class='new-tab'>Google Chrome Sync</a>) estão ativas pode causar duplicação e possivelmente corrompidos. Por favor, desative-os antes de continuar.",
-            "brave": "A sincronização dos dados do seu navegador com o xBrowserSync enquanto outras ferramentas de sincronização de favoritos (como <a href='https://link.xbrowsersync.org/brave-sync' class='new-tab'>Brave Sync</a>) estiverem ativas pode causar duplicação e possivelmente pode corromper os dados. Por favor, desative-os antes de continuar.",
-            "edge": "A sincronização dos dados do seu navegador com o xBrowserSync enquanto outras ferramentas de sincronização de favoritos (como <a href='https://link.xbrowsersync.org/edge-sync' class='new-tab'>o Microsoft Edge Sync</a>) estiverem ativas pode causar duplicação e possivelmente pode corromper os dados. Por favor, desative-os antes de continuar.",
-            "firefox": "A sincronização dos dados do seu navegador com o xBrowserSync enquanto outras ferramentas de sincronização de favoritos (como o <a href='https://link.xbrowsersync.org/firefox-sync' class='new-tab'>Firefox Sync</a>) estão ativas pode causar duplicação e possivelmente corrompidos. Por favor, desative-os antes de continuar."
+            "default": "A sincronização dos dados do seu navegador com o CryptoSync enquanto outras ferramentas de sincronização de favoritos (como o <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) estão ativas pode causar duplicação e possivelmente corrompidos. Por favor, desative-os antes de continuar.",
+            "brave": "A sincronização dos dados do seu navegador com o CryptoSync enquanto outras ferramentas de sincronização de favoritos (como <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) estiverem ativas pode causar duplicação e possivelmente pode corromper os dados. Por favor, desative-os antes de continuar.",
+            "edge": "A sincronização dos dados do seu navegador com o CryptoSync enquanto outras ferramentas de sincronização de favoritos (como <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>o Microsoft Edge Sync</a>) estiverem ativas pode causar duplicação e possivelmente pode corromper os dados. Por favor, desative-os antes de continuar.",
+            "firefox": "A sincronização dos dados do seu navegador com o CryptoSync enquanto outras ferramentas de sincronização de favoritos (como o <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) estão ativas pode causar duplicação e possivelmente corrompidos. Por favor, desative-os antes de continuar."
           }
         },
         "Enable": {
@@ -781,7 +781,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeReady_Content",
-            "default": "<p>Este ID de sincronização deve ser atualizado para sincronizar com esta versão do xBrowserSync. Após a atualização, você não poderá sincronizar com versões anteriores do xBrowserSync.</p><p>Certifique-se de ter atualizado o xBrowserSync em todos os dispositivos sincronizados antes de continuar. Pronto para prosseguir?</p>"
+            "default": "<p>Este ID de sincronização deve ser atualizado para sincronizar com esta versão do CryptoSync. Após a atualização, você não poderá sincronizar com versões anteriores do CryptoSync.</p><p>Certifique-se de ter atualizado o CryptoSync em todos os dispositivos sincronizados antes de continuar. Pronto para prosseguir?</p>"
           }
         },
         "UpgradeRequired": {
@@ -791,7 +791,7 @@
           },
           "Content": {
             "key": "View_Login_Sync_UpgradeRequired_Content",
-            "default": "<p>Sua sincronização deve ser atualizada antes de ser sincronizada com esta versão do xBrowserSync.</p><p>Use a extensão de navegador xBrowserSync desktop para atualizar sua sincronização e então tente sincronizar novamente aqui.</p>"
+            "default": "<p>Sua sincronização deve ser atualizada antes de ser sincronizada com esta versão do CryptoSync.</p><p>Use a extensão de navegador CryptoSync desktop para atualizar sua sincronização e então tente sincronizar novamente aqui.</p>"
           }
         }
       },
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p>xBrowserSync enriquece automaticamente os favoritos adicionados usando o botão Adicionar Favorito do navegador com os metadados disponíveis. Para ativar isso, o xBrowserSync <a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>requer permissões adicionais</a> para poder ler os dados dos sites visitados.</p><p>indique se solicitado se você quer conceder estas permissões Como alternativa, você pode adicionar ou remover permissões a qualquer momento no painel de Configurações.</p>"
+        "default": "<p>CryptoSync enriquece automaticamente os favoritos adicionados usando o botão Adicionar Favorito do navegador com os metadados disponíveis. Para ativar isso, o CryptoSync <a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>requer permissões adicionais</a> para poder ler os dados dos sites visitados.</p><p>indique se solicitado se você quer conceder estas permissões Como alternativa, você pode adicionar ou remover permissões a qualquer momento no painel de Configurações.</p>"
       }
     },
     "Scan": {
@@ -1045,13 +1045,13 @@
           },
           "Invalid": {
             "key": "View_Settings_BackupRestore_Restore_Invalid",
-            "default": "Dados de backup xBrowserSync inválidos"
+            "default": "Dados de backup CryptoSync inválidos"
           }
         },
         "Reset": {
           "Confirm": {
             "key": "View_Settings_BackupRestore_Reset_Confirm",
-            "default": "<p>Se você continuar, qualquer sincronização ativa será desativada e seus dados locais serão revertidos para seu estado em no {date}, data em que o xBrowserSync foi instalado.</p><p>Deseja prosseguir?</p>"
+            "default": "<p>Se você continuar, qualquer sincronização ativa será desativada e seus dados locais serão revertidos para seu estado em no {date}, data em que o CryptoSync foi instalado.</p><p>Deseja prosseguir?</p>"
           },
           "Button": {
             "key": "View_Settings_BackupRestore_Reset_Button",
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "Necessário para adicionar automaticamente metadados aos favoritos ao usar o botão \"Adicionar marcador nesta página\" do navegador (<a href='https://link.xbrowsersync.org/optional-perms-faq' class='new-tab'>mais informações</a>)."
+            "default": "Necessário para adicionar automaticamente metadados aos favoritos ao usar o botão \"Adicionar marcador nesta página\" do navegador (<a href='https://gitlab.com/torstenalbrecht/apps/cryptosync-app#permissions' class='new-tab'>mais informações</a>)."
           }
         },
         "Remove": {
@@ -1173,7 +1173,7 @@
           },
           "Description": {
             "key": "View_Settings_Prefs_CheckForAppUpdates_Description",
-            "default": "Seja notificado(a) quando uma nova versão do xBrowserSync estiver disponível."
+            "default": "Seja notificado(a) quando uma nova versão do CryptoSync estiver disponível."
           }
         },
         "DarkMode": {
@@ -1218,16 +1218,6 @@
           "Confirmation": {
             "key": "View_Settings_Prefs_SyncToolbar_Confirmation",
             "default": "<p>Ativar essa configuração substituirá os marcadores que estão na barra de ferramentas de favoritos com os seus favoritos sincronizados.</p><p>OK para prosseguir?</p>"
-          }
-        },
-        "Telemetry": {
-          "Label": {
-            "key": "View_Settings_Prefs_Telemetry_Label",
-            "default": "Ativar telemetria"
-          },
-          "Description": {
-            "key": "View_Settings_Prefs_Telemetry_Description",
-            "default": "Ocasionalmente, envie dados técnicos anônimos para ajudar a melhorar o xBrowserSync."
           }
         },
         "Title": {
@@ -1285,7 +1275,7 @@
         "Qr": {
           "Description": {
             "key": "View_Settings_Sync_Qr_Description",
-            "default": "Leia este código QR usando o app xBrowserSync para se conectar aos seus dados sincronizados."
+            "default": "Leia este código QR usando o app CryptoSync para se conectar aos seus dados sincronizados."
           },
           "Show": {
             "key": "View_Settings_Sync_Qr_Show",
@@ -1308,32 +1298,6 @@
       "FileDownloaded": {
         "key": "View_Settings_FileDownloaded",
         "default": "Arquivo salvo em Downloads"
-      },
-      "Support": {
-        "key": "View_Settings_Support",
-        "default": "Apoie xBrowserSync"
-      }
-    },
-    "Support": {
-      "Title": {
-        "key": "View_Support_Title",
-        "default": "Apoie xBrowserSync!"
-      },
-      "Content": {
-        "key": "View_Support_Content",
-        "default": "<p>Queremos fazer o xBrowserSync a ferramenta de sincronização do navegador número um, mas ainda há muito a fazer:</p><ul><li>Adicionar sincronização de abas e histórico do navegador</li><li>Suportar todos os principais navegadores desktop</li><li>Traduzir para outras línguas</li><li>e <a href='https://link.xbrowsersync.org/roadmap' class='new-tab'>muito mais</a>!</li></ul><p>Somente com seu apoio, podemos continuar a melhorar o xBrowserSync e garantir que ele permaneça eficaz na proteção da privacidade on-line e no aprimoramento da produtividade.</p>"
-      },
-      "Cryptos": {
-        "key": "View_Support_Cryptos",
-        "default": "Cryptos"
-      },
-      "Liberapay": {
-        "key": "View_Support_Liberapay",
-        "default": "Liberapay"
-      },
-      "Patreon": {
-        "key": "View_Support_Patreon",
-        "default": "Patreon"
       }
     },
     "SyncRemoved": {
@@ -1346,16 +1310,6 @@
         "default": "<p>Sua sincronização não foi encontrada e pode ter sido removida devido a inatividade.</p><p>É preciso criar uma nova sincronização, mas primeiro clique no botão abaixo para baixar um backup dos seus dados sincronizados que você pode então restaurar para a sua nova sincronização.</p>"
       }
     },
-    "TelemetryCheck": {
-      "Title": {
-        "key": "View_TelemetryCheck_Title",
-        "default": "Enviar telemetria anônima?"
-      },
-      "Content": {
-        "key": "View_TelemetryCheck_Content",
-        "default": "<p>xBrowserSync é diferente dos aplicativos tradicionais, pois é uma ferramenta totalmente anônima e que prioriza a privacidade. Manter essa ferramenta é um desafio, pois não temos acesso aos dados do usuário para ajudar a determinar a melhor forma de implantar nossos recursos limitados. Portanto, solicitamos sua permissão para enviar ocasionalmente dados técnicos anônimos para nos ajudar a melhorar o xBrowserSync.</p><p>Esses dados de telemetria não incluem dados pessoais ou de identificação, nem incluem seus dados de sincronização criptografados e nunca são compartilhado com terceiros (você pode ativar ou desativar a qualquer momento no painel Configurações).</p>"
-      }
-    },
     "Updated": {
       "Title": {
         "key": "View_Updated_Title",
@@ -1363,7 +1317,7 @@
       },
       "Content": {
         "key": "View_Updated_Content",
-        "default": "xBrowserSync foi atualizado com os recursos e correções mais recentes. Para mais detalhes sobre as mudanças contidas nesta versão, confira as notas de lançamento."
+        "default": "CryptoSync foi atualizado com os recursos e correções mais recentes. Para mais detalhes sobre as mudanças contidas nesta versão, confira as notas de lançamento."
       }
     },
     "Working": {

@@ -1,85 +1,153 @@
-# xBrowserSync
+<p align="center"><img src="res/branding/icon.svg" width="128" alt="CryptoSync icon"></p>
 
-## Desktop browser web extensions and Android app
+# CryptoSync
 
-[![Latest release](https://img.shields.io/github/release/xbrowsersync/app.svg)](https://github.com/xbrowsersync/app/blob/master/LICENSE.md) [![GitHub license](https://img.shields.io/github/license/xbrowsersync/app.svg)](https://github.com/xbrowsersync/app/releases/latest) [![build](https://github.com/xbrowsersync/app/actions/workflows/build.yml/badge.svg)](https://github.com/xbrowsersync/app/actions/workflows/build.yml) [![Coverage Status](https://coveralls.io/repos/github/xbrowsersync/app/badge.svg?branch=master)](https://coveralls.io/github/xbrowsersync/app?branch=master) [![Crowdin](https://badges.crowdin.net/xbrowsersync-app/localized.svg)](https://crowdin.com/project/xbrowsersync-app) ![Dependencies](https://img.shields.io/depfu/xbrowsersync/app) [![Liberapay patrons](http://img.shields.io/liberapay/patrons/xbrowsersync.svg?logo=liberapay)](https://liberapay.com/xbrowsersync/donate)
+**End-to-end encrypted bookmark sync for Chrome, Edge, Brave, Firefox and Android – with your own server.**
 
-[![GitHub forks](https://img.shields.io/github/forks/xbrowsersync/app.svg?style=social&label=Fork)](https://github.com/xbrowsersync/app/fork)
-[![GitHub stars](https://img.shields.io/github/stars/xbrowsersync/app.svg?style=social&label=Star)](https://github.com/xbrowsersync/app)
+CryptoSync syncs your bookmarks between your desktop browsers and lets you access them on Android. Your data is encrypted on your device before it leaves it (AES-GCM, key derived from your password with PBKDF2). The sync service only ever stores ciphertext, so nobody but you can read your bookmarks – not even whoever runs the service.
 
-xBrowserSync is a free tool for syncing browser data between different browsers and devices, built for privacy and anonymity. For full details, see [www.xbrowsersync.org](https://www.xbrowsersync.org/).
+CryptoSync is a maintained fork of [xBrowserSync](https://github.com/xbrowsersync/app). See [Changes from xBrowserSync](#changes-from-xbrowsersync).
 
-This repository contains the source code for the browser web extensions and Android mobile app used for syncing to an xBrowserSync service. You can get the official releases of the xBrowserSync clients from the various app stores, but if you’d like to build from source you can do so here.
+- **Server:** [cryptosync-api](https://gitlab.com/torstenalbrecht/apps/cryptosync-api) (Node.js + MongoDB, Docker Compose)
+- **Downloads:** [Releases](https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases)
+- **Issues:** [Issue tracker](https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/issues)
 
-## Prerequisites
+## Features
 
-- NPM. It’s bundled with [Node.js](https://nodejs.org/) so [download and install it](https://nodejs.org/en/download/) for your platform.
+- Sync bookmarks between Chromium-based browsers (Manifest V3) and Firefox, and access them on Android.
+- End-to-end encryption; no account and no personal data required.
+- Sync to your own server or one you trust – there is no public default service.
+- Works with your browser's native bookmarks (bookmarks bar, bookmark manager).
+- Search, edit and share bookmarks; add descriptions and tags; automatic page metadata.
+- Back up and restore your data.
+- No telemetry, no analytics.
 
-## Installation
+## Platforms
 
-CD into the source directory and install the package and dependencies using NPM:
+| Platform | Package | Notes |
+| --- | --- | --- |
+| Chrome, Edge, Brave and other Chromium browsers | `cryptosync_<version>_chromium.zip` | Manifest V3 |
+| Firefox 140 or later | `cryptosync_<version>_firefox.xpi` | Manifest V2 |
+| Android | `cryptosync_<version>_android.apk` | Cordova |
 
-    $ npm install
+## Getting started
 
-### Android
+1. **Run a sync service.** Set up [cryptosync-api](https://gitlab.com/torstenalbrecht/apps/cryptosync-api) (Docker Compose, a few minutes) or use a service run by someone you trust. Services compatible with the xBrowserSync API work as well.
+2. **Install the extension.**
+   - Chromium: download the `.zip` from the releases, unzip it, open `chrome://extensions`, enable *Developer mode* and choose *Load unpacked*.
+   - Firefox: install the `.xpi` (it has to be signed by Mozilla for release versions of Firefox).
+3. **Connect.** Open CryptoSync, enter your service URL, choose a strong encryption password and click *Sync*. Keep your password safe: it cannot be recovered.
+4. **Other devices.** In the settings of a synced browser, click your sync ID to show a QR code. Scan it with the Android app, or enter the sync ID and password in another browser.
 
-You must follow the Cordova Android [installation guide](https://cordova.apache.org/docs/en/latest/guide/platforms/android/index.html) in order to develop xBrowserSync for Android. Once that's done, run the following commands in the xBrowserSync source directory:
+## Permissions
 
-    $ npm install -g cordova@11.0.0
-    $ cd ./res/android
-    $ cordova prepare
+| Permission | Why |
+| --- | --- |
+| Bookmarks | Read and update your bookmarks to sync them. |
+| Storage, unlimited storage | Keep settings, sync state and the local cache. |
+| Alarms | Check for remote changes periodically. |
+| Notifications | Tell you when a sync fails or an update is available. |
+| Downloads | Save backups to a file. |
+| Tabs, active tab | Read the title and description of the current page when you add a bookmark. |
+| Scripting, offscreen (Chromium only) | Read page metadata and run the sync engine in the background under Manifest V3. |
+| **Optional:** access to all websites | Lets CryptoSync add metadata (title, description, tags) to bookmarks you create with the browser's own *Bookmark this page* button. Without it, CryptoSync can only read metadata of the current tab when you use the extension itself. You can grant or revoke it at any time in the settings. |
+
+Nothing is sent anywhere except your encrypted bookmarks to the sync service you configured. In Firefox this is declared as the `bookmarksInfo` data collection permission.
+
+## Disable other sync tools
+
+Do not run CryptoSync together with another bookmark sync (such as the browser's own sync) – both would apply changes and you can end up with duplicated or damaged bookmarks. Before you enable CryptoSync, turn off bookmark sync in your browser:
+
+- **Chrome:** Settings → *You and Google* → *Sync and Google services* → *Manage what you sync* → turn off *Bookmarks*.
+- **Edge:** Settings → *Profiles* → *Sync* → turn off *Favorites*.
+- **Brave:** Settings → *Sync* → *Manage your synced devices* → turn off *Bookmarks*.
+- **Firefox:** Settings → *Sync* → *Change* → untick *Bookmarks*.
+
+Menu names differ slightly between browser versions.
+
+## FAQ
+
+**Can the operator of the sync service read my bookmarks?**
+No. Bookmarks are compressed and encrypted in the extension before they are sent. The service stores the ciphertext, the sync ID, the client version and timestamps. To limit how many new syncs one client can create per day, it also logs the IP address of each new sync; this log is cleared daily (`dailyNewSyncsLimit`, see the API documentation).
+
+**What happens if I forget my password?**
+Your data cannot be decrypted without it – there is no recovery. Take regular backups (Settings → Back up).
+
+**Does CryptoSync work with existing xBrowserSync servers and backups?**
+Yes. CryptoSync speaks the xBrowserSync API (v1.1.9 and later) and reads xBrowserSync backup files.
+
+**Where do I set a default service for my users?**
+Build the extension with `CRYPTOSYNC_DEFAULT_SERVICE_URL` set (see [Building](#building)). Without it, users are asked for their service URL on first start.
+
+**Does CryptoSync collect any data?**
+No. The telemetry of the original project has been removed completely. The only network requests go to your sync service and, if *Check for updates* is enabled, to the GitLab releases API of this project.
 
 ## Building
 
-Run a debug build for the given platform:
+Requirements: Node.js 22.12 or later.
 
-    $ npm run build:[platform]
+```bash
+npm ci
+npm run build:chromium        # or build:firefox, build:android
+npm run package:chromium      # creates dist/cryptosync_<version>_chromium.zip
+```
 
-or
+Development builds and watch mode: `npm run build:chromium:dev`, `npm run watch:chromium` (same for `firefox` and `android`).
 
-    $ npm run watch:[platform]
+To ship a build with a preconfigured sync service:
 
-Replace [platform] with the name of the platform to build. The app code will be output to the 'build/[platform]' folder. Available platforms:
+```bash
+CRYPTOSYNC_DEFAULT_SERVICE_URL=https://sync.example.org npm run package:chromium
+```
 
-- android
-- chromium
-- firefox
+Load the build in Chromium via `chrome://extensions` → *Load unpacked* → `build/chromium`, or in Firefox with [web-ext](https://github.com/mozilla/web-ext): `cd build/firefox && web-ext run`.
 
-### Debugging in Chrome
+### Android
 
-Once you have built xBrowserSync for Chromium, browse to `chrome://extensions`, enable Developer mode, click "Load unpacked" and browse to `build/chromium` within the xBrowserSync source directory.
+Follow the [Cordova Android setup guide](https://cordova.apache.org/docs/en/latest/guide/platforms/android/), then:
 
-Note: We recommend creating a new Chrome profile for testing so you do not affect your actual profile data.
+```bash
+npm install -g cordova@11.0.0
+cd res/android && cordova prepare && cd ../..
+npm run build:android
+```
 
-### Debugging in Firefox
+Release APKs are signed with your own key: put your keystore at `res/android/cryptosync.keystore` (it is ignored by Git), then run
 
-Use the [web-ext](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Getting_started_with_web-ext) tool for testing xBrowserSync in Firefox. Once that is installed and you have built xBrowserSync for Firefox, CD into `build/firefox` within the xBrowserSync source directory and run the following command:
+```bash
+SIGNING_ALIAS=… SIGNING_PASSWORD=… SIGNING_STORE_PASSWORD=… npm run package:android
+```
 
-    $ web-ext run --verbose
+### Icons
 
-Firefox will open using a temporary profile and the xBrowserSync extension will be installed from the built source.
+All icons (extension, toolbar status icons, Android launcher and splash, store icon) are generated from one definition:
 
-### Debugging in Android
+```bash
+python3 res/branding/generate-icons.py   # requires rsvg-convert (librsvg)
+```
 
-After building, in order to run the app you'll need to execute the relevant [cordova cli](https://cordova.apache.org/docs/en/latest/reference/cordova-cli/index.html) commands. For example, to run the app on a connected device, CD into `build/android` within the xBrowserSync source directory and run the following commands:
+### Quality checks
 
-    $ cordova build android
-    $ cordova run android --device
+```bash
+npm run typecheck
+npm run lint
+npm test
+```
 
-Make sure to run the `cordova build` command at least once after running a fresh build so that required gradle files are copied (`cordova run` alone does not copy these files).
+## Changes from xBrowserSync
 
-## Packaging
+CryptoSync is based on [xBrowserSync app](https://github.com/xbrowsersync/app) (last upstream commit March 2026). Modified by Torsten Albrecht, December 2026:
 
-Run a release build and then package for the given platform:
+- **Renamed** to CryptoSync with a new icon; new extension, add-on and Android app IDs.
+- **Chromium extension migrated to Manifest V3** (service worker + offscreen document), so it runs in current Chrome, Edge and Brave again.
+- **Telemetry removed** completely, as well as donation links and the update check against the upstream project.
+- **No default public service:** the service URL is entered on first start or set at build time.
+- **Dependencies updated** to current versions (TypeScript 6, Jest 30, ESLint 10, webpack-cli 7, marked 18, zxcvbn-ts 4 and more), Node.js 22.
+- Links point to this project's repository; GitLab CI instead of GitHub Actions; upstream signing key and store graphics removed.
+- Fixes: password strength check after the zxcvbn-ts update, font preloading.
 
-    $ npm run package:[platform]
+The full history of the original project is preserved in this repository.
 
-Replace [platform] with the name of the platform to build. The package will be output to the 'dist' folder.
+## License
 
-## Issues
-
-If you’ve found a bug or wish to request a new feature, please submit it [here](https://github.com/xbrowsersync/app/issues/).
-
-## Translation
-
-If you would like to help with translating xBrowserSync into another language, please read the [Translations](https://github.com/xbrowsersync/app/wiki/Translations) wiki page to get started.
+[GPL-3.0](LICENSE.md). CryptoSync is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License version 3. The original xBrowserSync code is © the xBrowserSync contributors; changes since the fork are © Torsten Albrecht. CryptoSync is not affiliated with or endorsed by the xBrowserSync project.

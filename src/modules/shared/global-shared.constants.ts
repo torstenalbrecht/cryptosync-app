@@ -26,12 +26,13 @@ export default {
   QrCode: {
     Delimiter: '|$$|'
   },
-  ReleaseNotesUrlStem: 'https://github.com/xbrowsersync/app/releases/tag/v',
-  ReleaseLatestUrl: 'https://api.github.com/repos/xbrowsersync/app/releases/latest',
-  TelemetryUrl: 'https://telemetry.xbrowsersync.org/submit',
-  Title: 'xBrowserSync',
+  ReleaseNotesUrlStem: 'https://gitlab.com/torstenalbrecht/apps/cryptosync-app/-/releases/v',
+  ReleaseLatestUrl:
+    'https://gitlab.com/api/v4/projects/torstenalbrecht%2Fapps%2Fcryptosync-app/releases/permalink/latest',
+  Title: 'CryptoSync',
   URL: {
-    DefaultServiceUrl: 'https://api.xbrowsersync.org',
+    // Set at build time via CRYPTOSYNC_DEFAULT_SERVICE_URL; empty means the user enters their own service
+    DefaultServiceUrl: process.env.CRYPTOSYNC_DEFAULT_SERVICE_URL ?? '',
     HttpRegex: '^https?://\\w+',
     ProtocolRegex: '^[\\w-]+:',
     ValidUrlRegex:

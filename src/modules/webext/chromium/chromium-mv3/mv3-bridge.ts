@@ -1,7 +1,7 @@
 /**
  * Manifest V3 bridge protocol (Chromium only).
  *
- * In MV3 the extension background is a service worker without a DOM, but the xBrowserSync
+ * In MV3 the extension background is a service worker without a DOM, but the CryptoSync
  * background is an AngularJS app that needs one. It therefore runs in an offscreen document
  * (background.html). Offscreen documents only have access to chrome.runtime, so every other
  * extension API call is forwarded to the service worker ("call"), and extension events the

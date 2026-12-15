@@ -8,8 +8,8 @@ const pathToApk = path.resolve(
   '../build/android/platforms/android/app/build/outputs/apk/release/app-release.apk'
 );
 const outputDir = path.resolve(__dirname, '../dist');
-const outputFilePath = `${outputDir}/xbrowsersync_${version}_android.apk`;
-const pathToKeyStore = path.resolve(__dirname, '../build/android/xbrowsersync.keystore');
+const outputFilePath = `${outputDir}/cryptosync_${version}_android.apk`;
+const pathToKeyStore = path.resolve(__dirname, '../build/android/cryptosync.keystore');
 const signingAlias = process.env.SIGNING_ALIAS;
 const signingPassword = process.env.SIGNING_PASSWORD;
 const signingStorePassword = process.env.SIGNING_STORE_PASSWORD;
