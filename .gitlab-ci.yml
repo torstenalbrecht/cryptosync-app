@@ -37,6 +37,63 @@ package:chromium:
   script:
     - npm run package:chromium
 
+# Android APK (Cordova). Runs on version tags; on the default branch it can be started manually.
+# Needs the signing CI/CD variables ANDROID_KEYSTORE (type File), SIGNING_ALIAS, SIGNING_PASSWORD,
+# SIGNING_STORE_PASSWORD (see README, "Android release signing").
+package:android:
+  extends: .package
+  variables:
+    ANDROID_HOME: $CI_PROJECT_DIR/.android-sdk
+    ANDROID_SDK_ROOT: $CI_PROJECT_DIR/.android-sdk
+    GRADLE_USER_HOME: $CI_PROJECT_DIR/.gradle
+    GRADLE_VERSION: "8.7"
+    ANDROID_CMDLINE_TOOLS: "11076708"
+  cache:
+    - key:
+        files: [package-lock.json]
+      paths: [.npm/]
+    - key: android-sdk-34-gradle-8.7
+      paths: [.android-sdk/, .gradle/dist/, .gradle/caches/, .gradle/wrapper/]
+  rules:
+    - if: $CI_COMMIT_TAG =~ /^v\d+\.\d+\.\d+$/
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+      when: manual
+      allow_failure: true
+  before_script:
+    - |
+      for v in ANDROID_KEYSTORE SIGNING_ALIAS SIGNING_PASSWORD SIGNING_STORE_PASSWORD; do
+        if [ -z "$(printenv $v)" ]; then
+          echo "CI/CD variable $v is missing or not available on this ref (protected variables need a protected branch/tag). See README, 'Android release signing'."
+          exit 1
+        fi
+      done
+    - apt-get update -qq && apt-get install -y -qq --no-install-recommends openjdk-17-jdk-headless unzip > /dev/null
+    - export JAVA_HOME="$(dirname "$(dirname "$(readlink -f "$(command -v javac)")")")"
+    - |
+      if [ ! -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" ]; then
+        rm -rf "$ANDROID_HOME/cmdline-tools" && mkdir -p "$ANDROID_HOME/cmdline-tools"
+        curl -fsSL -o /tmp/cmdline-tools.zip "https://dl.google.com/android/repository/commandlinetools-linux-${ANDROID_CMDLINE_TOOLS}_latest.zip"
+        unzip -q /tmp/cmdline-tools.zip -d "$ANDROID_HOME/cmdline-tools"
+        mv "$ANDROID_HOME/cmdline-tools/cmdline-tools" "$ANDROID_HOME/cmdline-tools/latest"
+      fi
+    - export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
+    - yes | sdkmanager --licenses > /dev/null || true
+    - sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0" > /dev/null
+    - |
+      if [ ! -x "$GRADLE_USER_HOME/dist/gradle-$GRADLE_VERSION/bin/gradle" ]; then
+        mkdir -p "$GRADLE_USER_HOME/dist"
+        curl -fsSL -o /tmp/gradle.zip "https://services.gradle.org/distributions/gradle-$GRADLE_VERSION-bin.zip"
+        unzip -q /tmp/gradle.zip -d "$GRADLE_USER_HOME/dist"
+      fi
+    - export PATH="$GRADLE_USER_HOME/dist/gradle-$GRADLE_VERSION/bin:$PATH"
+    - npm ci --cache .npm --prefer-offline --no-audit --no-fund
+    - npm install -g --cache .npm cordova@12
+  script:
+    - cp "$ANDROID_KEYSTORE" res/android/cryptosync.keystore
+    - (cd res/android && cordova prepare android)
+    - npm run package:android
+    - ls -l dist/
+
 # Project website (website/): container image in this project's Container Registry,
 # deployed behind Cloudflare Tunnel (see website/README.md)
 website:image:
@@ -64,7 +121,7 @@ website:image:
 release:
   stage: release
   image: python:3.12-alpine
-  needs: [package:chromium, package:firefox]
+  needs: [package:chromium, package:firefox, package:android]
   cache: []
   before_script: []
   rules:

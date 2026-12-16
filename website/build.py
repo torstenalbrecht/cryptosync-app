@@ -78,6 +78,7 @@ def values_for(lang, path):
         # Stable links to the newest release's packages (created by scripts/gitlab-release.py)
         dl_chromium=f"{config['app_repo']}/-/releases/permalink/latest/downloads/cryptosync_chromium.zip",
         dl_firefox=f"{config['app_repo']}/-/releases/permalink/latest/downloads/cryptosync_firefox.xpi",
+        dl_android=f"{config['app_repo']}/-/releases/permalink/latest/downloads/cryptosync_android.apk",
         legal_links=legal_links(t, home),
         contact_name=html.escape(config.get('contact_name', '')),
         # Optional e-mail contact: rendered only if support_email is set in config.json
