@@ -37,21 +37,22 @@ package:chromium:
   script:
     - npm run package:chromium
 
-# Project website (website/) on GitLab Pages; set the custom domain under Deploy > Pages
-pages:
+# Project website (website/): container image in this project's Container Registry,
+# deployed behind Cloudflare Tunnel (see website/README.md)
+website:image:
   stage: deploy
-  image: python:3.12-alpine
+  image: docker:27
+  services: [docker:27-dind]
   needs: []
   cache: []
   before_script: []
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
-      changes: [website/**/*, res/branding/**/*]
+      changes: [website/**/*, res/branding/**/*, .dockerignore]
   script:
-    - python3 website/build.py
-    - mv website/public public
-  artifacts:
-    paths: [public]
+    - docker login -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD" "$CI_REGISTRY"
+    - docker build -f website/Dockerfile -t "$CI_REGISTRY_IMAGE/website:latest" -t "$CI_REGISTRY_IMAGE/website:$CI_COMMIT_SHORT_SHA" .
+    - docker push --all-tags "$CI_REGISTRY_IMAGE/website"
 
 # On version tags (vX.Y.Z): upload the packages permanently to the Package Registry and create the
 # GitLab release with the CHANGELOG section of this version (scripts/gitlab-release.py)

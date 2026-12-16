@@ -1,0 +1,6 @@
+# Only the website image is built from this repository (website/Dockerfile)
+*
+!website/
+website/public/
+!res/branding/icon.svg
+!res/android/res/android/mipmap-xxxhdpi/ic_launcher.png

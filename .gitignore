@@ -11,3 +11,4 @@ PACKAGE_VERSION
 
 # Generated website (built by website/build.py, deployed by the pages CI job)
 website/public/
+__pycache__/

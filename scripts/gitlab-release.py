@@ -83,6 +83,9 @@ def main():
         file_name = f'cryptosync_{version}_{platform}{ext}'
         package_url = f'{api}/projects/{project}/packages/generic/cryptosync/{version}/{file_name}'
         status, body = request('PUT', package_url, token, pathlib.Path(files[0]).read_bytes(), 'application/octet-stream')
+        if status == 403:
+            sys.exit(f'Upload of {file_name} was refused (403). Enable the package registry: '
+                     'Settings > General > Visibility, project features, permissions > Package registry')
         if status not in (200, 201):
             sys.exit(f'Upload of {file_name} failed ({status}): {body}')
         print(f'Uploaded {file_name}')

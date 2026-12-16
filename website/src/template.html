@@ -311,14 +311,6 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   </div>
 </footer>
 
-<script>
-{
-  const b = document.getElementById('copy');
-  b?.addEventListener('click', async () => {
-    const text = document.getElementById('cmd').innerText.replace(/\s+#.*$/gm, '');
-    try { await navigator.clipboard.writeText(text); const t = b.textContent; b.textContent = b.dataset.done; setTimeout(() => (b.textContent = t), 1600); } catch {}
-  });
-}
-</script>
+<script src="{{root}}copy.js" defer></script>
 </body>
 </html>
