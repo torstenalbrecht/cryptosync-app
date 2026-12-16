@@ -6,7 +6,8 @@
    unlike job artifacts).
 3. Creates the GitLab release with the CHANGELOG section of this version and download links.
    Stable links to the latest release:
-   <project>/-/releases/permalink/latest/downloads/cryptosync_chromium.zip (and _firefox.xpi).
+   <project>/-/releases/permalink/latest/downloads/cryptosync_chromium.zip (and _firefox.xpi, _android.apk).
+   If the release already exists, missing download links are added to it.
 
 Uses only the Python standard library and the CI job token.
 """
@@ -25,8 +26,13 @@ PLATFORMS = {
     # platform: (glob in dist/, stable asset name)
     'chromium': ('dist/cryptosync_*_chromium.zip', 'cryptosync_chromium.zip'),
     'firefox': ('dist/cryptosync_*_firefox.xpi', 'cryptosync_firefox.xpi'),
+    'android': ('dist/cryptosync_*_android.apk', 'cryptosync_android.apk'),
 }
-LABELS = {'chromium': 'Chrome, Edge, Brave (Manifest V3)', 'firefox': 'Firefox 140+'}
+LABELS = {
+    'chromium': 'Chrome, Edge, Brave (Manifest V3)',
+    'firefox': 'Firefox 140+',
+    'android': 'Android 8+ (APK)',
+}
 
 
 def env(name):
@@ -105,7 +111,16 @@ def main():
     }
     status, body = request('POST', f'{api}/projects/{project}/releases', token, json.dumps(release).encode(), 'application/json')
     if status == 409:
-        print(f'Release {tag} already exists; packages were updated, release left unchanged')
+        # Release exists (e.g. job retried after adding a platform): add the links it is missing
+        links_url = f'{api}/projects/{project}/releases/{tag}/assets/links'
+        for link in links:
+            status, body = request('POST', links_url, token, json.dumps(link).encode(), 'application/json')
+            if status in (200, 201):
+                print(f"Added link {link['name']} to existing release {tag}")
+            elif status == 400 and 'taken' in str(body):
+                print(f"Release {tag} already has {link['direct_asset_path']}")
+            else:
+                sys.exit(f"Adding link {link['name']} failed ({status}): {body}")
         return
     if status not in (200, 201):
         sys.exit(f'Creating release {tag} failed ({status}): {body}')

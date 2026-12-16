@@ -133,6 +133,27 @@ The tag pipeline builds the packages, uploads them to the project's Package Regi
 
 - `https://gitlab.com/powertothepeople/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_chromium.zip`
 - `https://gitlab.com/powertothepeople/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_firefox.xpi`
+- `https://gitlab.com/powertothepeople/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_android.apk`
+
+#### Android release signing
+
+The `package:android` job signs the APK with your own key. Create it once and keep a backup – updates of the installed app must be signed with the same key:
+
+```bash
+keytool -genkeypair -v -keystore cryptosync.keystore -alias cryptosync \
+  -keyalg RSA -keysize 4096 -validity 10000
+```
+
+Then add these CI/CD variables under Settings → CI/CD → Variables, all **protected** (release tags `v*` and `main` must be protected):
+
+| Variable | Type | Value |
+|---|---|---|
+| `ANDROID_KEYSTORE` | File | the keystore file's content (upload or paste) |
+| `SIGNING_ALIAS` | Variable | key alias, e.g. `cryptosync` |
+| `SIGNING_STORE_PASSWORD` | Variable, masked | keystore password |
+| `SIGNING_PASSWORD` | Variable, masked | key password (with a PKCS12 keystore the same as the store password) |
+
+On `main` the job can be started manually to test the build without a release.
 
 ### Website
 
