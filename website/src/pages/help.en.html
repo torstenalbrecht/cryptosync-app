@@ -1,0 +1,65 @@
+    <h1>Help &amp; support</h1>
+    <p class="lead">How to set up CryptoSync, sync your other browsers, and what to do when something goes wrong.</p>
+    <nav class="toc" aria-label="On this page">
+      <ul>
+        <li><a href="#start">Getting started</a></li>
+        <li><a href="#devices">More browsers and devices</a></li>
+        <li><a href="#backup">Backups</a></li>
+        <li><a href="#problems">Troubleshooting</a></li>
+        <li><a href="#contact">Contact and support</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="start">Getting started</h2>
+    <ol>
+      <li><b>Install CryptoSync</b> for your browser. See <a href="{{home}}#platforms">supported platforms and downloads</a>.</li>
+      <li><b>Back up your bookmarks</b> with your browser’s own export function, just in case.</li>
+      <li><b>Turn off other bookmark sync</b> such as Firefox Sync, Chrome Sync or Edge Sync for bookmarks. Two sync tools working on the same bookmarks cause conflicts and duplicates.</li>
+      <li><b>Choose your sync service.</b> CryptoSync has no public default service. Open CryptoSync from the toolbar, enter the URL of your service and click <i>Switch service</i>. Don’t have one yet? <a href="{{home}}#selfhost">Run your own</a>.</li>
+      <li><b>Create a sync</b> by choosing an encryption password. Make it strong and memorable: there is no password reset.</li>
+      <li><b>Note your sync ID.</b> You can see it any time in the Settings panel. You need it, together with your password, on your other browsers.</li>
+    </ol>
+    <div class="callout"><p><b>No recovery.</b> Your password is never sent anywhere, so nobody can reset it for you. If you lose it, your synced data cannot be decrypted. Keep regular backups.</p></div>
+
+    <h2 id="devices">More browsers and devices</h2>
+    <h3>Another browser</h3>
+    <ol>
+      <li>Install CryptoSync and set the <b>same sync service URL</b> as on your first browser.</li>
+      <li>Click <i>Already got a sync ID?</i> and enter your sync ID and encryption password.</li>
+      <li>CryptoSync downloads and decrypts your data and <b>replaces the local bookmarks</b> of this browser with it. Back them up first if you want to keep them.</li>
+    </ol>
+    <p>After that, changes are synced automatically. CryptoSync also checks for updates from your other browsers every fifteen minutes.</p>
+    <h3>Android</h3>
+    <p>In the browser extension, open the Settings panel and click your sync ID to show a QR code. Scan it in the Android app and enter your encryption password.</p>
+
+    <h2 id="backup">Backups</h2>
+    <p>In the Settings panel, use <i>Download backup</i> to save your bookmarks to a file, or turn on automatic backups on a schedule. The file is not encrypted, so store it safely. You can restore it in the same panel. Backups from xBrowserSync can be restored as well.</p>
+
+    <h2 id="problems">Troubleshooting</h2>
+    <dl>
+      <dt>“Invalid credentials”</dt>
+      <dd>Check the sync ID, the password and the service URL. A sync ID only works on the service where it was created.</dd>
+      <dt>“Not a valid CryptoSync service” or “Unable to connect to the service”</dt>
+      <dd>Enter the base URL of the service, starting with <code>https://</code>, without a path. Opening <code>&lt;service URL&gt;/info</code> in the browser should show a short JSON status. If you run the service yourself, check that it is running and reachable from outside.</dd>
+      <dt>“Service not accepting new syncs” or “Daily new sync limit reached”</dt>
+      <dd>The service operator has turned off or limited new syncs. Connect to an existing sync ID, use another service, or, if it is your own service, change its settings.</dd>
+      <dt>“Sync not found”</dt>
+      <dd>The sync no longer exists on this service. It may have been removed after a long time without use, or you are connected to a different service. Create a new sync and restore a backup.</dd>
+      <dt>“Sync data limit exceeded”</dt>
+      <dd>Your bookmarks are larger than the service allows. Delete bookmarks you no longer need or raise the limit on your own service.</dd>
+      <dt>“Sync conflict detected”</dt>
+      <dd>Another browser changed the data at the same time. CryptoSync has refreshed your local bookmarks. Simply make your last change again.</dd>
+      <dt>Firefox: tags have disappeared</dt>
+      <dd>Firefox does not give add-ons access to its own bookmark tags. Existing Firefox tags are lost when syncing, and tags you add in CryptoSync are kept in CryptoSync only.</dd>
+      <dt>Bookmark details are not filled in automatically</dt>
+      <dd>When you add a bookmark with the browser’s own star button, CryptoSync needs the optional permission to read website data. You can grant it in the Settings panel.</dd>
+    </dl>
+
+    <h2 id="contact">Contact and support</h2>
+    <p>CryptoSync is a free open-source project maintained in spare time. Help is given on a best-effort basis.</p>
+    <ul>
+      <li><b>Bugs and feature requests:</b> <a href="{{issues}}">issue tracker on GitLab</a>. Please search existing issues first.</li>
+      {{email_item}}
+    </ul>
+    <p>Helpful details in a report: your browser and its version, the CryptoSync version, the exact error message and the steps that lead to it. <b>Never share your password.</b> Your sync ID is not needed either.</p>
+    <p><b>Security issues:</b> please do not report them publicly. Open a <a href="{{issues}}/new">new issue</a> and tick <i>This issue is confidential</i>, or write an e-mail if an address is listed above.</p>

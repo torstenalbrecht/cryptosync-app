@@ -66,6 +66,12 @@ docker build -f website/Dockerfile -t cryptosync-website .
 docker run --rm -p 8088:8080 cryptosync-website
 ```
 
-### Legal pages
+### Subpages: help and privacy
 
-If the site needs an imprint (Impressum) or privacy policy, set `imprint_url` / `privacy_url` in `config.json`; the links then appear in the footer.
+`/help/` and `/privacy/` (German: `/de/help/`, `/de/privacy/`) are written as HTML fragments in `src/pages/<name>.<lang>.html`. `build.py` wraps them in `src/subpage.html` and reuses the head, navigation and footer of `src/template.html` (everything before `<!-- subpage:start -->` and after `<!-- subpage:end -->`). Titles and meta descriptions are `page_<name>_title` / `page_<name>_meta` in `strings.json`. Placeholders such as `{{issues}}`, `{{home}}` or `{{email_item}}` work in the fragments too.
+
+### Legal pages and contact
+
+- `contact_name` and `support_email` in `config.json` appear on the help and privacy pages. The e-mail address is optional: leave it empty to show only the issue tracker.
+- The footer always links to the privacy policy: the own `/privacy/` page, or `privacy_url` if set.
+- If the site needs an imprint (Impressum), set `imprint_url`; the link then appears in the footer.
