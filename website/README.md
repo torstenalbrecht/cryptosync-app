@@ -49,6 +49,16 @@ The `website:image` CI job builds the image on changes to `website/` on the defa
 
 Update after a new build: `docker compose pull && docker compose up -d`.
 
+### Without the registry: build from a clone
+
+```bash
+git clone https://gitlab.com/powertothepeople/cryptosync-app.git
+cd cryptosync-app/website
+docker compose up -d --build
+```
+
+Update: `git pull && docker compose up -d --build`.
+
 ### Build locally
 
 ```bash
