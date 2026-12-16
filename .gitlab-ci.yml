@@ -50,6 +50,11 @@ website:image:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
       changes: [website/**/*, res/branding/**/*, .dockerignore]
   script:
+    - |
+      if [ -z "$CI_REGISTRY_IMAGE" ]; then
+        echo "Container registry is disabled. Enable it: Settings > General > Visibility, project features, permissions > Container registry"
+        exit 1
+      fi
     - docker login -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD" "$CI_REGISTRY"
     - docker build -f website/Dockerfile -t "$CI_REGISTRY_IMAGE/website:latest" -t "$CI_REGISTRY_IMAGE/website:$CI_COMMIT_SHORT_SHA" .
     - docker push --all-tags "$CI_REGISTRY_IMAGE/website"
