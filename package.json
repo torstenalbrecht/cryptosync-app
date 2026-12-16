@@ -1,7 +1,7 @@
 {
   "name": "cryptosync-app",
   "description": "CryptoSync browser extensions and Android app: end-to-end encrypted bookmark sync (fork of xBrowserSync).",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "author": "Torsten Albrecht",
   "license": "GPL-3.0-only",
   "repository": {

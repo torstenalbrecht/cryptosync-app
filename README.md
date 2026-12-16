@@ -78,7 +78,7 @@ Your data cannot be decrypted without it – there is no recovery. Take regular 
 Yes. CryptoSync speaks the xBrowserSync API (v1.1.9 and later) and reads xBrowserSync backup files.
 
 **Where do I set a default service for my users?**
-Build the extension with `CRYPTOSYNC_DEFAULT_SERVICE_URL` set (see [Building](#building)). Without it, users are asked for their service URL on first start.
+Official builds use `https://api.cryptosync.org`. Build with `CRYPTOSYNC_DEFAULT_SERVICE_URL=https://your.server` to change it, or with `CRYPTOSYNC_DEFAULT_SERVICE_URL=` (empty) to ask users for their service URL on first start (see [Building](#building)). Users can switch services at any time in the settings.
 
 **Does CryptoSync collect any data?**
 No. The telemetry of the original project has been removed completely. The only network requests go to your sync service and, if *Check for updates* is enabled, to the GitLab releases API of this project.
@@ -95,7 +95,7 @@ npm run package:chromium      # creates dist/cryptosync_<version>_chromium.zip
 
 Development builds and watch mode: `npm run build:chromium:dev`, `npm run watch:chromium` (same for `firefox` and `android`).
 
-To ship a build with a preconfigured sync service:
+Builds use `https://api.cryptosync.org` as the default sync service. To ship a build with another one (or none, with an empty value):
 
 ```bash
 CRYPTOSYNC_DEFAULT_SERVICE_URL=https://sync.example.org npm run package:chromium

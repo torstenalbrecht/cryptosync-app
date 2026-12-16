@@ -1,3 +1,9 @@
+## CryptoSync v1.8.1
+
+- New project domain: website [cryptosync.org](https://cryptosync.org)
+- Default sync service `https://api.cryptosync.org`; you can still use your own service (Settings → Sync service, or build with `CRYPTOSYNC_DEFAULT_SERVICE_URL`)
+- Android: app ID is now `org.cryptosync.app`; the signed APK is part of every release
+
 ## CryptoSync v1.8.0
 
 First release of CryptoSync, a fork of xBrowserSync (modified by Torsten Albrecht, December 2026).
@@ -5,7 +11,7 @@ First release of CryptoSync, a fork of xBrowserSync (modified by Torsten Albrech
 - Renamed to CryptoSync with a new icon; new extension, add-on and Android app IDs
 - Chromium extension migrated to Manifest V3 (service worker + offscreen document)
 - Telemetry, donation links and the upstream update check removed; updates are checked against this project's GitLab releases
-- No default public sync service: users enter their own service URL (or it is set at build time via `CRYPTOSYNC_DEFAULT_SERVICE_URL`)
+- No default sync service: users enter their own service URL (or it is set at build time via `CRYPTOSYNC_DEFAULT_SERVICE_URL`)
 - Firefox: requires Firefox 140 or later; declares its data transmission (encrypted bookmarks to the user's sync service)
 - All dependencies updated (TypeScript 6, Jest 30, ESLint 10, webpack-cli 7, marked 18, zxcvbn-ts 4 and more); Node.js 22
 - Fixed: password strength check after the zxcvbn-ts update, font preloading

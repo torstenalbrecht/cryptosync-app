@@ -1,7 +1,7 @@
 {
-  "name": "com.torstenalbrecht.cryptosync",
+  "name": "org.cryptosync.app",
   "displayName": "CryptoSync",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "CryptoSync mobile app for Android.",
   "keywords": [
     "ecosystem:cordova"

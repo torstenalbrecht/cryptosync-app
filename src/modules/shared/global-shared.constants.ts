@@ -30,7 +30,7 @@ export default {
   ReleaseLatestUrl: 'https://gitlab.com/api/v4/projects/powertothepeople%2Fcryptosync-app/releases/permalink/latest',
   Title: 'CryptoSync',
   URL: {
-    // Set at build time via CRYPTOSYNC_DEFAULT_SERVICE_URL; empty means the user enters their own service
+    // Set at build time (webpack, default https://api.cryptosync.org); empty means the user enters their own service
     DefaultServiceUrl: process.env.CRYPTOSYNC_DEFAULT_SERVICE_URL ?? '',
     HttpRegex: '^https?://\\w+',
     ProtocolRegex: '^[\\w-]+:',
