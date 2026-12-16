@@ -3,6 +3,10 @@
 services:
   cryptosync-web:
     image: registry.gitlab.com/powertothepeople/cryptosync-app/website:latest
+    # Alternatively build on the server from a clone: docker compose up -d --build
+    build:
+      context: ..
+      dockerfile: website/Dockerfile
     restart: unless-stopped
     ports:
       - "127.0.0.1:8088:8080"
