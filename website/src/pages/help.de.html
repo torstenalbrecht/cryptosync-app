@@ -1,0 +1,65 @@
+    <h1>Hilfe &amp; Support</h1>
+    <p class="lead">So richten Sie CryptoSync ein, verbinden weitere Browser und finden Hilfe, wenn etwas nicht klappt.</p>
+    <nav class="toc" aria-label="Auf dieser Seite">
+      <ul>
+        <li><a href="#start">Erste Schritte</a></li>
+        <li><a href="#devices">Weitere Browser und Geräte</a></li>
+        <li><a href="#backup">Sicherungen</a></li>
+        <li><a href="#problems">Probleme lösen</a></li>
+        <li><a href="#contact">Kontakt und Support</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="start">Erste Schritte</h2>
+    <ol>
+      <li><b>Installieren Sie CryptoSync</b> für Ihren Browser. Siehe <a href="{{home}}#platforms">unterstützte Plattformen und Downloads</a>.</li>
+      <li><b>Sichern Sie Ihre Lesezeichen</b> zur Vorsicht mit der Export-Funktion Ihres Browsers.</li>
+      <li><b>Schalten Sie andere Lesezeichen-Syncs ab</b>, etwa Firefox Sync, Chrome Sync oder Edge Sync für Lesezeichen. Zwei Sync-Werkzeuge für dieselben Lesezeichen führen zu Konflikten und doppelten Einträgen.</li>
+      <li><b>Wählen Sie Ihren Sync-Dienst.</b> CryptoSync hat keinen voreingestellten öffentlichen Dienst. Öffnen Sie CryptoSync über die Symbolleiste, geben Sie die URL Ihres Dienstes ein und klicken Sie auf <i>Dienst wechseln</i>. Noch keinen Dienst? <a href="{{home}}#selfhost">Betreiben Sie Ihren eigenen</a>.</li>
+      <li><b>Legen Sie einen Sync an</b>, indem Sie ein Verschlüsselungspasswort wählen. Es sollte sicher und gut zu merken sein: Ein Zurücksetzen gibt es nicht.</li>
+      <li><b>Notieren Sie Ihre Sync-ID.</b> Sie finden sie jederzeit in den Einstellungen. Zusammen mit Ihrem Passwort brauchen Sie sie auf Ihren anderen Browsern.</li>
+    </ol>
+    <div class="callout"><p><b>Keine Wiederherstellung.</b> Ihr Passwort wird nirgendwohin gesendet, deshalb kann es niemand für Sie zurücksetzen. Geht es verloren, lassen sich Ihre synchronisierten Daten nicht mehr entschlüsseln. Legen Sie regelmäßig Sicherungen an.</p></div>
+
+    <h2 id="devices">Weitere Browser und Geräte</h2>
+    <h3>Ein weiterer Browser</h3>
+    <ol>
+      <li>Installieren Sie CryptoSync und stellen Sie <b>dieselbe Sync-Dienst-URL</b> ein wie im ersten Browser.</li>
+      <li>Klicken Sie auf <i>Haben Sie bereits eine Sync ID?</i> und geben Sie Sync-ID und Verschlüsselungspasswort ein.</li>
+      <li>CryptoSync lädt Ihre Daten, entschlüsselt sie und <b>ersetzt damit die vorhandenen Lesezeichen</b> dieses Browsers. Sichern Sie diese vorher, wenn Sie sie behalten möchten.</li>
+    </ol>
+    <p>Danach werden Änderungen automatisch synchronisiert. Zusätzlich prüft CryptoSync alle fünfzehn Minuten, ob es Änderungen aus Ihren anderen Browsern gibt.</p>
+    <h3>Android</h3>
+    <p>Öffnen Sie in der Browser-Erweiterung die Einstellungen und klicken Sie auf Ihre Sync-ID, um einen QR-Code anzuzeigen. Scannen Sie ihn in der Android-App und geben Sie Ihr Verschlüsselungspasswort ein.</p>
+
+    <h2 id="backup">Sicherungen</h2>
+    <p>Unter <i>Sicherung und Wiederherstellung</i> in den Einstellungen speichern Sie Ihre Lesezeichen mit <i>Sicherung herunterladen</i> in einer Datei, auf Wunsch auch automatisch nach Zeitplan. Die Datei ist nicht verschlüsselt, bewahren Sie sie also sicher auf. Wiederherstellen können Sie sie im selben Bereich. Auch Sicherungen aus xBrowserSync lassen sich wiederherstellen.</p>
+
+    <h2 id="problems">Probleme lösen</h2>
+    <dl>
+      <dt>„Ungültige Zugangsdaten“</dt>
+      <dd>Prüfen Sie Sync-ID, Passwort und Dienst-URL. Eine Sync-ID funktioniert nur auf dem Dienst, auf dem sie angelegt wurde.</dd>
+      <dt>„Kein gültiger CryptoSync-Dienst“ oder „Keine Verbindung zum Dienst möglich“</dt>
+      <dd>Geben Sie die Basis-URL des Dienstes ein, beginnend mit <code>https://</code> und ohne Pfad. Wenn Sie <code>&lt;Dienst-URL&gt;/info</code> im Browser öffnen, sollte ein kurzer JSON-Status erscheinen. Betreiben Sie den Dienst selbst, prüfen Sie, ob er läuft und von außen erreichbar ist.</dd>
+      <dt>„Dienst akzeptiert keine neuen Synchronisationen“ oder „Tägliches Sync-Limit erreicht“</dt>
+      <dd>Der Betreiber hat neue Syncs abgeschaltet oder begrenzt. Verbinden Sie sich mit einer bestehenden Sync-ID, nutzen Sie einen anderen Dienst oder ändern Sie die Einstellungen Ihres eigenen Dienstes.</dd>
+      <dt>„Synchronisation wurde nicht gefunden“</dt>
+      <dd>Den Sync gibt es auf diesem Dienst nicht mehr. Vielleicht wurde er nach langer Nichtnutzung entfernt, oder Sie sind mit einem anderen Dienst verbunden. Legen Sie einen neuen Sync an und stellen Sie eine Sicherung wieder her.</dd>
+      <dt>„Sync-Datenlimit überschritten“</dt>
+      <dd>Ihre Lesezeichen sind größer, als der Dienst erlaubt. Löschen Sie nicht mehr benötigte Lesezeichen oder erhöhen Sie das Limit Ihres eigenen Dienstes.</dd>
+      <dt>„Sync-Konflikt entdeckt“</dt>
+      <dd>Ein anderer Browser hat die Daten gleichzeitig geändert. CryptoSync hat Ihre lokalen Lesezeichen aktualisiert. Wiederholen Sie einfach Ihre letzte Änderung.</dd>
+      <dt>Firefox: Schlagwörter sind verschwunden</dt>
+      <dd>Firefox gibt Add-ons keinen Zugriff auf seine eigenen Lesezeichen-Schlagwörter. Vorhandene Firefox-Schlagwörter gehen beim Synchronisieren verloren, und in CryptoSync vergebene Tags gibt es nur in CryptoSync.</dd>
+      <dt>Lesezeichen-Details werden nicht automatisch ausgefüllt</dt>
+      <dd>Wenn Sie Lesezeichen über den Stern des Browsers anlegen, braucht CryptoSync eine optionale Berechtigung, um Website-Daten zu lesen. Sie können sie in den Einstellungen erteilen.</dd>
+    </dl>
+
+    <h2 id="contact">Kontakt und Support</h2>
+    <p>CryptoSync ist ein kostenloses Open-Source-Projekt, das in der Freizeit gepflegt wird. Hilfe gibt es nach bestem Bemühen.</p>
+    <ul>
+      <li><b>Fehler und Wünsche:</b> <a href="{{issues}}">Issue-Tracker auf GitLab</a>. Bitte suchen Sie zuerst in den vorhandenen Issues.</li>
+      {{email_item}}
+    </ul>
+    <p>Hilfreich in einer Meldung: Ihr Browser und seine Version, die CryptoSync-Version, die genaue Fehlermeldung und die Schritte, die dazu führen. <b>Teilen Sie niemals Ihr Passwort.</b> Auch Ihre Sync-ID wird nicht gebraucht.</p>
+    <p><b>Sicherheitslücken</b> melden Sie bitte nicht öffentlich. Legen Sie ein <a href="{{issues}}/new">neues Issue</a> an und markieren Sie es als vertraulich (<i>confidential</i>), oder schreiben Sie eine E-Mail, falls oben eine Adresse steht.</p>

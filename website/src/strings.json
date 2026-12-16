@@ -88,7 +88,14 @@
     "art_bm4_short": "Train time…",
     "art_bm5": "Bikepacking gear list",
     "dl": "Download",
-    "releases_label": "All releases"
+    "releases_label": "All releases",
+    "nav_help": "Help",
+    "footer_support": "Help & support",
+    "contact_email_label": "E-mail:",
+    "page_help_title": "Help & support – CryptoSync",
+    "page_help_meta": "Set up CryptoSync, sync more browsers and devices, solve common problems and get support.",
+    "page_privacy_title": "Privacy policy – CryptoSync",
+    "page_privacy_meta": "Which data the CryptoSync browser extension, the Android app, the sync service and this website process."
   },
   "de": {
     "title": "CryptoSync – verschlüsselter Lesezeichen-Sync",
@@ -179,6 +186,13 @@
     "art_bm4_short": "Fahrplan…",
     "art_bm5": "Bikepacking-Packliste",
     "dl": "Download",
-    "releases_label": "Alle Releases"
+    "releases_label": "Alle Releases",
+    "nav_help": "Hilfe",
+    "footer_support": "Hilfe & Support",
+    "contact_email_label": "E-Mail:",
+    "page_help_title": "Hilfe & Support – CryptoSync",
+    "page_help_meta": "CryptoSync einrichten, weitere Browser und Geräte verbinden, häufige Probleme lösen und Support erhalten.",
+    "page_privacy_title": "Datenschutz – CryptoSync",
+    "page_privacy_meta": "Welche Daten die CryptoSync-Browser-Erweiterung, die Android-App, der Sync-Dienst und diese Website verarbeiten."
   }
 }

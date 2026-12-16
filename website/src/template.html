@@ -6,9 +6,9 @@
 <title>{{title}}</title>
 <meta name="claude:search" content="Landing page for CryptoSync, an open-source browser extension and Android app that syncs bookmarks end-to-end encrypted to a self-hosted server. Shows how encryption works, supported browsers, a Docker Compose quick start for the server and an FAQ, in a navy, teal and gold design.">
 <meta name="description" content="{{meta_description}}">
-<link rel="canonical" href="{{base}}/{{lang_root}}">
-<link rel="alternate" hreflang="en" href="{{base}}/">
-<link rel="alternate" hreflang="de" href="{{base}}/de/">
+<link rel="canonical" href="{{base}}/{{lang_root}}{{path}}">
+<link rel="alternate" hreflang="en" href="{{base}}/{{path}}">
+<link rel="alternate" hreflang="de" href="{{base}}/de/{{path}}">
 <link rel="icon" href="{{root}}icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{root}}icon-192.png">
 <style>
@@ -40,14 +40,16 @@ nav .lang{font-weight:700;border:2px solid currentColor;border-radius:8px;paddin
   <div class="wrap">
     <a class="brand" href="{{root}}{{lang_root}}"><img src="{{root}}icon.svg" alt="" width="36" height="36">CryptoSync</a>
     <div class="links">
-      <a class="opt" href="#how">{{nav_how}}</a>
-      <a class="opt" href="#selfhost">{{nav_selfhost}}</a>
-      <a href="#faq">{{nav_faq}}</a>
-      <a href="{{app_repo}}">GitLab</a>
+      <a class="opt" href="{{home}}#how">{{nav_how}}</a>
+      <a class="opt" href="{{home}}#selfhost">{{nav_selfhost}}</a>
+      <a href="{{home}}#faq">{{nav_faq}}</a>
+      <a href="{{home}}help/">{{nav_help}}</a>
+      <a class="opt" href="{{app_repo}}">GitLab</a>
     </div>
     <a class="lang" href="{{other_lang_href}}" hreflang="{{other_lang}}" lang="{{other_lang}}" title="{{other_lang_label}}">{{other_lang_short}}</a>
   </div>
 </nav>
+<!-- subpage:start -->
 
 <style>
 header.hero{background:var(--field);color:var(--fieldink);padding-top:clamp(28px,4vw,56px);padding-bottom:clamp(40px,5vw,72px)}
@@ -290,6 +292,7 @@ curl http://127.0.0.1:8080/info</code></pre>
   </div>
 </section>
 
+<!-- subpage:end -->
 <style>
 footer{background:var(--navy);color:#b9c7d4;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
@@ -305,6 +308,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
     <div class="links">
       <a href="{{app_repo}}">{{footer_app}}</a>
       <a href="{{api_repo}}">{{footer_api}}</a>
+      <a href="{{home}}help/">{{footer_support}}</a>
       <a href="{{app_repo}}/-/issues">{{footer_issues}}</a>
       {{legal_links}}
     </div>

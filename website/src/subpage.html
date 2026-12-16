@@ -1,0 +1,25 @@
+
+<style>
+.doc{background:var(--bg)}
+.doc .wrap{max-width:820px}
+.doc h1{font-size:clamp(32px,4.4vw,48px);line-height:1.08;margin-bottom:.4em}
+.doc .lead{font-size:clamp(18px,1.6vw,20px);color:var(--soft)}
+.doc h2{font-size:clamp(24px,2.8vw,32px);margin-top:1.8em;padding-top:.2em}
+.doc h3{margin-top:1.4em}
+.doc ul,.doc ol{padding-left:1.3em;margin:0 0 1em;max-width:68ch}.doc li{margin-bottom:6px}
+.doc .toc{background:var(--panel);border-radius:14px;padding:16px 22px;margin:24px 0 8px}
+.doc .toc ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px 22px}
+.doc .toc a{font-weight:600}
+.doc dl{margin:0 0 1em}.doc dt{font-weight:700;margin-top:18px}.doc dd{margin:4px 0 0;color:var(--soft);max-width:68ch}
+.doc code{background:var(--panel);padding:1px 6px;border-radius:6px;font-size:15px}
+.doc .callout{border-left:4px solid var(--gold);background:var(--panel);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0}
+.doc .callout p:last-child{margin:0}
+.doc a{color:var(--tealink)}
+.doc .meta{font-size:14px;color:var(--soft);margin-top:2.5em}
+</style>
+<main id="main" class="band doc">
+  <div class="wrap">
+{{content}}
+  </div>
+</main>
+

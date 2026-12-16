@@ -2,6 +2,8 @@
   "site_url": "https://cryptosync.torstenalbrecht.com",
   "app_repo": "https://gitlab.com/powertothepeople/cryptosync-app",
   "api_repo": "https://gitlab.com/powertothepeople/cryptosync-api",
+  "contact_name": "Torsten Albrecht",
+  "support_email": "",
   "imprint_url": "",
   "privacy_url": ""
 }
