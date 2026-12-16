@@ -186,7 +186,7 @@
   "engines": {
     "node": ">=22.12.0"
   },
-  "homepage": "https://cryptosync.torstenalbrecht.com",
+  "homepage": "https://cryptosync.org",
   "contributors": [
     "xBrowserSync contributors (original project, https://github.com/xbrowsersync/app)"
   ]
