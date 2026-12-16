@@ -1,0 +1,37 @@
+    <h1>Privacy policy</h1>
+    <p class="lead">CryptoSync is built so that nobody but you can read your bookmarks. This page explains which data the CryptoSync browser extension, the Android app, the sync service and this website process.</p>
+    <nav class="toc" aria-label="On this page">
+      <ul>
+        <li><a href="#app">Extension and app</a></li>
+        <li><a href="#service">Sync service</a></li>
+        <li><a href="#website">This website</a></li>
+        <li><a href="#rights">Your rights and contact</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="app">Browser extension and Android app</h2>
+    <h3>What is transmitted</h3>
+    <ul>
+      <li><b>Your bookmarks, encrypted.</b> Titles, URLs, descriptions, tags and the folder structure are compressed and encrypted on your device (AES-GCM, key derived from your password with PBKDF2) and then sent to the sync service whose URL you entered. Nothing is sent before you configure a service; CryptoSync has no default service.</li>
+      <li><b>Your sync ID and technical data</b> that the service needs to store and return your data, such as the CryptoSync version and the time of the last change.</li>
+      <li><b>Update check (optional):</b> if you allow it, CryptoSync asks the GitLab releases of this project whether a new version exists. GitLab receives your IP address as part of this request; GitLab’s own privacy policy applies.</li>
+    </ul>
+    <p>Your <b>password and encryption key never leave your device.</b></p>
+    <h3>What is not collected</h3>
+    <p>CryptoSync contains no telemetry, analytics, advertising or tracking. It does not collect your browsing history and does not share data with third parties. When you add a bookmark, CryptoSync reads the title and description of that page on your device to fill in the bookmark details. With the browser’s own bookmark button this only works if you grant the optional permission to read website data.</p>
+    <h3>Stored on your device</h3>
+    <p>Settings, your sync ID, your password-derived key and a local copy of your bookmarks are kept in the browser’s extension storage or the app’s storage. They are removed when you disable sync or uninstall CryptoSync. Backup files you download are stored unencrypted where you save them.</p>
+
+    <h2 id="service">Sync service</h2>
+    <p>The sync service is run by you or by someone you choose. The project itself does not offer a public sync service, so <b>the operator of the service you use is responsible</b> for the data processed there.</p>
+    <p>The CryptoSync server stores your encrypted bookmark data, your sync ID, the date of the last change and the CryptoSync version. It cannot decrypt your bookmarks. To limit abuse, it logs the IP address of each newly created sync for one day. Syncs that have not been used for a long time may be deleted by the operator. Like every web server, the service and any reverse proxy in front of it technically process your IP address when you connect.</p>
+
+    <h2 id="website">This website</h2>
+    <p>This website is a static site. It uses no cookies, no analytics and no external fonts or scripts, and the web server keeps no access log.</p>
+    <p>The site is delivered through Cloudflare (Cloudflare Tunnel). Cloudflare processes technical connection data such as your IP address to deliver the page and protect it from attacks. The legal basis is our legitimate interest in a secure and reliable website (Art. 6(1)(f) GDPR). See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>.</p>
+    <p>Download and source code links lead to GitLab.com. When you follow them, GitLab’s privacy policy applies.</p>
+
+    <h2 id="rights">Your rights and contact</h2>
+    <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability and objection, and the right to lodge a complaint with a data protection supervisory authority. As CryptoSync only stores encrypted data under an anonymous sync ID, the operator usually cannot link data to you. If you run your own service, you can delete your data there at any time.</p>
+    <p>Responsible for this website and the CryptoSync project: {{contact_name}}{{email_suffix}}. For questions about this policy you can also use the <a href="{{issues}}">issue tracker</a>.</p>
+    <p class="meta">Last updated: December 2026</p>
