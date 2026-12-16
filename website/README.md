@@ -45,7 +45,7 @@ The `website:image` CI job builds the image on changes to `website/` on the defa
    curl -s http://127.0.0.1:8088/healthz   # ok
    ```
 
-3. In Cloudflare Zero Trust, add a public hostname to your tunnel: `cryptosync.torstenalbrecht.com` → `http://localhost:8088`. Cloudflare creates the DNS record; delete any existing `cryptosync` record (e.g. an old CNAME to GitLab Pages) first.
+3. In Cloudflare Zero Trust, add a public hostname to your tunnel: `cryptosync.org` → `http://localhost:8088` (the domain must be a zone in your Cloudflare account). Cloudflare creates the DNS record; delete any existing record for the same name first. The sync API runs separately at `api.cryptosync.org` (see the cryptosync-api repository).
 
 Update after a new build: `docker compose pull && docker compose up -d`.
 

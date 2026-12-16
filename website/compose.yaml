@@ -1,5 +1,5 @@
 # CryptoSync website behind Cloudflare Tunnel.
-# Tunnel public hostname: cryptosync.torstenalbrecht.com -> http://localhost:8088
+# Tunnel public hostname: cryptosync.org -> http://localhost:8088 (optionally also www.cryptosync.org)
 services:
   cryptosync-web:
     image: registry.gitlab.com/powertothepeople/cryptosync-app/website:latest
