@@ -92,8 +92,11 @@ module.exports = (env, argv) => {
     },
     plugins: [
       new webpack.DefinePlugin({
-        // Default sync service URL, e.g. CRYPTOSYNC_DEFAULT_SERVICE_URL=https://sync.example.org npm run build:chromium
-        'process.env.CRYPTOSYNC_DEFAULT_SERVICE_URL': JSON.stringify(process.env.CRYPTOSYNC_DEFAULT_SERVICE_URL || '')
+        // Default sync service URL (the CryptoSync project's service). Override with e.g.
+        // CRYPTOSYNC_DEFAULT_SERVICE_URL=https://sync.example.org, or set it empty to ask users for their own service
+        'process.env.CRYPTOSYNC_DEFAULT_SERVICE_URL': JSON.stringify(
+          process.env.CRYPTOSYNC_DEFAULT_SERVICE_URL ?? 'https://api.cryptosync.org'
+        )
       }),
       new MiniCssExtractPlugin({ filename: '[name].css' }),
       new BundleAnalyzerPlugin({
