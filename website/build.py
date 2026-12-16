@@ -73,11 +73,9 @@ def main():
     OUT.mkdir()
     for lang in PAGES:
         print('built', render(lang).relative_to(ROOT))
+    shutil.copy(HERE / 'src' / 'copy.js', OUT / 'copy.js')
     shutil.copy(ROOT / 'res' / 'branding' / 'icon.svg', OUT / 'icon.svg')
     shutil.copy(ROOT / 'res' / 'android' / 'res' / 'android' / 'mipmap-xxxhdpi' / 'ic_launcher.png', OUT / 'icon-192.png')
-    # Custom domain for GitLab Pages / other static hosts
-    if site_url:
-        (OUT / 'CNAME').write_text(re.sub(r'^https?://', '', site_url) + '\n')
 
 
 if __name__ == '__main__':

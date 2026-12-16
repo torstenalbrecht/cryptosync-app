@@ -136,7 +136,7 @@ The tag pipeline builds the packages, uploads them to the project's Package Regi
 
 ### Website
 
-The project website lives in `website/` (English and German, no cookies or trackers) and is deployed with GitLab Pages by the `pages` CI job. See [website/README.md](website/README.md) for building it and setting up a custom domain.
+The project website lives in `website/` (English and German, no cookies or trackers). CI builds it into a container image (`website:image` job) that runs behind Cloudflare Tunnel. See [website/README.md](website/README.md).
 
 ### Icons
 

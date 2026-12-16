@@ -17,30 +17,45 @@ python3 website/build.py
 open website/public/index.html
 ```
 
-## Deployment with GitLab Pages
+## Deployment as a container
 
-The `pages` job in `.gitlab-ci.yml` builds and publishes the site whenever `website/` changes on the default branch. It is served at https://cryptosync.torstenalbrecht.com (custom domain) and at `https://powertothepeople.gitlab.io/cryptosync-app/`.
+The site runs as a small nginx container (`nginxinc/nginx-unprivileged`, no root, read-only file system) behind Cloudflare Tunnel, which also provides TLS. Download links point to the GitLab releases.
 
-### Custom domain
+```
+website/
+├── Dockerfile    builds the pages and copies them into nginx
+├── nginx.conf    security headers (strict CSP), caching, /healthz, no access log
+└── compose.yaml  service definition for the server
+```
 
-1. Set `site_url` in `config.json` (e.g. `https://cryptosync.example.org`) and push.
-2. In GitLab: **Deploy → Pages → Domains & settings → New domain**, enter the domain, keep *Automatic certificate management using Let's Encrypt* enabled.
-3. Add the DNS records GitLab shows:
+The `website:image` CI job builds the image on changes to `website/` on the default branch and pushes it to the project's Container Registry as `registry.gitlab.com/powertothepeople/cryptosync-app/website:latest` (plus a tag per commit).
 
-   | Domain type | Record | Value |
-   | --- | --- | --- |
-   | Subdomain (`cryptosync.example.org`) | `CNAME` | `powertothepeople.gitlab.io` |
-   | Root domain (`example.org`) | `A` / `AAAA` | `35.185.44.232` / `2600:1901:0:7b8a::` |
-   | Both | `TXT` on `_gitlab-pages-verification-code.<domain>` | the verification code from GitLab |
+### On the server
 
-4. Click **Verify** in GitLab. The TLS certificate is issued automatically a few minutes later. Leave the TXT record in place; GitLab re-verifies the domain periodically.
+1. Log in to the registry once (a [deploy token](https://docs.gitlab.com/user/project/deploy_tokens/) with `read_registry` is enough; not needed while the project is public):
 
-If the domain is on Cloudflare, set the records to *DNS only* (grey cloud) so that GitLab can issue the certificate.
+   ```bash
+   docker login registry.gitlab.com
+   ```
+
+2. Copy `website/compose.yaml` to the server and start it:
+
+   ```bash
+   docker compose up -d
+   curl -s http://127.0.0.1:8088/healthz   # ok
+   ```
+
+3. In Cloudflare Zero Trust, add a public hostname to your tunnel: `cryptosync.torstenalbrecht.com` → `http://localhost:8088`. Cloudflare creates the DNS record; delete any existing `cryptosync` record (e.g. an old CNAME to GitLab Pages) first.
+
+Update after a new build: `docker compose pull && docker compose up -d`.
+
+### Build locally
+
+```bash
+docker build -f website/Dockerfile -t cryptosync-website .
+docker run --rm -p 8088:8080 cryptosync-website
+```
 
 ### Legal pages
 
 If the site needs an imprint (Impressum) or privacy policy, set `imprint_url` / `privacy_url` in `config.json`; the links then appear in the footer.
-
-### Self-hosting instead
-
-`website/public` is plain static HTML: copy it to any web server (nginx, Caddy, a container behind your Cloudflare Tunnel).
