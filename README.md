@@ -148,7 +148,7 @@ Then add these CI/CD variables under Settings → CI/CD → Variables, all **pro
 
 | Variable | Type | Value |
 |---|---|---|
-| `ANDROID_KEYSTORE` | File | the keystore file's content (upload or paste) |
+| `ANDROID_KEYSTORE` | File | the keystore, base64-encoded: `base64 -i cryptosync.keystore \| pbcopy` (macOS) or `base64 -w0 cryptosync.keystore` (Linux), then paste |
 | `SIGNING_ALIAS` | Variable | key alias, e.g. `cryptosync` |
 | `SIGNING_STORE_PASSWORD` | Variable, masked | keystore password |
 | `SIGNING_PASSWORD` | Variable, masked | key password (with a PKCS12 keystore the same as the store password) |
