@@ -38,7 +38,7 @@ package:chromium:
     - npm run package:chromium
 
 # Android APK (Cordova). Runs on version tags; on the default branch it can be started manually.
-# Needs the signing CI/CD variables ANDROID_KEYSTORE (type File), SIGNING_ALIAS, SIGNING_PASSWORD,
+# Needs the signing CI/CD variables ANDROID_KEYSTORE (type File, base64-encoded keystore), SIGNING_ALIAS, SIGNING_PASSWORD,
 # SIGNING_STORE_PASSWORD (see README, "Android release signing").
 package:android:
   extends: .package
@@ -89,7 +89,8 @@ package:android:
     - npm ci --cache .npm --prefer-offline --no-audit --no-fund
     - npm install -g --cache .npm cordova@12
   script:
-    - cp "$ANDROID_KEYSTORE" res/android/cryptosync.keystore
+    # ANDROID_KEYSTORE holds the keystore base64-encoded (GitLab variables are text)
+    - tr -d ' \r\n' < "$ANDROID_KEYSTORE" | base64 -d > res/android/cryptosync.keystore
     - (cd res/android && cordova prepare android)
     - npm run package:android
     - ls -l dist/
