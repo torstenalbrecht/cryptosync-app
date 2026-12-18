@@ -10,12 +10,30 @@ module.exports = (ctx) => {
   destination = path.join(ctx.opts.projectRoot, 'platforms/android/app/build-extras.gradle');
   fs.copyFileSync(source, destination);
 
-  // Patch cordova-plugin-qrscanner gradle: replace deprecated compile() with implementation()
-  const qrGradlePath = path.join(ctx.opts.projectRoot, 'platforms/android/cordova-plugin-qrscanner/android-qrscanner.gradle');
-  if (fs.existsSync(qrGradlePath)) {
-    let qrGradle = fs.readFileSync(qrGradlePath, 'utf8');
-    qrGradle = qrGradle.replace(/\bcompile\b/g, 'implementation');
-    fs.writeFileSync(qrGradlePath, qrGradle, 'utf8');
+  // cordova-plugin-qrscanner ships an outdated Gradle file (jcenter, compile(), support library).
+  // Cordova copies it as platforms/android/cordova-plugin-qrscanner/<project>-qrscanner.gradle;
+  // replace it with current dependencies from Maven Central (AndroidX).
+  const qrDir = path.join(ctx.opts.projectRoot, 'platforms/android/cordova-plugin-qrscanner');
+  if (fs.existsSync(qrDir)) {
+    fs.readdirSync(qrDir)
+      .filter((name) => name.endsWith('.gradle'))
+      .forEach((name) => {
+        fs.writeFileSync(
+          path.join(qrDir, name),
+          [
+            'repositories {',
+            '    mavenCentral()',
+            '}',
+            '',
+            'dependencies {',
+            "    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'",
+            "    implementation 'androidx.appcompat:appcompat:1.7.0'",
+            '}',
+            ''
+          ].join('\n'),
+          'utf8'
+        );
+      });
   }
 
   // Copy gradle.properties
