@@ -5,7 +5,7 @@
   xmlns:cdv="http://cordova.apache.org/ns/1.0">
   <name>CryptoSync</name>
   <description>End-to-end encrypted bookmark sync with your own server.</description>
-  <author href="https://gitlab.com/powertothepeople/cryptosync-app">Torsten Albrecht</author>
+  <author href="https://gitlab.com/privacy-and-activism/cryptosync-app">Torsten Albrecht</author>
   <content src="app.html" />
   <access origin="*" />
   <allow-intent href="http://*/*" />

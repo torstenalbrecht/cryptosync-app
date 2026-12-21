@@ -15,4 +15,4 @@ Key features:
 ★ Back up and restore your data.
 ★ No telemetry.
 
-CryptoSync is a fork of xBrowserSync and is licensed under the GPL-3.0. Source code and issue tracker: https://gitlab.com/powertothepeople/cryptosync-app
+CryptoSync is a fork of xBrowserSync and is licensed under the GPL-3.0. Source code and issue tracker: https://gitlab.com/privacy-and-activism/cryptosync-app

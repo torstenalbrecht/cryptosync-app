@@ -9,9 +9,9 @@ CryptoSync syncs your bookmarks between your desktop browsers and lets you acces
 CryptoSync is a maintained fork of [xBrowserSync](https://github.com/xbrowsersync/app). See [Changes from xBrowserSync](#changes-from-xbrowsersync).
 
 - **Website:** [cryptosync.org](https://cryptosync.org)
-- **Server:** [cryptosync-api](https://gitlab.com/powertothepeople/cryptosync-api) (Node.js + MongoDB, Docker Compose)
-- **Downloads:** [Releases](https://gitlab.com/powertothepeople/cryptosync-app/-/releases)
-- **Issues:** [Issue tracker](https://gitlab.com/powertothepeople/cryptosync-app/-/issues)
+- **Server:** [cryptosync-api](https://gitlab.com/privacy-and-activism/cryptosync-api) (Node.js + MongoDB, Docker Compose)
+- **Downloads:** [Releases](https://gitlab.com/privacy-and-activism/cryptosync-app/-/releases)
+- **Issues:** [Issue tracker](https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues)
 
 ## Features
 
@@ -33,7 +33,7 @@ CryptoSync is a maintained fork of [xBrowserSync](https://github.com/xbrowsersyn
 
 ## Getting started
 
-1. **Run a sync service.** Set up [cryptosync-api](https://gitlab.com/powertothepeople/cryptosync-api) (Docker Compose, a few minutes) or use a service run by someone you trust. Services compatible with the xBrowserSync API work as well.
+1. **Run a sync service.** Set up [cryptosync-api](https://gitlab.com/privacy-and-activism/cryptosync-api) (Docker Compose, a few minutes) or use a service run by someone you trust. Services compatible with the xBrowserSync API work as well.
 2. **Install the extension.**
    - Chromium: download the `.zip` from the releases, unzip it, open `chrome://extensions`, enable *Developer mode* and choose *Load unpacked*.
    - Firefox: install the `.xpi` (it has to be signed by Mozilla for release versions of Firefox).
@@ -131,9 +131,9 @@ SIGNING_ALIAS=… SIGNING_PASSWORD=… SIGNING_STORE_PASSWORD=… npm run packag
 
 The tag pipeline builds the packages, uploads them to the project's Package Registry (kept permanently) and creates the GitLab release with the CHANGELOG section (`release` job, `scripts/gitlab-release.py`). It fails if the tag does not match `package.json`. Stable download links to the newest release:
 
-- `https://gitlab.com/powertothepeople/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_chromium.zip`
-- `https://gitlab.com/powertothepeople/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_firefox.xpi`
-- `https://gitlab.com/powertothepeople/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_android.apk`
+- `https://gitlab.com/privacy-and-activism/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_chromium.zip`
+- `https://gitlab.com/privacy-and-activism/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_firefox.xpi`
+- `https://gitlab.com/privacy-and-activism/cryptosync-app/-/releases/permalink/latest/downloads/cryptosync_android.apk`
 
 #### Android release signing
 
