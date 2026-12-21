@@ -569,10 +569,10 @@
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>قبل ان تبدأ</h4><p>يعدّل إكس براوزر سينك بيانات المتصفح المحلي الخاص بك، لذا فمن الجيد إجراء نسخ احتياطي للإشارات المرجعية وبيانات المتصفح الأخرى، في حالة ما إذا كنت تستخدم أي خدمات أو أدوات أخرى لمزامنة المتصفح (مثل <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>مزامنة جوجل كروم</a>) يرجى تعطيلها لتجنب التعارضات.</p>",
-        "brave": "<h4>قبل ان تبدأ</h4><p>يعدّل إكس براوزر سينك بيانات المتصفح المحلي الخاص بك، لذا فمن الجيد إجراء نسخ احتياطي للإشارات المرجعية وبيانات المتصفح الأخرى، في حالة ما إذا كنت تستخدم أي خدمات أو أدوات أخرى لمزامنة المتصفح (مثل <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>مزامنة متصفح بريف</a>) يرجى تعطيلها لتجنب التعارضات.</p>",
-        "edge": "<h4>قبل ان تبدأ</h4><p>يعدّل إكس براوزر سينك بيانات المتصفح المحلي الخاص بك، لذا فمن الجيد إجراء نسخ احتياطي للإشارات المرجعية وبيانات المتصفح الأخرى، في حالة ما إذا كنت تستخدم أي خدمات أو أدوات أخرى لمزامنة المتصفح (مثل <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>مزامنة متصفح إيدج</a>) يرجى تعطيلها لتجنب التعارضات.</p>",
-        "firefox": "<h4>قبل ان تبدأ</h4><p>يعدّل إكس براوزر سينك بيانات المتصفح المحلي الخاص بك، لذا فمن الجيد إجراء نسخ احتياطي للإشارات المرجعية وبيانات المتصفح الأخرى، في حالة ما إذا كنت تستخدم أي خدمات أو أدوات أخرى لمزامنة المتصفح (مثل <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>مزامنة متصفح فَيَرفُكس</a>) يرجى تعطيلها لتجنب التعارضات.</p>"
+        "default": "<h4>قبل ان تبدأ</h4><p>يعدّل إكس براوزر سينك بيانات المتصفح المحلي الخاص بك، لذا فمن الجيد إجراء نسخ احتياطي للإشارات المرجعية وبيانات المتصفح الأخرى، في حالة ما إذا كنت تستخدم أي خدمات أو أدوات أخرى لمزامنة المتصفح (مثل <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>مزامنة جوجل كروم</a>) يرجى تعطيلها لتجنب التعارضات.</p>",
+        "brave": "<h4>قبل ان تبدأ</h4><p>يعدّل إكس براوزر سينك بيانات المتصفح المحلي الخاص بك، لذا فمن الجيد إجراء نسخ احتياطي للإشارات المرجعية وبيانات المتصفح الأخرى، في حالة ما إذا كنت تستخدم أي خدمات أو أدوات أخرى لمزامنة المتصفح (مثل <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>مزامنة متصفح بريف</a>) يرجى تعطيلها لتجنب التعارضات.</p>",
+        "edge": "<h4>قبل ان تبدأ</h4><p>يعدّل إكس براوزر سينك بيانات المتصفح المحلي الخاص بك، لذا فمن الجيد إجراء نسخ احتياطي للإشارات المرجعية وبيانات المتصفح الأخرى، في حالة ما إذا كنت تستخدم أي خدمات أو أدوات أخرى لمزامنة المتصفح (مثل <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>مزامنة متصفح إيدج</a>) يرجى تعطيلها لتجنب التعارضات.</p>",
+        "firefox": "<h4>قبل ان تبدأ</h4><p>يعدّل إكس براوزر سينك بيانات المتصفح المحلي الخاص بك، لذا فمن الجيد إجراء نسخ احتياطي للإشارات المرجعية وبيانات المتصفح الأخرى، في حالة ما إذا كنت تستخدم أي خدمات أو أدوات أخرى لمزامنة المتصفح (مثل <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>مزامنة متصفح فَيَرفُكس</a>) يرجى تعطيلها لتجنب التعارضات.</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
@@ -582,11 +582,11 @@
       "FirstSync": {
         "key": "View_Help_FirstSync",
         "default": "<h4>المزامنة لأول مرة</h4><p>قبل أن يتمكن إكس براوزر سينك من مزامنة بيانات المتصفح الخاص بك، ستحتاج إلى وضع كلمة مرور للتشفير. تأكد من جعلها قوية وقابلة للتذكر أيضًا، فلا توجد عمليات إعادة تعيين أو تذكير، لذا إذا نسيتها فلن تتمكن من الوصول إلى بياناتك المتزامنة.</p><p>سيتم تشفير بيانات المتصفح الخاصة بك باستخدام كلمة المرور الخاصة بك وحفظها في خدمة إكس براوزر سينك النشطة التي تم تهيئتها في لوحة الإعدادات.</p><p>بمجرد المزامنة، ستتم مزامنة أي تغييرات تجريها على الإشارات المرجعية المحلية تلقائياً بواسطة إكس براوزر سينك.</p>",
-        "android": "<h4>المزامنة لأول مرة</h4><p>يقوم إكس براوزر سينك بمزامنة بيانات المتصفح بشكل نشط بين متصفحات سطح المكتب (المزامنة مع متصفحات الهاتف المحمول غير مدعومة في الوقت الحالي)، يمكنك استخدام هذا التطبيق للوصول إلى البيانات المتزامنة على جهازك المحمول الذي يعمل بنظام أندرويد.</p><p>إذا لم تكن قد أنشأت رمز مزامنة بالفعل، فانتقل إلى متصفح سطح المكتب الخاص بك و <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>نزّل</a> إضافة إكس براوزر سينك. بمجرد إنشاء مزامنة، يمكنك استخدام رمز المزامنة الجديد خاصتك داخل هذا التطبيق للوصول لبياناتك.</p>"
+        "android": "<h4>المزامنة لأول مرة</h4><p>يقوم إكس براوزر سينك بمزامنة بيانات المتصفح بشكل نشط بين متصفحات سطح المكتب (المزامنة مع متصفحات الهاتف المحمول غير مدعومة في الوقت الحالي)، يمكنك استخدام هذا التطبيق للوصول إلى البيانات المتزامنة على جهازك المحمول الذي يعمل بنظام أندرويد.</p><p>إذا لم تكن قد أنشأت رمز مزامنة بالفعل، فانتقل إلى متصفح سطح المكتب الخاص بك و <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>نزّل</a> إضافة إكس براوزر سينك. بمجرد إنشاء مزامنة، يمكنك استخدام رمز المزامنة الجديد خاصتك داخل هذا التطبيق للوصول لبياناتك.</p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>مزيد من الدعم</h4><p>يمكنك العثور على إجابات لأكثر الأسئلة شيوعًا في <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#faq' class='new-tab'>أسئلة شائعة</a>، تحقق أيضًا من <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>المشاكل المعروفة</a> الحالية لمعرفة ما إذا كانت مشكلتك مدرجة هناك.</p><p>بديلاً لذلك، استخدم <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>متابع المشاكل</a> للإبلاغ عن مشكلة أو طلب ميزة جديدة.</p>"
+        "default": "<h4>مزيد من الدعم</h4><p>يمكنك العثور على إجابات لأكثر الأسئلة شيوعًا في <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#faq' class='new-tab'>أسئلة شائعة</a>، تحقق أيضًا من <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>المشاكل المعروفة</a> الحالية لمعرفة ما إذا كانت مشكلتك مدرجة هناك.</p><p>بديلاً لذلك، استخدم <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>متابع المشاكل</a> للإبلاغ عن مشكلة أو طلب ميزة جديدة.</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
@@ -623,8 +623,8 @@
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
-        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -710,7 +710,7 @@
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/powertothepeople/cryptosync-api' class='new-tab'>Run your own</a>."
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/privacy-and-activism/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "مزامنة بيانات المتصفح الخاص بك مع إكس براوزر سينك أثناء استخدام أدوات مزامنة أخرى (<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>كمزامنة جوجل كروم</a>) يمكن أن يسبب التكرار وربما تلف البيانات. يرجى إلغاء تفعيلها قبل المتابعة.",
-            "brave": "مزامنة بيانات المتصفح الخاص بك مع إكس براوزر سينك أثناء استخدام أدوات مزامنة أخرى (<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>كمزامنة متصفح بريف</a>) يمكن أن يسبب التكرار وربما تلف البيانات. يرجى إلغاء تفعيلها قبل المتابعة.",
-            "edge": "مزامنة بيانات المتصفح الخاص بك مع إكس براوزر سينك أثناء استخدام أدوات مزامنة أخرى (<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>كمزامنة متصفح إيدج</a>) يمكن أن يسبب التكرار وربما تلف البيانات. يرجى إلغاء تفعيلها قبل المتابعة.",
-            "firefox": "مزامنة بيانات المتصفح الخاص بك مع إكس براوزر سينك أثناء استخدام أدوات مزامنة أخرى (<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>كمزامنة متصفح فايرفُكس</a>) يمكن أن يسبب التكرار وربما تلف البيانات. يرجى إلغاء تفعيلها قبل المتابعة."
+            "default": "مزامنة بيانات المتصفح الخاص بك مع إكس براوزر سينك أثناء استخدام أدوات مزامنة أخرى (<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>كمزامنة جوجل كروم</a>) يمكن أن يسبب التكرار وربما تلف البيانات. يرجى إلغاء تفعيلها قبل المتابعة.",
+            "brave": "مزامنة بيانات المتصفح الخاص بك مع إكس براوزر سينك أثناء استخدام أدوات مزامنة أخرى (<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>كمزامنة متصفح بريف</a>) يمكن أن يسبب التكرار وربما تلف البيانات. يرجى إلغاء تفعيلها قبل المتابعة.",
+            "edge": "مزامنة بيانات المتصفح الخاص بك مع إكس براوزر سينك أثناء استخدام أدوات مزامنة أخرى (<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>كمزامنة متصفح إيدج</a>) يمكن أن يسبب التكرار وربما تلف البيانات. يرجى إلغاء تفعيلها قبل المتابعة.",
+            "firefox": "مزامنة بيانات المتصفح الخاص بك مع إكس براوزر سينك أثناء استخدام أدوات مزامنة أخرى (<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>كمزامنة متصفح فايرفُكس</a>) يمكن أن يسبب التكرار وربما تلف البيانات. يرجى إلغاء تفعيلها قبل المتابعة."
           }
         },
         "Enable": {
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p>يقوم إكس براوزر سينك تلقائيًا بإثراء الإشارات المرجعية المضافة باستخدام زر إضافة إشارة مرجعية بالمتصفح بالبيانات الوصفية المتاحة. لتمكين هذا، يحتاج إكس براوزر سينك <a href='https://gitlab.com/powertothepeople/cryptosync-app#permissions' class='new-tab'>صلاحيات إضافية</a> ليتمكن من قراءة بيانات مواقع الويب التي تمت زيارته.</p><p>يُرجى توضيح في حال طُلب منك ما إذا كنت سعيدًا بمنح هذه الصلاحيات، يمكنك إضافة الأذونات أو إزالتها في أي وقت في لوحة الإعدادات.</p>"
+        "default": "<p>يقوم إكس براوزر سينك تلقائيًا بإثراء الإشارات المرجعية المضافة باستخدام زر إضافة إشارة مرجعية بالمتصفح بالبيانات الوصفية المتاحة. لتمكين هذا، يحتاج إكس براوزر سينك <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#permissions' class='new-tab'>صلاحيات إضافية</a> ليتمكن من قراءة بيانات مواقع الويب التي تمت زيارته.</p><p>يُرجى توضيح في حال طُلب منك ما إذا كنت سعيدًا بمنح هذه الصلاحيات، يمكنك إضافة الأذونات أو إزالتها في أي وقت في لوحة الإعدادات.</p>"
       }
     },
     "Scan": {
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "مطلوب لإضافة البيانات الوصفية تلقائيًا إلى الإشارات المرجعية عند استخدام زر \"إشارة مرجعية لهذه الصفحة\" في المتصفح (<a href='https://gitlab.com/powertothepeople/cryptosync-app#permissions' class='new-tab'>مزيد من المعلومات</a>)."
+            "default": "مطلوب لإضافة البيانات الوصفية تلقائيًا إلى الإشارات المرجعية عند استخدام زر \"إشارة مرجعية لهذه الصفحة\" في المتصفح (<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#permissions' class='new-tab'>مزيد من المعلومات</a>)."
           }
         },
         "Remove": {

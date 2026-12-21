@@ -1,7 +1,7 @@
 {
   "site_url": "https://cryptosync.org",
-  "app_repo": "https://gitlab.com/powertothepeople/cryptosync-app",
-  "api_repo": "https://gitlab.com/powertothepeople/cryptosync-api",
+  "app_repo": "https://gitlab.com/privacy-and-activism/cryptosync-app",
+  "api_repo": "https://gitlab.com/privacy-and-activism/cryptosync-api",
   "contact_name": "Torsten Albrecht",
   "support_email": "",
   "imprint_url": "",

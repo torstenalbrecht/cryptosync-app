@@ -28,7 +28,7 @@ website/
 └── compose.yaml  service definition for the server
 ```
 
-The `website:image` CI job builds the image on changes to `website/` on the default branch and pushes it to the project's Container Registry as `registry.gitlab.com/powertothepeople/cryptosync-app/website:latest` (plus a tag per commit).
+The `website:image` CI job builds the image on changes to `website/` on the default branch and pushes it to the project's Container Registry as `registry.gitlab.com/privacy-and-activism/cryptosync-app/website:latest` (plus a tag per commit).
 
 ### On the server
 
@@ -52,7 +52,7 @@ Update after a new build: `docker compose pull && docker compose up -d`.
 ### Without the registry: build from a clone
 
 ```bash
-git clone https://gitlab.com/powertothepeople/cryptosync-app.git
+git clone https://gitlab.com/privacy-and-activism/cryptosync-app.git
 cd cryptosync-app/website
 docker compose up -d --build
 ```

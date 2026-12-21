@@ -26,7 +26,7 @@ export default {
   QrCode: {
     Delimiter: '|$$|'
   },
-  ReleaseNotesUrlStem: 'https://gitlab.com/powertothepeople/cryptosync-app/-/releases/v',
+  ReleaseNotesUrlStem: 'https://gitlab.com/privacy-and-activism/cryptosync-app/-/releases/v',
   ReleaseLatestUrl: 'https://gitlab.com/api/v4/projects/powertothepeople%2Fcryptosync-app/releases/permalink/latest',
   Title: 'CryptoSync',
   URL: {

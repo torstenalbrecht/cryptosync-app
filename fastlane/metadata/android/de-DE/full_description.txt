@@ -1,6 +1,6 @@
 CryptoSync ist ein kostenloses Open-Source-Tool, das Ihre Lesezeichen zwischen Ihren Desktop-Browsern und Ihrem Android-Gerät synchronisiert. Ihre Daten werden auf Ihrem Gerät verschlüsselt, bevor sie es verlassen. Lesen können sie nur Sie, nicht einmal der Betreiber des Sync-Dienstes.
 
-CryptoSync bringt keinen öffentlichen Sync-Dienst mit: Sie synchronisieren mit einem Dienst, den Sie selbst betreiben oder dem Sie vertrauen. Auch der Server ist Open Source und läuft mit Docker Compose (https://gitlab.com/powertothepeople/cryptosync-api).
+CryptoSync bringt keinen öffentlichen Sync-Dienst mit: Sie synchronisieren mit einem Dienst, den Sie selbst betreiben oder dem Sie vertrauen. Auch der Server ist Open Source und läuft mit Docker Compose (https://gitlab.com/privacy-and-activism/cryptosync-api).
 
 Mit der Android-App greifen Sie auf die Lesezeichen zu, die Sie mit der CryptoSync-Browsererweiterung synchronisiert haben. Scannen Sie den QR-Code Ihrer Sync-ID aus den Einstellungen der Erweiterung und geben Sie Ihr Passwort ein. Neue Lesezeichen fügen Sie hinzu, indem Sie aus Ihren Apps teilen (Browser, YouTube, Spotify und alle anderen Apps, die URLs teilen); CryptoSync füllt die Details für Sie aus.
 

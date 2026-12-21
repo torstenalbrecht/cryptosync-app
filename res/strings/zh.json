@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "如果问题仍然存在，请 <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>报告问题</a>。"
+        "default": "如果问题仍然存在，请 <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>报告问题</a>。"
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -569,10 +569,10 @@
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>开始之前</h4> <p> CryptoSync 会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据以防万一，若使用其他浏览器同步服务或工具(例如<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'> Google Chrome Sync </a>)，请禁用它们以避免冲突。</p>",
-        "brave": "<h4>开始之前</h4> <p> CryptoSync会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据，以防万一，若使用其他任何浏览器同步服务或工具(例如<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'> Brave Sync </a>)，请禁用它们以避免冲突。</p>",
-        "edge": "<h4>开始之前</h4> <p> CryptoSync会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据，以防万一，若使用其他任何浏览器同步服务或工具( 例如<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'> Microsoft Edge Sync </a>)，请禁用它们以避免冲突。</p>",
-        "firefox": "<h4>开始之前</h4> <p> CryptoSync 会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据以防万一，若使用其他浏览器同步服务或工具(例如<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'> Firefox Sync </a>)，请禁用它们以避免冲突。</p>"
+        "default": "<h4>开始之前</h4> <p> CryptoSync 会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据以防万一，若使用其他浏览器同步服务或工具(例如<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'> Google Chrome Sync </a>)，请禁用它们以避免冲突。</p>",
+        "brave": "<h4>开始之前</h4> <p> CryptoSync会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据，以防万一，若使用其他任何浏览器同步服务或工具(例如<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'> Brave Sync </a>)，请禁用它们以避免冲突。</p>",
+        "edge": "<h4>开始之前</h4> <p> CryptoSync会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据，以防万一，若使用其他任何浏览器同步服务或工具( 例如<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'> Microsoft Edge Sync </a>)，请禁用它们以避免冲突。</p>",
+        "firefox": "<h4>开始之前</h4> <p> CryptoSync 会修改本地浏览器数据，因此最好备份备份书签和其他浏览器数据以防万一，若使用其他浏览器同步服务或工具(例如<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'> Firefox Sync </a>)，请禁用它们以避免冲突。</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
@@ -582,15 +582,15 @@
       "FirstSync": {
         "key": "View_Help_FirstSync",
         "default": "<h4>首次同步</h4> <p>在 CryptoSync 同步浏览器数据之前，您需要提供加密密码。 请务必使其坚固且令人难忘，如果您忘记了，它将不会重设或提示您，您将无法访问已同步的数据。</p> <p>您的浏览器数据将被你的密码加密并保存到“设置”面板中配置的 CryptoSync 服务。</p> <p>一旦同步，您对本地书签所做的任何更改都会被 CryptoSync 自动同步。</p>",
-        "android": "<h4>首次同步</h4> <p> CryptoSync 会在桌面浏览器之间互相同步浏览器数据(目前不支持与移动浏览器同步)，您可以使用此应用在 Android 移动设备上访问已同步的数据。</p> <p>如果尚未创建同步 ID，请转到桌面浏览器，然后<a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>下载</a> CryptoSync 扩展。 创建同步后，您可以在此应用中使用该同步 ID 来访问数据。</p>"
+        "android": "<h4>首次同步</h4> <p> CryptoSync 会在桌面浏览器之间互相同步浏览器数据(目前不支持与移动浏览器同步)，您可以使用此应用在 Android 移动设备上访问已同步的数据。</p> <p>如果尚未创建同步 ID，请转到桌面浏览器，然后<a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>下载</a> CryptoSync 扩展。 创建同步后，您可以在此应用中使用该同步 ID 来访问数据。</p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>进一步的支持</h4><p>您可以在 <a href='https://gitlab.com/powertothepeople/cryptosync-app#faq' class='new-tab'>常见问答</a> 中找到最常见问题的答案，还可以查看当前 <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>已知问题</a> 以查看是否在此处列出了您的问题。</p><p>或者，使用 <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>问题跟踪器</a> 报告问题或请求新功能。</p>"
+        "default": "<h4>进一步的支持</h4><p>您可以在 <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#faq' class='new-tab'>常见问答</a> 中找到最常见问题的答案，还可以查看当前 <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>已知问题</a> 以查看是否在此处列出了您的问题。</p><p>或者，使用 <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>问题跟踪器</a> 报告问题或请求新功能。</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
+        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
@@ -608,7 +608,7 @@
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/powertothepeople/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
+        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/privacy-and-activism/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
@@ -623,8 +623,8 @@
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
-        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -710,7 +710,7 @@
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/powertothepeople/cryptosync-api' class='new-tab'>Run your own</a>."
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/privacy-and-activism/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "将您的浏览器数据与 CryptoSync 同步，而其他书签同步工具(如 <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>)正在激活，可能会导致重复并可能损坏数据。 请在继续之前禁用它们。",
-            "brave": "在其他书签同步工具(例如<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'> Brave Sync </a>)处于活动状态的同时，将浏览器数据与CryptoSync同步，可能导致重复并可能损坏数据。 请先禁用它们，然后再继续。",
-            "edge": "使用CryptoSync同步浏览器数据，同时使用其他书签同步工具(如<a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'> Microsoft Edge Sync </a>) 会导致重复并可能损坏数据。 请在继续之前禁用它们。",
-            "firefox": "将您的浏览器数据与 CryptoSync 同步，而其他书签同步工具(如 <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>)正在激活，可能会导致重复并可能损坏数据。 请在继续之前禁用它们。"
+            "default": "将您的浏览器数据与 CryptoSync 同步，而其他书签同步工具(如 <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>)正在激活，可能会导致重复并可能损坏数据。 请在继续之前禁用它们。",
+            "brave": "在其他书签同步工具(例如<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'> Brave Sync </a>)处于活动状态的同时，将浏览器数据与CryptoSync同步，可能导致重复并可能损坏数据。 请先禁用它们，然后再继续。",
+            "edge": "使用CryptoSync同步浏览器数据，同时使用其他书签同步工具(如<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'> Microsoft Edge Sync </a>) 会导致重复并可能损坏数据。 请在继续之前禁用它们。",
+            "firefox": "将您的浏览器数据与 CryptoSync 同步，而其他书签同步工具(如 <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>)正在激活，可能会导致重复并可能损坏数据。 请在继续之前禁用它们。"
           }
         },
         "Enable": {
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p> CryptoSync 会使用可用的元数据自动丰富使用浏览器的“添加书签”按钮添加的书签。要开启它, CryptoSync <a href='https://gitlab.com/powertothepeople/cryptosync-app#permissions' class='new-tab'> 需要额外的权限 </a> 才能读取访问的网站数据。</p><p>请确认您是否愿意授予这些权限，或者您可以随时在“设置”面板中添加或删除权限。</p>"
+        "default": "<p> CryptoSync 会使用可用的元数据自动丰富使用浏览器的“添加书签”按钮添加的书签。要开启它, CryptoSync <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#permissions' class='new-tab'> 需要额外的权限 </a> 才能读取访问的网站数据。</p><p>请确认您是否愿意授予这些权限，或者您可以随时在“设置”面板中添加或删除权限。</p>"
       }
     },
     "Scan": {
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "使用浏览器的“添加书签”按钮时，需要自动将元数据添加到书签(<a href='https://gitlab.com/powertothepeople/cryptosync-app#permissions' class='new-tab'>更多信息</a>)。"
+            "default": "使用浏览器的“添加书签”按钮时，需要自动将元数据添加到书签(<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#permissions' class='new-tab'>更多信息</a>)。"
           }
         },
         "Remove": {

@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "Wenn das Problem weiterhin besteht, bitte <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>melden Sie das Problem</a>."
+        "default": "Wenn das Problem weiterhin besteht, bitte <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>melden Sie das Problem</a>."
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -569,10 +569,10 @@
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>Bevor Sie beginnen</h4><p>CryptoSync verändert Ihre lokalen Browserdaten. Daher ist es eine gute Idee Ihre Lesezeichen und andere Browserdaten vorsorglich zu sichern. Sollten Sie andere Dienste oder Tools zur Browsersynchronisation (wie zum Beispiel <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) nutzen, deaktivieren Sie sie bitte, um Konflikte zu vermeiden.</p>",
-        "brave": "<h4>Bevor Sie beginnen</h4><p>CryptoSync verändert Ihre lokalen Browserdaten. Daher ist es eine gute Idee Ihre Lesezeichen und andere Browserdaten vorsorglich zu sichern. Sollten Sie andere Dienste oder Tools zur Browsersynchronisation (wie zum Beispiel <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) nutzen, deaktivieren Sie sie bitte, um Konflikte zu vermeiden.</p>",
-        "edge": "<h4>Bevor Sie beginnen</h4><p>CryptoSync verändert Ihre lokalen Browserdaten. Daher ist es eine gute Idee Ihre Lesezeichen und andere Browserdaten vorsorglich zu sichern. Sollten Sie andere Dienste oder Tools zur Browsersynchronisation (wie zum Beispiel <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) nutzen, deaktivieren Sie sie bitte, um Konflikte zu vermeiden.</p>",
-        "firefox": "<h4>Bevor Sie beginnen</h4><p>CryptoSync verändert Ihre lokalen Browserdaten. Daher ist es eine gute Idee Ihre Lesezeichen und andere Browserdaten vorsorglich zu sichern. Sollten Sie andere Dienste oder Tools zur Browsersynchronisation (wie zum Beispiel <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) nutzen, deaktivieren Sie sie bitte, um Konflikte zu vermeiden.</p>"
+        "default": "<h4>Bevor Sie beginnen</h4><p>CryptoSync verändert Ihre lokalen Browserdaten. Daher ist es eine gute Idee Ihre Lesezeichen und andere Browserdaten vorsorglich zu sichern. Sollten Sie andere Dienste oder Tools zur Browsersynchronisation (wie zum Beispiel <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) nutzen, deaktivieren Sie sie bitte, um Konflikte zu vermeiden.</p>",
+        "brave": "<h4>Bevor Sie beginnen</h4><p>CryptoSync verändert Ihre lokalen Browserdaten. Daher ist es eine gute Idee Ihre Lesezeichen und andere Browserdaten vorsorglich zu sichern. Sollten Sie andere Dienste oder Tools zur Browsersynchronisation (wie zum Beispiel <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) nutzen, deaktivieren Sie sie bitte, um Konflikte zu vermeiden.</p>",
+        "edge": "<h4>Bevor Sie beginnen</h4><p>CryptoSync verändert Ihre lokalen Browserdaten. Daher ist es eine gute Idee Ihre Lesezeichen und andere Browserdaten vorsorglich zu sichern. Sollten Sie andere Dienste oder Tools zur Browsersynchronisation (wie zum Beispiel <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) nutzen, deaktivieren Sie sie bitte, um Konflikte zu vermeiden.</p>",
+        "firefox": "<h4>Bevor Sie beginnen</h4><p>CryptoSync verändert Ihre lokalen Browserdaten. Daher ist es eine gute Idee Ihre Lesezeichen und andere Browserdaten vorsorglich zu sichern. Sollten Sie andere Dienste oder Tools zur Browsersynchronisation (wie zum Beispiel <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) nutzen, deaktivieren Sie sie bitte, um Konflikte zu vermeiden.</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
@@ -582,15 +582,15 @@
       "FirstSync": {
         "key": "View_Help_FirstSync",
         "default": "<h4>Erstmaliges Synchronisieren</h4><p>Bevor CryptoSync Ihre Browserdaten synchronisieren kann, müssen Sie ein Verschlüsselungspasswort angeben. Vergewissern Sie sich, dass es stark, aber auch gut zu merken ist. Es gibt keine Rücksetzung oder Passworterinnerungen, wenn Sie es vergessen haben. Sie können dann nicht mehr auf Ihre synchronisierten Daten zugreifen.</p><p>Ihre Browserdaten werden mit Ihrem Passwort verschlüsselt und im aktiven Einstellungen-Fenster des konfigurierten CryptoSync-Dienstes gespeichert.</p><p>Alle Änderungen, die Sie an Ihren lokalen Lesezeichen vornehmen, werden automatisch von CryptoSync synchronisiert.</p>",
-        "android": "<h4>Erstmaliges Synchronisieren</h4><p>CryptoSync synchronisiert aktiv Ihre Browserdaten zwischen Ihren Desktop-Browsern (Synchronisation mit mobilen Browsern wird derzeit nicht unterstützt). Sie können diese App nutzen, um Ihre synchronisierten Daten auf Ihrem Androidgerät zuzugreifen</p><p>Wenn Sie nicht schon eine Sync-ID erstellt haben, wechseln Sie an Ihren Desktop-Browser und <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>laden Sie hier</a> die CryptoSync Erweiterung runter. Sobald Sie eine Synchronisation erstellt haben können Sie Ihre neue Sync-ID in dieser App nutzen, um auf Ihre Daten zuzugreifen.</p>"
+        "android": "<h4>Erstmaliges Synchronisieren</h4><p>CryptoSync synchronisiert aktiv Ihre Browserdaten zwischen Ihren Desktop-Browsern (Synchronisation mit mobilen Browsern wird derzeit nicht unterstützt). Sie können diese App nutzen, um Ihre synchronisierten Daten auf Ihrem Androidgerät zuzugreifen</p><p>Wenn Sie nicht schon eine Sync-ID erstellt haben, wechseln Sie an Ihren Desktop-Browser und <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>laden Sie hier</a> die CryptoSync Erweiterung runter. Sobald Sie eine Synchronisation erstellt haben können Sie Ihre neue Sync-ID in dieser App nutzen, um auf Ihre Daten zuzugreifen.</p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>Weitere Unterstützung</h4><p>Die Antworten auf die häufigsten Fragen finden Sie in den <a href='https://gitlab.com/powertothepeople/cryptosync-app#faq' class='new-tab'>FAQs</a>, überprüfen Sie auch die aktuellen <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>bekannten Tickets</a>, um zu sehen, ob Ihr Problem dort aufgelistet ist.</p><p>Alternativ können Sie den <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>Issue-Tracker</a> verwenden, um ein Problem zu melden oder ein neue Funktion anzufordern.</p>"
+        "default": "<h4>Weitere Unterstützung</h4><p>Die Antworten auf die häufigsten Fragen finden Sie in den <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#faq' class='new-tab'>FAQs</a>, überprüfen Sie auch die aktuellen <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>bekannten Tickets</a>, um zu sehen, ob Ihr Problem dort aufgelistet ist.</p><p>Alternativ können Sie den <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>Issue-Tracker</a> verwenden, um ein Problem zu melden oder ein neue Funktion anzufordern.</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>Mobil zugreifen</h4><p>Mit der CryptoSync-App für Android haben Sie Ihre synchronisierten Lesezeichen auch unterwegs dabei. Sie ist als <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/releases' class='new-tab'>direkter Download</a> erhältlich.</p>"
+        "default": "<h4>Mobil zugreifen</h4><p>Mit der CryptoSync-App für Android haben Sie Ihre synchronisierten Lesezeichen auch unterwegs dabei. Sie ist als <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/releases' class='new-tab'>direkter Download</a> erhältlich.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
@@ -608,7 +608,7 @@
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>Sync-Dienst wählen</h4><p>CryptoSync bringt keinen öffentlichen Sync-Dienst mit. Ihre verschlüsselten Daten werden mit einem Dienst Ihrer Wahl synchronisiert: <a href='https://gitlab.com/powertothepeople/cryptosync-api' class='new-tab'>Betreiben Sie Ihren eigenen CryptoSync-Dienst</a> für maximale Sicherheit und Privatsphäre, oder nutzen Sie einen Dienst von jemandem, dem Sie vertrauen. Dienste, die mit der xBrowserSync-API kompatibel sind, funktionieren ebenfalls.</p><p><strong>Wichtig:</strong> Wer den Dienst betreibt, übernimmt keine Verantwortung für Ihre Daten. Denken Sie daher an regelmäßige Sicherungen.</p>"
+        "default": "<h4>Sync-Dienst wählen</h4><p>CryptoSync bringt keinen öffentlichen Sync-Dienst mit. Ihre verschlüsselten Daten werden mit einem Dienst Ihrer Wahl synchronisiert: <a href='https://gitlab.com/privacy-and-activism/cryptosync-api' class='new-tab'>Betreiben Sie Ihren eigenen CryptoSync-Dienst</a> für maximale Sicherheit und Privatsphäre, oder nutzen Sie einen Dienst von jemandem, dem Sie vertrauen. Dienste, die mit der xBrowserSync-API kompatibel sind, funktionieren ebenfalls.</p><p><strong>Wichtig:</strong> Wer den Dienst betreibt, übernimmt keine Verantwortung für Ihre Daten. Denken Sie daher an regelmäßige Sicherungen.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
@@ -623,8 +623,8 @@
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>Willkommen bei CryptoSync!</h4><p>CryptoSync ist eine kostenlose Open-Source-Alternative zu den Browser-Sync-Diensten von Google, Mozilla, Opera und anderen. Ihre Lesezeichen werden auf Ihrem Gerät verschlüsselt, bevor sie mit einem Dienst synchronisiert werden, den Sie selbst betreiben oder dem Sie vertrauen (mehr dazu auf der <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>Projektseite</a>).</p><p>Nehmen Sie sich einen Moment Zeit für diese Hilfe, um CryptoSync kennenzulernen. Mit den Seitenlinks unten oder den Pfeiltasten blättern Sie zwischen den Seiten.</p><p>Bitte beachten Sie: CryptoSync synchronisiert derzeit nur Lesezeichen.</p>",
-        "android": "<h4>Willkommen bei CryptoSync!</h4><p>CryptoSync ist eine kostenlose Open-Source-Alternative zu den Browser-Sync-Diensten von Google, Mozilla, Opera und anderen. Ihre Lesezeichen werden auf Ihrem Gerät verschlüsselt, bevor sie mit einem Dienst synchronisiert werden, den Sie selbst betreiben oder dem Sie vertrauen (mehr dazu auf der <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>Projektseite</a>).</p><p>Nehmen Sie sich einen Moment Zeit für diese Hilfe, um CryptoSync kennenzulernen. Mit den Seitenlinks unten oder durch Wischen blättern Sie zwischen den Seiten.</p><p>Bitte beachten Sie: CryptoSync synchronisiert derzeit nur Lesezeichen.</p>"
+        "default": "<h4>Willkommen bei CryptoSync!</h4><p>CryptoSync ist eine kostenlose Open-Source-Alternative zu den Browser-Sync-Diensten von Google, Mozilla, Opera und anderen. Ihre Lesezeichen werden auf Ihrem Gerät verschlüsselt, bevor sie mit einem Dienst synchronisiert werden, den Sie selbst betreiben oder dem Sie vertrauen (mehr dazu auf der <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>Projektseite</a>).</p><p>Nehmen Sie sich einen Moment Zeit für diese Hilfe, um CryptoSync kennenzulernen. Mit den Seitenlinks unten oder den Pfeiltasten blättern Sie zwischen den Seiten.</p><p>Bitte beachten Sie: CryptoSync synchronisiert derzeit nur Lesezeichen.</p>",
+        "android": "<h4>Willkommen bei CryptoSync!</h4><p>CryptoSync ist eine kostenlose Open-Source-Alternative zu den Browser-Sync-Diensten von Google, Mozilla, Opera und anderen. Ihre Lesezeichen werden auf Ihrem Gerät verschlüsselt, bevor sie mit einem Dienst synchronisiert werden, den Sie selbst betreiben oder dem Sie vertrauen (mehr dazu auf der <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>Projektseite</a>).</p><p>Nehmen Sie sich einen Moment Zeit für diese Hilfe, um CryptoSync kennenzulernen. Mit den Seitenlinks unten oder durch Wischen blättern Sie zwischen den Seiten.</p><p>Bitte beachten Sie: CryptoSync synchronisiert derzeit nur Lesezeichen.</p>"
       }
     },
     "Login": {
@@ -710,7 +710,7 @@
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "Geben Sie die URL Ihres CryptoSync-Dienstes ein. Noch keinen? <a href='https://gitlab.com/powertothepeople/cryptosync-api' class='new-tab'>Betreiben Sie Ihren eigenen</a>."
+            "default": "Geben Sie die URL Ihres CryptoSync-Dienstes ein. Noch keinen? <a href='https://gitlab.com/privacy-and-activism/cryptosync-api' class='new-tab'>Betreiben Sie Ihren eigenen</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "Synchronisieren Ihrer Browserdaten mit CryptoSync, während andere Lesezeichen-Sync-Tools (wie <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) aktiv sind, kann zu Duplikaten und möglicherweise zu Fehlern führen. Bitte deaktivieren Sie sie, bevor Sie fortfahren.",
-            "brave": "Synchronisieren Ihrer Browserdaten mit CryptoSync, während andere Lesezeichen-Sync-Tools (wie <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) aktiv sind, kann zu Duplizierung und möglicherweise zu Fehlern führen. Bitte deaktivieren Sie sie, bevor Sie fortfahren.",
-            "edge": "Synchronisieren Ihrer Browserdaten mit CryptoSync, während andere Lesezeichen-Sync-Tools (wie <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) aktiv sind, kann zu Duplikationen und möglicherweise zu Datenbeschädigungen führen. Bitte deaktivieren Sie sie, bevor Sie fortfahren.",
-            "firefox": "Synchronisieren Ihrer Browserdaten mit CryptoSync, während andere Lesezeichen-Sync-Tools (wie <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) aktiv sind, kann zu Duplikaten und möglicherweise zu Fehlern führen. Bitte deaktivieren Sie sie, bevor Sie fortfahren."
+            "default": "Synchronisieren Ihrer Browserdaten mit CryptoSync, während andere Lesezeichen-Sync-Tools (wie <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) aktiv sind, kann zu Duplikaten und möglicherweise zu Fehlern führen. Bitte deaktivieren Sie sie, bevor Sie fortfahren.",
+            "brave": "Synchronisieren Ihrer Browserdaten mit CryptoSync, während andere Lesezeichen-Sync-Tools (wie <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) aktiv sind, kann zu Duplizierung und möglicherweise zu Fehlern führen. Bitte deaktivieren Sie sie, bevor Sie fortfahren.",
+            "edge": "Synchronisieren Ihrer Browserdaten mit CryptoSync, während andere Lesezeichen-Sync-Tools (wie <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) aktiv sind, kann zu Duplikationen und möglicherweise zu Datenbeschädigungen führen. Bitte deaktivieren Sie sie, bevor Sie fortfahren.",
+            "firefox": "Synchronisieren Ihrer Browserdaten mit CryptoSync, während andere Lesezeichen-Sync-Tools (wie <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) aktiv sind, kann zu Duplikaten und möglicherweise zu Fehlern führen. Bitte deaktivieren Sie sie, bevor Sie fortfahren."
           }
         },
         "Enable": {
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p>CryptoSync reichert Lesezeichen, die mit der Schaltfläche \"Lesezeichen hinzufügen\" des Browsers angelegt werden automatisch mit verfügbaren Metadaten an. Um dies zu aktivieren, benötigt CryptoSync <a href='https://gitlab.com/powertothepeople/cryptosync-app#permissions' class='new-tab'>zusätzliche Berechtigungen</a> um die besuchten Website-Daten lesen zu können.</p><p>Bitte erteilen Sie, wenn Sie aufgefordert werden, diese Berechtigungen, um diese Funktion zu nutzen. Sie können jederzeit die Berechtigungen im Einstellungsfenster hinzufügen oder entfernen.</p>"
+        "default": "<p>CryptoSync reichert Lesezeichen, die mit der Schaltfläche \"Lesezeichen hinzufügen\" des Browsers angelegt werden automatisch mit verfügbaren Metadaten an. Um dies zu aktivieren, benötigt CryptoSync <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#permissions' class='new-tab'>zusätzliche Berechtigungen</a> um die besuchten Website-Daten lesen zu können.</p><p>Bitte erteilen Sie, wenn Sie aufgefordert werden, diese Berechtigungen, um diese Funktion zu nutzen. Sie können jederzeit die Berechtigungen im Einstellungsfenster hinzufügen oder entfernen.</p>"
       }
     },
     "Scan": {
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "Wird benötigt, um automatisch Metadaten zu Lesezeichen hinzuzufügen, wenn Sie den Button „Lesezeichen hinzufügen“ des Browsers verwenden (<a href='https://gitlab.com/powertothepeople/cryptosync-app#permissions' class='new-tab'>Mehr Info</a>)."
+            "default": "Wird benötigt, um automatisch Metadaten zu Lesezeichen hinzuzufügen, wenn Sie den Button „Lesezeichen hinzufügen“ des Browsers verwenden (<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#permissions' class='new-tab'>Mehr Info</a>)."
           }
         },
         "Remove": {

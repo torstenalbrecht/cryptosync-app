@@ -2,7 +2,7 @@
 # Tunnel public hostname: cryptosync.org -> http://localhost:8088 (optionally also www.cryptosync.org)
 services:
   cryptosync-web:
-    image: registry.gitlab.com/powertothepeople/cryptosync-app/website:latest
+    image: registry.gitlab.com/privacy-and-activism/cryptosync-app/website:latest
     # Alternatively build on the server from a clone: docker compose up -d --build
     build:
       context: ..

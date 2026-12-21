@@ -184,7 +184,7 @@
     "Default": {
       "Message": {
         "key": "Error_Default_Message",
-        "default": "Se o problema persiste faga o favor de <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>reportar esta incidencia</a>."
+        "default": "Se o problema persiste faga o favor de <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>reportar esta incidencia</a>."
       },
       "Title": {
         "key": "Error_Default_Title",
@@ -569,10 +569,10 @@
       },
       "BeforeYouBegin": {
         "key": "View_Help_BeforeYouBegin",
-        "default": "<h4>Antes de comezar</h4><p>CryptoSync modifica os datos do teu navegador local polo que é unha boa idea facer unha copia de seguridade dos teus marcadores e outros datos do navegador por si acaso, e se empregas outro servizo ou utilidade de sincronización do navegador (como <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) por favor desactívaos para evitar conflictos.</p>",
-        "brave": "<h4>Antes de comezar</h4><p>CryptoSync modifica os datos do teu navegador local polo que é unha boa idea facer unha copia de seguridade dos teus marcadores e outros datos do navegador por si acaso, e se empregas outro servizo ou utilidade de sincronización do navegador (como <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) por favor desactívaos para evitar conflictos.</p>",
-        "edge": "<h4>Antes de comezar</h4><p>CryptoSync modifica os datos do teu navegador local polo que é unha boa idea facer unha copia de seguridade dos teus marcadores e outros datos do navegador por si acaso, e se empregas outro servizo ou utilidade de sincronización do navegador (como <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) por favor desactívaos para evitar conflictos.</p>",
-        "firefox": "<h4>Antes de comezar</h4><p>CryptoSync modifica os datos do teu navegador local polo que é unha boa idea facer unha copia de seguridade dos teus marcadores e outros datos do navegador por si acaso, e se empregas outro servizo ou utilidade de sincronización do navegador (como <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) por favor desactívaos para evitar conflictos.</p>"
+        "default": "<h4>Antes de comezar</h4><p>CryptoSync modifica os datos do teu navegador local polo que é unha boa idea facer unha copia de seguridade dos teus marcadores e outros datos do navegador por si acaso, e se empregas outro servizo ou utilidade de sincronización do navegador (como <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) por favor desactívaos para evitar conflictos.</p>",
+        "brave": "<h4>Antes de comezar</h4><p>CryptoSync modifica os datos do teu navegador local polo que é unha boa idea facer unha copia de seguridade dos teus marcadores e outros datos do navegador por si acaso, e se empregas outro servizo ou utilidade de sincronización do navegador (como <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) por favor desactívaos para evitar conflictos.</p>",
+        "edge": "<h4>Antes de comezar</h4><p>CryptoSync modifica os datos do teu navegador local polo que é unha boa idea facer unha copia de seguridade dos teus marcadores e outros datos do navegador por si acaso, e se empregas outro servizo ou utilidade de sincronización do navegador (como <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) por favor desactívaos para evitar conflictos.</p>",
+        "firefox": "<h4>Antes de comezar</h4><p>CryptoSync modifica os datos do teu navegador local polo que é unha boa idea facer unha copia de seguridade dos teus marcadores e outros datos do navegador por si acaso, e se empregas outro servizo ou utilidade de sincronización do navegador (como <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) por favor desactívaos para evitar conflictos.</p>"
       },
       "ExistingId": {
         "key": "View_Help_ExistingId",
@@ -582,15 +582,15 @@
       "FirstSync": {
         "key": "View_Help_FirstSync",
         "default": "<h4>Sincronizando por primeira vez</h4><p>Antes de que CryptoSync poida sincronizar os teus datos necesitas darlle o contrasinal de cifrado. Asegúrate que sexa forte pero tamén doado de lembrar, non hai reseteos de contrasinal ou recordatorios polo que se o esqueces non poderás acceder aos teus datos sincronizados.</p><p>Os datos do teu navegador serán cifrados empregando o teu contrasinal e gardados no servizo CryptoSync activo configurado no panel de Preferencias.</p><p>Unha vez sincronizado, calquera cambio que fagas nos teus marcadores locais sincronizarase automaticamente con CryptoSync.</p>",
-        "android": "<h4>Sincronizando por primeira vez</h4><p>CryptoSync sincroniza activamente os datos do teu navegado entre navegadores de escritorio (sincronizar navegadores de móviles non está soportado agora mesmo), podes empregar esta aplicación para acceder aos teus datos sincronizados no teu dispositivo Android mobile.</p><p>Se todavía non creaches un ID de sincronización, vai ao teu navegador de escritorio e <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>descarga</a> a extensión CryptoSync. Unha vez crees unha sincronización podes usar o teu novo ID de sincronización con esta app para acceder aos teus datos.</p>"
+        "android": "<h4>Sincronizando por primeira vez</h4><p>CryptoSync sincroniza activamente os datos do teu navegado entre navegadores de escritorio (sincronizar navegadores de móviles non está soportado agora mesmo), podes empregar esta aplicación para acceder aos teus datos sincronizados no teu dispositivo Android mobile.</p><p>Se todavía non creaches un ID de sincronización, vai ao teu navegador de escritorio e <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>descarga</a> a extensión CryptoSync. Unha vez crees unha sincronización podes usar o teu novo ID de sincronización con esta app para acceder aos teus datos.</p>"
       },
       "FurtherSupport": {
         "key": "View_Help_FurtherSupport",
-        "default": "<h4>Máis axuda</h4><p>Podes atopar respostas ás preguntas máis frecuentes nas <a href='https://gitlab.com/powertothepeople/cryptosync-app#faq' class='new-tab'>FAQs</a>, tamén podes revisar nos <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>problemas coñecidos</a> para ver se o teu problema está listado aí.</p><p>Finalmente, emprega o <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/issues' class='new-tab'>xestor de incidencias</a> para reportar unha incidencia ou pedir unha nova característica.</p>"
+        "default": "<h4>Máis axuda</h4><p>Podes atopar respostas ás preguntas máis frecuentes nas <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#faq' class='new-tab'>FAQs</a>, tamén podes revisar nos <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>problemas coñecidos</a> para ver se o teu problema está listado aí.</p><p>Finalmente, emprega o <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/issues' class='new-tab'>xestor de incidencias</a> para reportar unha incidencia ou pedir unha nova característica.</p>"
       },
       "Mobile": {
         "key": "View_Help_Mobile",
-        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/powertothepeople/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
+        "default": "<h4>Go mobile</h4><p>Access your synced bookmarks on the move with the CryptoSync Android app, available as a <a href='https://gitlab.com/privacy-and-activism/cryptosync-app/-/releases' class='new-tab'>direct download</a>.</p>"
       },
       "NativeFeatures": {
         "key": "View_Help_NativeFeatures",
@@ -608,7 +608,7 @@
       },
       "Service": {
         "key": "View_Help_Service",
-        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/powertothepeople/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
+        "default": "<h4>Choosing a sync service</h4><p>CryptoSync does not come with a public sync service. Your encrypted data is synced to a service you choose: <a href='https://gitlab.com/privacy-and-activism/cryptosync-api' class='new-tab'>run your own CryptoSync service</a> for ultimate security and privacy, or use one run by someone you trust. Services compatible with the xBrowserSync API work as well.</p><p><strong>Important:</strong> Whoever runs the service takes no responsibility for your data, so please remember to back up regularly.</p>"
       },
       "Shortcuts": {
         "key": "View_Help_Shortcuts",
@@ -623,8 +623,8 @@
       },
       "Welcome": {
         "key": "View_Help_Welcome",
-        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
-        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/powertothepeople/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
+        "default": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or the arrow keys to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>",
+        "android": "<h4>Welcome to CryptoSync!</h4><p>CryptoSync is a free and open-source alternative to the browser sync services offered by Google, Mozilla, Opera and others. Your bookmarks are encrypted on your device before they are synced to a service you run yourself or trust (see the <a href='https://gitlab.com/privacy-and-activism/cryptosync-app' class='new-tab'>project page</a> for more info).</p><p>Take a moment to read through this help guide to familiarise yourself with CryptoSync, using the paging links below or swiping to move between pages.</p><p>Please note: CryptoSync currently only syncs bookmarks.</p>"
       }
     },
     "Login": {
@@ -710,7 +710,7 @@
           },
           "Description": {
             "key": "View_Login_Service_Update_Description",
-            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/powertothepeople/cryptosync-api' class='new-tab'>Run your own</a>."
+            "default": "Enter the URL of your CryptoSync service. Don’t have one yet? <a href='https://gitlab.com/privacy-and-activism/cryptosync-api' class='new-tab'>Run your own</a>."
           },
           "Button": {
             "key": "View_Login_Service_Update_Button",
@@ -760,10 +760,10 @@
           },
           "Content": {
             "key": "View_Login_Sync_DisableOthers_Content",
-            "default": "Sincronizar os datos do teu navegador con CryptoSync mentres outras ferramentas de sincronización de marcadores (como <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) están activas pode causar duplicacións e posibilidade de corrupción de datos. Por favor desactívaa antes de continuar.",
-            "brave": "Sincronizar os datos do teu navegador con CryptoSync mentres outras ferramentas de sincronización de marcadores (como <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) están activas pode causar duplicacións e posibilidade de corrupción de datos. Por favor desactívaa antes de continuar.",
-            "edge": "Sincronizar os datos do teu navegador con CryptoSync mentres outras ferramentas de sincronización de marcadores (como <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) están activas pode causar duplicacións e posibilidade de corrupción de datos. Por favor desactívaa antes de continuar.",
-            "firefox": "Sincronizar os datos do teu navegador con CryptoSync mentres outras ferramentas de sincronización de marcadores (como <a href='https://gitlab.com/powertothepeople/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) están activas pode causar duplicacións e posibilidade de corrupción de datos. Por favor desactívaa antes de continuar."
+            "default": "Sincronizar os datos do teu navegador con CryptoSync mentres outras ferramentas de sincronización de marcadores (como <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Google Chrome Sync</a>) están activas pode causar duplicacións e posibilidade de corrupción de datos. Por favor desactívaa antes de continuar.",
+            "brave": "Sincronizar os datos do teu navegador con CryptoSync mentres outras ferramentas de sincronización de marcadores (como <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Brave Sync</a>) están activas pode causar duplicacións e posibilidade de corrupción de datos. Por favor desactívaa antes de continuar.",
+            "edge": "Sincronizar os datos do teu navegador con CryptoSync mentres outras ferramentas de sincronización de marcadores (como <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Microsoft Edge Sync</a>) están activas pode causar duplicacións e posibilidade de corrupción de datos. Por favor desactívaa antes de continuar.",
+            "firefox": "Sincronizar os datos do teu navegador con CryptoSync mentres outras ferramentas de sincronización de marcadores (como <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#disable-other-sync-tools' class='new-tab'>Firefox Sync</a>) están activas pode causar duplicacións e posibilidade de corrupción de datos. Por favor desactívaa antes de continuar."
           }
         },
         "Enable": {
@@ -825,7 +825,7 @@
       },
       "Content": {
         "key": "View_Permissions_Content",
-        "default": "<p>CryptoSync automaticamente engade marcadores co botón Engadir marcador do navegador cos metadatos dispoñibles. Para habilitar isto, CryptoSync <a href='https://gitlab.com/powertothepeople/cryptosync-app#permissions' class='new-tab'>require permisos adicionais</a> para poder ler os datos do sitio web visitado.</p><p>Indica se desexas conceder estes permisos. Alternativamente, podes agregar o eliminar permisos en calquera momento no panel de Preferencias.</p>"
+        "default": "<p>CryptoSync automaticamente engade marcadores co botón Engadir marcador do navegador cos metadatos dispoñibles. Para habilitar isto, CryptoSync <a href='https://gitlab.com/privacy-and-activism/cryptosync-app#permissions' class='new-tab'>require permisos adicionais</a> para poder ler os datos do sitio web visitado.</p><p>Indica se desexas conceder estes permisos. Alternativamente, podes agregar o eliminar permisos en calquera momento no panel de Preferencias.</p>"
       }
     },
     "Scan": {
@@ -1147,7 +1147,7 @@
           },
           "Description": {
             "key": "View_Settings_Permissions_Read_Description",
-            "default": "Requerido para engadir metadados automaticamente aos marcadores cando se emprega o botón “Engadir esta páxina a marcadores” (<a href='https://gitlab.com/powertothepeople/cryptosync-app#permissions' class='new-tab'>máis información</a>)."
+            "default": "Requerido para engadir metadados automaticamente aos marcadores cando se emprega o botón “Engadir esta páxina a marcadores” (<a href='https://gitlab.com/privacy-and-activism/cryptosync-app#permissions' class='new-tab'>máis información</a>)."
           }
         },
         "Remove": {
