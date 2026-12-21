@@ -36,6 +36,24 @@ module.exports = (ctx) => {
       });
   }
 
+  // zxing-android-embedded 4.x dropped the 3-argument DefaultDecoderFactory constructor;
+  // use the 4-argument one (scan type 0 = normal scan)
+  const qrJavaPath = path.join(
+    ctx.opts.projectRoot,
+    'platforms/android/app/src/main/java/com/bitpay/cordova/qrscanner/QRScanner.java'
+  );
+  if (fs.existsSync(qrJavaPath)) {
+    const qrJava = fs.readFileSync(qrJavaPath, 'utf8');
+    fs.writeFileSync(
+      qrJavaPath,
+      qrJava.replace(
+        'new DefaultDecoderFactory(formatList, null, null)',
+        'new DefaultDecoderFactory(formatList, null, null, 0)'
+      ),
+      'utf8'
+    );
+  }
+
   // Copy gradle.properties
   if (ctx.opts.options.release) {
     source = path.join(ctx.opts.projectRoot, 'gradle.release.properties');
