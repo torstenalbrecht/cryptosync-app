@@ -17,7 +17,7 @@ CryptoSync is a maintained fork of [xBrowserSync](https://github.com/xbrowsersyn
 
 - Sync bookmarks between Chromium-based browsers (Manifest V3) and Firefox, and access them on Android.
 - End-to-end encryption; no account and no personal data required.
-- Sync to your own server or one you trust – there is no public default service.
+- Sync through the preset service `api.cryptosync.org`, your own server or another one you trust.
 - Works with your browser's native bookmarks (bookmarks bar, bookmark manager).
 - Search, edit and share bookmarks; add descriptions and tags; automatic page metadata.
 - Back up and restore your data.
@@ -33,11 +33,11 @@ CryptoSync is a maintained fork of [xBrowserSync](https://github.com/xbrowsersyn
 
 ## Getting started
 
-1. **Run a sync service.** Set up [cryptosync-api](https://gitlab.com/privacy-and-activism/cryptosync-api) (Docker Compose, a few minutes) or use a service run by someone you trust. Services compatible with the xBrowserSync API work as well.
+1. **Choose a sync service.** Official builds are preset to `https://api.cryptosync.org`, so you can start right away. To run your own, set up [cryptosync-api](https://gitlab.com/privacy-and-activism/cryptosync-api) (Docker Compose, a few minutes) or use a service run by someone you trust. Services compatible with the xBrowserSync API work as well.
 2. **Install the extension.**
    - Chromium: download the `.zip` from the releases, unzip it, open `chrome://extensions`, enable *Developer mode* and choose *Load unpacked*.
    - Firefox: install the `.xpi` (it has to be signed by Mozilla for release versions of Firefox).
-3. **Connect.** Open CryptoSync, enter your service URL, choose a strong encryption password and click *Sync*. Keep your password safe: it cannot be recovered.
+3. **Connect.** Open CryptoSync, change the service URL if you use another service, choose a strong encryption password and click *Sync*. Keep your password safe: it cannot be recovered.
 4. **Other devices.** In the settings of a synced browser, click your sync ID to show a QR code. Scan it with the Android app, or enter the sync ID and password in another browser.
 
 ## Permissions
@@ -182,7 +182,7 @@ CryptoSync is based on [xBrowserSync app](https://github.com/xbrowsersync/app) (
 - **Renamed** to CryptoSync with a new icon; new extension, add-on and Android app IDs.
 - **Chromium extension migrated to Manifest V3** (service worker + offscreen document), so it runs in current Chrome, Edge and Brave again.
 - **Telemetry removed** completely, as well as donation links and the update check against the upstream project.
-- **No default public service:** the service URL is entered on first start or set at build time.
+- **Own default service:** official builds use `https://api.cryptosync.org`. It can be changed in the settings or at build time.
 - **Dependencies updated** to current versions (TypeScript 6, Jest 30, ESLint 10, webpack-cli 7, marked 18, zxcvbn-ts 4 and more), Node.js 22.
 - Links point to this project's repository; GitLab CI instead of GitHub Actions; upstream signing key and store graphics removed.
 - Fixes: password strength check after the zxcvbn-ts update, font preloading.
