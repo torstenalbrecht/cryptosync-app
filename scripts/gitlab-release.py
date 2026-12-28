@@ -48,6 +48,8 @@ def request(method, url, token, data=None, content_type=None):
     if content_type:
         req.add_header('Content-Type', content_type)
     try:
+        # The address is built from the CI_* variables of GitLab
+        # nosemgrep: dynamic-urllib-use-detected
         with urllib.request.urlopen(req) as res:
             body = res.read()
             return res.status, json.loads(body) if body.strip().startswith(b'{') else body

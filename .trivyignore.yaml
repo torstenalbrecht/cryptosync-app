@@ -1,0 +1,38 @@
+# Reviewed findings. Use: trivy fs --ignorefile .trivyignore.yaml .
+#
+# AngularJS is end-of-life, there are no fixed versions. Each entry says why the affected function is not
+# reachable in CryptoSync. The entries expire so that they are reviewed again; before that, review them
+# whenever one of the functions named here is used for the first time. The real fix is moving off AngularJS.
+vulnerabilities:
+  - id: CVE-2026-11998
+    paths: [package-lock.json]
+    expired_at: 2027-06-30
+    statement: Needs a trusted resource URL list with regular expressions ($sceDelegateProvider). CryptoSync configures none, the default (same origin) applies.
+  - id: CVE-2024-21490
+    paths: [package-lock.json]
+    expired_at: 2027-06-30
+    statement: Needs ng-srcset. Not used in any template.
+  - id: CVE-2022-25844
+    paths: [package-lock.json]
+    expired_at: 2027-06-30
+    statement: Needs a custom number format in the AngularJS locale rules. CryptoSync does not change them and does not use the currency filter.
+  - id: CVE-2022-25869
+    paths: [package-lock.json]
+    expired_at: 2027-06-30
+    statement: Only Internet Explorer is affected (page cache with textarea). CryptoSync runs in Chromium, Firefox and the Android WebView.
+  - id: CVE-2023-26116
+    paths: [package-lock.json]
+    expired_at: 2027-06-30
+    statement: Needs angular.copy() with a RegExp object. CryptoSync only copies bookmark data (JSON).
+  - id: CVE-2023-26117
+    paths: [package-lock.json]
+    expired_at: 2027-06-30
+    statement: Needs the $resource service. angular-resource is not installed.
+  - id: CVE-2023-26118
+    paths: [package-lock.json]
+    expired_at: 2027-06-30
+    statement: Needs <input type="url">. The URL fields are type="text".
+  - id: CVE-2025-2336
+    paths: [package-lock.json]
+    expired_at: 2027-06-30
+    statement: Needs SVG support in ngSanitize (enableSvg). It is off by default and not switched on.

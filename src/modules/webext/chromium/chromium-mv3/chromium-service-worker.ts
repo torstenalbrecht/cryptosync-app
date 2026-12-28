@@ -112,6 +112,8 @@ const resolveApiMethod = (path: string): { fn: (...args: unknown[]) => unknown; 
   }
   let thisArg = chrome[namespace];
   for (const segment of segments.slice(1, -1)) {
+    // Only reads from chrome.*; messages are accepted from this extension only
+    // nosemgrep: prototype-pollution-loop
     thisArg = thisArg?.[segment];
   }
   const fn = thisArg?.[segments[segments.length - 1]];

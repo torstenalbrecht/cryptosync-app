@@ -353,7 +353,9 @@ export class BookmarkHelperService {
         // Add url host
         try {
           const url = new URL(bookmark.url);
-          const noProtocolUrl = bookmark.url.replace(new RegExp(`^${url.protocol}[/]*`), '');
+          const noProtocolUrl = bookmark.url.startsWith(url.protocol)
+            ? bookmark.url.slice(url.protocol.length).replace(/^\/+/, '')
+            : bookmark.url;
           const relativeUrl = `${url.pathname}${url.search}${url.hash}`;
           if (relativeUrl !== '/') {
             keywords.push(noProtocolUrl.toLocaleLowerCase(locale).replace(/\/$/, ''));

@@ -118,7 +118,7 @@ const createBridgeBrowser = (): any => {
       try {
         listener(...args);
       } catch (err) {
-        console.error(`Error in ${event} listener`, err);
+        console.error('Error in listener:', event, err);
       }
     });
     return undefined;

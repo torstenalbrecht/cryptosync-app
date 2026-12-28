@@ -2,6 +2,7 @@ import '../../../test/mock-angular';
 
 jest.mock('xregexp', () => {
   return {
+    // nosemgrep: detect-non-literal-regexp
     default: (pattern: string, flags: string) => new RegExp(pattern, flags + 'u'),
     __esModule: true
   };

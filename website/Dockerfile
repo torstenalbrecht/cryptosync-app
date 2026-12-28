@@ -12,5 +12,7 @@ RUN python3 website/build.py
 FROM nginxinc/nginx-unprivileged:stable-alpine
 COPY website/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /src/website/public /usr/share/nginx/html
+# The base image already runs as this user (nginx); stated here so that it stays that way
+USER 101
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=3s CMD wget -qO- http://127.0.0.1:8080/healthz >/dev/null || exit 1

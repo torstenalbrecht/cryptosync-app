@@ -15,6 +15,8 @@ const versionFileName = path.resolve(__dirname, '../PACKAGE_VERSION');
 fs.writeFileSync(versionFileName, `${isBetaRelease ? versionName : versionNum}`);
 
 const updateBuildNumberForWebext = (platformName) => {
+  // platformName is 'chromium' or 'firefox', see the switch below
+  // nosemgrep: path-join-resolve-traversal
   const fileName = path.resolve(__dirname, `../build/${platformName}/manifest.json`);
   const file = require(fileName);
   file.version = versionNum;
